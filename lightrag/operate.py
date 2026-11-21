@@ -4953,6 +4953,8 @@ async def extract_entities(
                 await asyncio.sleep(0)
                 return result
             except Exception as e:
+                import traceback
+                traceback.print_exception(type(e), e, e.__traceback__)
                 chunk_id = chunk[0]  # Extract chunk_id from chunk[0]
                 prefixed_exception = create_prefixed_exception(e, chunk_id)
                 raise prefixed_exception from e
