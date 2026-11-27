@@ -1,0 +1,9 @@
+{
+  "total_entities": 1219,
+  "statistics": {
+    "原文名称精确出现": 814,
+    "原文名称未精确出现，需人工核查": 405
+  },
+  "output": "results/final_delivery/v7_3/jilin_v73_entity_mention_verification.csv",
+  "graph_modified": false
+}
