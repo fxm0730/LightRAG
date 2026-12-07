@@ -164,7 +164,7 @@ if [[ -d "$FINAL_DELIVERY" ]]; then
     esac
     target="$CLONE_DIR/$GRAPH_ROOT/最终交付补充/$rel"
     if [[ "$MODE" == "--dry-run" ]]; then
-      printf 'COPY %s -> %s\\n' "$file" "$target"
+      printf 'COPY %s -> %s\n' "$file" "$target"
     else
       mkdir -p "$(dirname "$target")"
       if [[ -e "$target" ]] && ! cmp -s "$file" "$target"; then
