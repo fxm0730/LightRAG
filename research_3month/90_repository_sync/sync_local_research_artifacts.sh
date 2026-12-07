@@ -7,6 +7,8 @@ CLONE_DIR="${HOME}/LightRAG-github-sync"
 PROJECT_ROOT="/mnt/d/xiangmu/LightRAG-main"
 ALG_ROOT="/home/fangx/bac_gnn_crf_research"
 ALG_RESULTS="/mnt/f/bac_gnn_crf_research/experiments"
+AUDIT_ROOT="$PROJECT_ROOT/results/audit_v74_military"
+GRAPH_ROOT="吉林通志知识图谱成果"
 REMOTE_ARCHIVE="research_3month/00_project_management/研究进度存档.md"
 ALG_DEST="research_3month/20_algorithm/BAC-GNN-CRF"
 GRAPH_DEST="吉林通志知识图谱成果/V7.3_发布包"
@@ -134,13 +136,25 @@ else
   echo "未发现github_release_jilin，跳过该来源。"
 fi
 
-echo "========== 6. 安全扫描 =========="
+echo "========== 6. 吉林通志V7.4已验收审核成果 =========="
+for rel in \
+  run10_15_final_consistency_audit \
+  run11_2_first_batch_source_matching \
+  run11_3_master_audit_ledger \
+  run11_4_full_relation_risk_screening \
+  run11_4_1_rule_validation; do
+  if [[ -d "$AUDIT_ROOT/$rel" ]]; then
+    copy_tree "$AUDIT_ROOT/$rel" "$CLONE_DIR/$GRAPH_ROOT/V7.4_审核过程/$rel"
+  fi
+done
+
+echo "========== 7. 安全扫描 =========="
 if [[ "$MODE" == "--apply" ]]; then
-  if find "$CLONE_DIR/$ALG_DEST" "$CLONE_DIR/$GRAPH_DEST" -type f \( -name '*.pt' -o -name '*.pth' -o -name '*.safetensors' -o -name '.env' -o -name '*.pem' -o -name '*.key' \) -print -quit 2>/dev/null | grep -q .; then
+  if find "$CLONE_DIR/$ALG_DEST" "$CLONE_DIR/$GRAPH_ROOT" -type f \( -name '*.pt' -o -name '*.pth' -o -name '*.safetensors' -o -name '.env' -o -name '*.pem' -o -name '*.key' \) -print -quit 2>/dev/null | grep -q .; then
     echo "发现禁止同步的权重/密钥文件，停止提交。"
     exit 1
   fi
-  if find "$CLONE_DIR/$ALG_DEST" "$CLONE_DIR/$GRAPH_DEST" -type f -size +95M -print -quit 2>/dev/null | grep -q .; then
+  if find "$CLONE_DIR/$ALG_DEST" "$CLONE_DIR/$GRAPH_ROOT" -type f -size +95M -print -quit 2>/dev/null | grep -q .; then
     echo "发现超过95MiB的文件，停止提交并单独审查。"
     exit 1
   fi
@@ -151,7 +165,7 @@ if [[ "$MODE" == "--dry-run" ]]; then
   exit 0
 fi
 
-echo "========== 7. 同步唯一进度存档到本地解压目录 =========="
+echo "========== 8. 同步唯一进度存档到本地解压目录 =========="
 LOCAL_ARCHIVE="$PROJECT_ROOT/$REMOTE_ARCHIVE"
 REMOTE_TMP="$(mktemp)"
 trap 'rm -f "$REMOTE_TMP"' EXIT
@@ -170,8 +184,8 @@ if git -C "$CLONE_DIR" show "origin/main:$REMOTE_ARCHIVE" > "$REMOTE_TMP"; then
   fi
 fi
 
-echo "========== 8. Git提交与推送 =========="
-git -C "$CLONE_DIR" add "$ALG_DEST" "$GRAPH_DEST"
+echo "========== 9. Git提交与推送 =========="
+git -C "$CLONE_DIR" add "$ALG_DEST" "$GRAPH_ROOT"
 
 if ! git -C "$CLONE_DIR" diff --cached --quiet; then
   git -C "$CLONE_DIR" -c core.quotepath=false status --short
@@ -181,7 +195,7 @@ else
   echo "没有新增或变化的成果文件，无需重复提交。"
 fi
 
-echo "========== 9. 最终状态 =========="
+echo "========== 10. 最终状态 =========="
 git -C "$CLONE_DIR" log -1 --oneline
 git -C "$CLONE_DIR" status --short
 echo "同步脚本执行结束。"
