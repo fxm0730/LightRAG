@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-MODE="\${1:---dry-run}"
+MODE="${1:---dry-run}"
 REPO_URL="https://github.com/fxm0730/LightRAG.git"
-CLONE_DIR="\${HOME}/LightRAG-github-sync"
+CLONE_DIR="${HOME}/LightRAG-github-sync"
 PROJECT_ROOT="/mnt/d/xiangmu/LightRAG-main"
 ALG_ROOT="/home/fangx/bac_gnn_crf_research"
 ALG_RESULTS="/mnt/f/bac_gnn_crf_research/experiments"
@@ -70,11 +70,30 @@ fi
 if [[ "$MODE" == "--apply" ]]; then
   git -C "$CLONE_DIR" fetch origin main
   git -C "$CLONE_DIR" pull --ff-only origin main
+
+  echo "========== 预检：唯一研究进度存档 =========="
+  LOCAL_ARCHIVE="$PROJECT_ROOT/$REMOTE_ARCHIVE"
+  REMOTE_TMP="$(mktemp)"
+  trap 'rm -f "$REMOTE_TMP"' EXIT
+  if ! git -C "$CLONE_DIR" show "origin/main:$REMOTE_ARCHIVE" > "$REMOTE_TMP"; then
+    echo "远程唯一进度存档读取失败，停止同步。"
+    exit 1
+  fi
+  if [[ ! -f "$LOCAL_ARCHIVE" ]]; then
+    echo "本地唯一研究进度存档不存在，停止同步。"
+    exit 1
+  elif ! cmp -s "$REMOTE_TMP" "$LOCAL_ARCHIVE"; then
+    echo "本地与远程唯一研究进度存档不同；尚未复制任何成果，停止以保护本地内容。"
+    diff -u "$REMOTE_TMP" "$LOCAL_ARCHIVE" | head -n 120 || true
+    exit 1
+  fi
+  echo "PASS：本地与远程唯一研究进度存档完全一致。"
 fi
 
 is_excluded_rel() {
   local rel="$1"
   case "$rel" in
+    00_project_management/研究进度存档.md|90_repository_sync/*|20_algorithm/BAC-GNN-CRF/*|\
     */__pycache__/*|__pycache__/*|*/.git/*|.git/*|\
     原始扫描图片/*|*/原始扫描图片/*|\
     raw_scan/*|*/raw_scan/*|raw_scans/*|*/raw_scans/*|\
@@ -95,7 +114,7 @@ is_excluded_rel() {
 }
 
 is_allowed_artifact() {
-  local lower="\${1,,}"
+  local lower="${1,,}"
   case "$lower" in
     *.py|*.md|*.csv|*.json|*.xlsx|*.graphml|*.gexf|*.gephi|*.png|*.docx|*.sh)
       return 0 ;;
@@ -115,11 +134,15 @@ copy_filtered_tree() {
 
   echo "--- $label ---"
   while IFS= read -r -d '' file; do
-    local rel="\${file#"$src_root"/}"
+    local rel="${file#"$src_root"/}"
     local target="$dst_root/$rel"
 
     is_excluded_rel "$rel" && continue
     is_allowed_artifact "$file" || continue
+    if (( $(stat -c %s "$file") > 99614720 )); then
+      printf 'REVIEW_LARGE %s (over 95 MiB; not copied)\n' "$file"
+      continue
+    fi
 
     if [[ "$MODE" == "--dry-run" ]]; then
       if [[ -e "$target" ]]; then
@@ -148,6 +171,10 @@ copy_one_file() {
     echo "未发现单文件来源，跳过：$src"
     return 0
   fi
+  if (( $(stat -c %s "$src") > 99614720 )); then
+    echo "REVIEW_LARGE：单文件超过95 MiB，未复制：$src"
+    return 0
+  fi
   if [[ "$MODE" == "--dry-run" ]]; then
     if [[ -e "$target" ]]; then
       if cmp -s "$src" "$target"; then
@@ -171,8 +198,12 @@ copy_run_metadata() {
   [[ -d "$ALG_RESULTS" ]] || { echo "未发现F盘正式实验目录：$ALG_RESULTS"; return 0; }
   echo "--- F盘正式实验运行摘要与完成凭证 ---"
   while IFS= read -r -d '' file; do
-    local rel="\${file#"$ALG_RESULTS"/}"
+    local rel="${file#"$ALG_RESULTS"/}"
     local target="$CLONE_DIR/$ALG_DEST/reports/run_metadata/$rel"
+    if (( $(stat -c %s "$file") > 99614720 )); then
+      printf 'REVIEW_LARGE %s (over 95 MiB; not copied)\n' "$file"
+      continue
+    fi
     if [[ "$MODE" == "--dry-run" ]]; then
       if [[ -e "$target" ]]; then
         if cmp -s "$file" "$target"; then
@@ -216,8 +247,11 @@ copy_filtered_tree "$FINAL_DELIVERY" "$CLONE_DIR/$GRAPH_ROOT/最终交付补充"
 
 echo "========== 6. 安全扫描 =========="
 MANAGED_PATHS=("$CLONE_DIR/$ALG_DEST" "$CLONE_DIR/$GRAPH_ROOT" "$CLONE_DIR/research_3month")
+if [[ -d "$CLONE_DIR/research/jilin-tongzhi-knowledge-graph/v7.3-baseline-release" ]]; then
+  MANAGED_PATHS+=("$CLONE_DIR/research/jilin-tongzhi-knowledge-graph/v7.3-baseline-release")
+fi
 if [[ "$MODE" == "--apply" ]]; then
-  if find "\${MANAGED_PATHS[@]}" -type f \( \
+  if find "${MANAGED_PATHS[@]}" -type f \( \
     -name '*.pt' -o -name '*.pth' -o -name '*.safetensors' -o -name '*.jsonl' -o \
     -name '.env*' -o -name '*.pem' -o -name '*.key' -o -name '*.token' -o \
     -name '*.secret' -o -name 'id_rsa*' -o -name '*.pdf' -o -name '*.npy' \
@@ -225,7 +259,7 @@ if [[ "$MODE" == "--apply" ]]; then
     echo "发现禁止同步的权重、原始数据、论文全文或密钥文件，停止提交。"
     exit 1
   fi
-  LARGE_FILE="$(find "\${MANAGED_PATHS[@]}" -type f -size +95M -print -quit 2>/dev/null || true)"
+  LARGE_FILE="$(find "${MANAGED_PATHS[@]}" -type f -size +95M -print -quit 2>/dev/null || true)"
   if [[ -n "$LARGE_FILE" ]]; then
     echo "发现超过95MiB的文件，停止提交并单独审查：$LARGE_FILE"
     exit 1
@@ -239,34 +273,16 @@ if [[ "$MODE" == "--dry-run" ]]; then
   exit 0
 fi
 
-echo "========== 7. 唯一进度存档一致性核验（禁止覆盖） =========="
-LOCAL_ARCHIVE="$PROJECT_ROOT/$REMOTE_ARCHIVE"
-REMOTE_TMP="$(mktemp)"
-trap 'rm -f "$REMOTE_TMP"' EXIT
-
-if ! git -C "$CLONE_DIR" show "origin/main:$REMOTE_ARCHIVE" > "$REMOTE_TMP"; then
-  echo "远程唯一进度存档读取失败，停止同步。"
-  exit 1
-fi
-
-if [[ ! -f "$LOCAL_ARCHIVE" ]]; then
-  echo "本地唯一进度存档不存在，不能自动认定同步完成；请先人工核验并恢复唯一存档。"
-  exit 1
-elif cmp -s "$REMOTE_TMP" "$LOCAL_ARCHIVE"; then
-  echo "本地与远程唯一进度存档完全一致。"
-else
-  echo "本地与远程唯一进度存档存在差异；为保护本地研究进度，拒绝自动覆盖并停止提交。"
-  echo "请先比较远程与本地文件的独有内容，再统一到唯一存档。"
-  diff -u "$REMOTE_TMP" "$LOCAL_ARCHIVE" | head -n 120 || true
-  exit 1
-fi
-
-echo "========== 8. 生成SHA256同步清单 =========="
+echo "========== 7. 生成SHA256同步清单 =========="
 MANIFEST="$CLONE_DIR/research_3month/90_repository_sync/local_artifacts_sha256.txt"
 mkdir -p "$(dirname "$MANIFEST")"
 (
   cd "$CLONE_DIR"
-  find "$ALG_DEST" "$GRAPH_ROOT" research_3month -type f \
+  HASH_PATHS=("$ALG_DEST" "$GRAPH_ROOT" research_3month)
+  if [[ -d research/jilin-tongzhi-knowledge-graph/v7.3-baseline-release ]]; then
+    HASH_PATHS+=(research/jilin-tongzhi-knowledge-graph/v7.3-baseline-release)
+  fi
+  find "${HASH_PATHS[@]}" -type f \
     ! -path "research_3month/90_repository_sync/local_artifacts_sha256.txt" \
     -print0 | sort -z | xargs -0 -r sha256sum
 ) > "$MANIFEST"
