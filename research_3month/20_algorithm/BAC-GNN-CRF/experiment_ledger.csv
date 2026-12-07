@@ -1,0 +1,10 @@
+model,seed,completed_epochs,best_epoch,dev_precision,dev_recall,dev_entity_micro_f1,status,notes
+NER-01,20261203,7,4,,,0.8288756167,COMPLETED,"BERT-CRF baseline; test set not used"
+NER-02,20261203,7,4,,,0.8770920502,COMPLETED,"BAC-CRF baseline; current single-seed best"
+NER-03,20261203,9,6,,,0.8731343284,COMPLETED,"Context graph enhanced"
+NER-04,20261203,6,3,,,0.8729693742,COMPLETED,"External 200D semantic features"
+NER-05,20261203,6,3,,,0.8706758914,COMPLETED,"Adaptive gated fusion"
+NER-04,20261204,10,7,0.8602941176470589,0.87828418230563,0.8691960732289732,COMPLETED,"Matched seed; 1910 global steps; test set not used"
+NER-05,20261204,10,7,,,0.86949602,COMPLETED,"Matched seed; integrity and configuration audit passed; test set not used"
+NER-04,20261205,,,,,,,PENDING,"Output directory absent at last check"
+NER-05,20261205,,,,,,,PENDING,"Output directory absent at last check"
