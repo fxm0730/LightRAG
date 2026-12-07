@@ -8,6 +8,7 @@ PROJECT_ROOT="/mnt/d/xiangmu/LightRAG-main"
 ALG_ROOT="/home/fangx/bac_gnn_crf_research"
 ALG_RESULTS="/mnt/f/bac_gnn_crf_research/experiments"
 AUDIT_ROOT="$PROJECT_ROOT/results/audit_v74_military"
+FINAL_DELIVERY="$PROJECT_ROOT/results/final_delivery"
 GRAPH_ROOT="吉林通志知识图谱成果"
 REMOTE_ARCHIVE="research_3month/00_project_management/研究进度存档.md"
 ALG_DEST="research_3month/20_algorithm/BAC-GNN-CRF"
@@ -148,7 +149,33 @@ for rel in \
   fi
 done
 
-echo "========== 7. 安全扫描 =========="
+echo "========== 7. 最终交付目录中的正式文件 =========="
+if [[ -d "$FINAL_DELIVERY" ]]; then
+  while IFS= read -r -d '' file; do
+    rel="${file#"$FINAL_DELIVERY"/}"
+    case "$rel" in
+      backup/*|release_preview_*/*|corrected_text/*|reports/ocr_manual_review/*|reports/original_pdf_pages/*|reports/original_scan_review/*|v7_3/original_page_review/*|v7_3/supplement_14_pages/*)
+        continue
+        ;;
+    esac
+    case "$file" in
+      *.csv|*.json|*.md|*.xlsx|*.graphml|*.gexf|*.gephi|*.png) ;;
+      *) continue ;;
+    esac
+    target="$CLONE_DIR/$GRAPH_ROOT/最终交付补充/$rel"
+    if [[ "$MODE" == "--dry-run" ]]; then
+      printf 'COPY %s -> %s\\n' "$file" "$target"
+    else
+      mkdir -p "$(dirname "$target")"
+      if [[ -e "$target" ]] && ! cmp -s "$file" "$target"; then
+        echo "更新已版本化的最终交付文件：$target"
+      fi
+      install -m 0644 "$file" "$target"
+    fi
+  done < <(find "$FINAL_DELIVERY" -type f -print0)
+fi
+
+echo "========== 8. 安全扫描 =========="
 if [[ "$MODE" == "--apply" ]]; then
   if find "$CLONE_DIR/$ALG_DEST" "$CLONE_DIR/$GRAPH_ROOT" -type f \( -name '*.pt' -o -name '*.pth' -o -name '*.safetensors' -o -name '.env' -o -name '*.pem' -o -name '*.key' \) -print -quit 2>/dev/null | grep -q .; then
     echo "发现禁止同步的权重/密钥文件，停止提交。"
@@ -165,7 +192,7 @@ if [[ "$MODE" == "--dry-run" ]]; then
   exit 0
 fi
 
-echo "========== 8. 同步唯一进度存档到本地解压目录 =========="
+echo "========== 9. 同步唯一进度存档到本地解压目录 =========="
 LOCAL_ARCHIVE="$PROJECT_ROOT/$REMOTE_ARCHIVE"
 REMOTE_TMP="$(mktemp)"
 trap 'rm -f "$REMOTE_TMP"' EXIT
@@ -184,7 +211,7 @@ if git -C "$CLONE_DIR" show "origin/main:$REMOTE_ARCHIVE" > "$REMOTE_TMP"; then
   fi
 fi
 
-echo "========== 9. Git提交与推送 =========="
+echo "========== 10. Git提交与推送 =========="
 git -C "$CLONE_DIR" add "$ALG_DEST" "$GRAPH_ROOT"
 
 if ! git -C "$CLONE_DIR" diff --cached --quiet; then
@@ -195,7 +222,7 @@ else
   echo "没有新增或变化的成果文件，无需重复提交。"
 fi
 
-echo "========== 10. 最终状态 =========="
+echo "========== 11. 最终状态 =========="
 git -C "$CLONE_DIR" log -1 --oneline
 git -C "$CLONE_DIR" status --short
 echo "同步脚本执行结束。"
