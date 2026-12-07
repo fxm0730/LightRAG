@@ -196,23 +196,26 @@ if [[ "$MODE" == "--dry-run" ]]; then
   exit 0
 fi
 
-echo "========== 9. 同步唯一进度存档到本地解压目录 =========="
+echo "========== 9. 唯一进度存档一致性核验（禁止覆盖） =========="
 LOCAL_ARCHIVE="$PROJECT_ROOT/$REMOTE_ARCHIVE"
 REMOTE_TMP="$(mktemp)"
 trap 'rm -f "$REMOTE_TMP"' EXIT
 
-if git -C "$CLONE_DIR" show "origin/main:$REMOTE_ARCHIVE" > "$REMOTE_TMP"; then
-  if grep -q 'CURRENT_PROGRESS_2026_12_07_START' "$REMOTE_TMP"; then
-    if [[ -f "$LOCAL_ARCHIVE" ]] && grep -q 'CURRENT_PROGRESS_2026_12_06_START' "$LOCAL_ARCHIVE"; then
-      mkdir -p "$(dirname "$LOCAL_ARCHIVE")"
-      install -m 0644 "$REMOTE_TMP" "$LOCAL_ARCHIVE"
-      echo "本地唯一进度存档已更新为远程2026-12-07版本。"
-    elif [[ -f "$LOCAL_ARCHIVE" ]] && cmp -s "$REMOTE_TMP" "$LOCAL_ARCHIVE"; then
-      echo "本地唯一进度存档已同步。"
-    else
-      echo "本地进度存档不是已知的2026-12-06旧版；为防止覆盖新内容，跳过自动替换。"
-    fi
-  fi
+if ! git -C "$CLONE_DIR" show "origin/main:$REMOTE_ARCHIVE" > "$REMOTE_TMP"; then
+  echo "远程唯一进度存档读取失败，停止同步。"
+  exit 1
+fi
+
+if [[ ! -f "$LOCAL_ARCHIVE" ]]; then
+  mkdir -p "$(dirname "$LOCAL_ARCHIVE")"
+  install -m 0644 "$REMOTE_TMP" "$LOCAL_ARCHIVE"
+  echo "本地唯一进度存档原先不存在，已从远程恢复；未覆盖任何本地文件。"
+elif cmp -s "$REMOTE_TMP" "$LOCAL_ARCHIVE"; then
+  echo "本地与远程唯一进度存档完全一致。"
+else
+  echo "本地与远程唯一进度存档存在差异；为保护本地研究进度，拒绝自动覆盖并停止提交。"
+  diff -u "$REMOTE_TMP" "$LOCAL_ARCHIVE" | head -n 120 || true
+  exit 1
 fi
 
 echo "========== 10. Git提交与推送 =========="
