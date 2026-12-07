@@ -13,7 +13,6 @@ GRAPH_ROOT="吉林通志知识图谱成果"
 REMOTE_ARCHIVE="research_3month/00_project_management/研究进度存档.md"
 ALG_DEST="research_3month/20_algorithm/BAC-GNN-CRF"
 GRAPH_DEST="$GRAPH_ROOT/V7.3_发布包"
-PLAN_DOCX="/mnt/d/xiangmu/东北民族地方志知识图谱研究规划方案.docx"
 BASELINE_RELEASE="$PROJECT_ROOT/research/jilin-tongzhi-knowledge-graph/v7.3-baseline-release"
 
 command -v git >/dev/null 2>&1 || { echo "缺少git，请先安装git。"; exit 1; }
@@ -108,6 +107,7 @@ is_excluded_rel() {
       return 0 ;;
   esac
   case "$(basename "$rel")" in
+    项目执行原则.md|东北民族地方志知识图谱研究规划方案.docx) return 0 ;;
     *_backup.*|*.bak|*.tmp) return 0 ;;
   esac
   return 1
@@ -116,7 +116,7 @@ is_excluded_rel() {
 is_allowed_artifact() {
   local lower="${1,,}"
   case "$lower" in
-    *.py|*.md|*.csv|*.json|*.xlsx|*.graphml|*.gexf|*.gephi|*.png|*.docx|*.sh)
+    *.py|*.md|*.csv|*.json|*.xlsx|*.graphml|*.gexf|*.gephi|*.png|*.sh)
       return 0 ;;
     *) return 1 ;;
   esac
@@ -164,36 +164,6 @@ copy_filtered_tree() {
   done < <(find "$src_root" -type f -print0)
 }
 
-copy_one_file() {
-  local src="$1"
-  local target="$2"
-  if [[ ! -f "$src" ]]; then
-    echo "未发现单文件来源，跳过：$src"
-    return 0
-  fi
-  if (( $(stat -c %s "$src") > 99614720 )); then
-    echo "REVIEW_LARGE：单文件超过95 MiB，未复制：$src"
-    return 0
-  fi
-  if [[ "$MODE" == "--dry-run" ]]; then
-    if [[ -e "$target" ]]; then
-      if cmp -s "$src" "$target"; then
-        printf 'SAME %s\n' "$src"
-      else
-        printf 'UPDATE %s -> %s\n' "$src" "$target"
-      fi
-    else
-      printf 'COPY %s -> %s\n' "$src" "$target"
-    fi
-  else
-    mkdir -p "$(dirname "$target")"
-    if [[ ! -e "$target" ]] || ! cmp -s "$src" "$target"; then
-      install -m 0644 "$src" "$target"
-      printf 'SYNC %s\n' "$target"
-    fi
-  fi
-}
-
 copy_run_metadata() {
   [[ -d "$ALG_RESULTS" ]] || { echo "未发现F盘正式实验目录：$ALG_RESULTS"; return 0; }
   echo "--- F盘正式实验运行摘要与完成凭证 ---"
@@ -226,7 +196,6 @@ copy_run_metadata() {
 
 echo "========== 1. 项目研究文档与管理资料 =========="
 copy_filtered_tree "$PROJECT_ROOT/research_3month" "$CLONE_DIR/research_3month" "研究规划、项目文档与已完成记录（跳过唯一进度存档、同步脚本和算法镜像目录）"
-copy_one_file "$PLAN_DOCX" "$CLONE_DIR/research_3month/00_project_management/东北民族地方志知识图谱研究规划方案.docx"
 
 echo "========== 2. BAC-GNN-CRF源码与研发文档 =========="
 copy_filtered_tree "$ALG_ROOT/src" "$CLONE_DIR/$ALG_DEST/src" "算法源码"
