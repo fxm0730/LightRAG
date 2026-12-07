@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-MODE="${1:---dry-run}"
+MODE="\${1:---dry-run}"
 REPO_URL="https://github.com/fxm0730/LightRAG.git"
-CLONE_DIR="${HOME}/LightRAG-github-sync"
+CLONE_DIR="\${HOME}/LightRAG-github-sync"
 PROJECT_ROOT="/mnt/d/xiangmu/LightRAG-main"
 ALG_ROOT="/home/fangx/bac_gnn_crf_research"
 ALG_RESULTS="/mnt/f/bac_gnn_crf_research/experiments"
@@ -12,10 +12,13 @@ FINAL_DELIVERY="$PROJECT_ROOT/results/final_delivery"
 GRAPH_ROOT="吉林通志知识图谱成果"
 REMOTE_ARCHIVE="research_3month/00_project_management/研究进度存档.md"
 ALG_DEST="research_3month/20_algorithm/BAC-GNN-CRF"
-GRAPH_DEST="吉林通志知识图谱成果/V7.3_发布包"
+GRAPH_DEST="$GRAPH_ROOT/V7.3_发布包"
+PLAN_DOCX="/mnt/d/xiangmu/东北民族地方志知识图谱研究规划方案.docx"
+BASELINE_RELEASE="$PROJECT_ROOT/research/jilin-tongzhi-knowledge-graph/v7.3-baseline-release"
 
 command -v git >/dev/null 2>&1 || { echo "缺少git，请先安装git。"; exit 1; }
 command -v rsync >/dev/null 2>&1 || { echo "缺少rsync；请执行 sudo apt-get install rsync 后重试。"; exit 1; }
+command -v sha256sum >/dev/null 2>&1 || { echo "缺少sha256sum。"; exit 1; }
 
 if [[ "$MODE" != "--dry-run" && "$MODE" != "--apply" ]]; then
   echo "用法：$0 [--dry-run|--apply]"
@@ -69,134 +72,174 @@ if [[ "$MODE" == "--apply" ]]; then
   git -C "$CLONE_DIR" pull --ff-only origin main
 fi
 
-copy_tree() {
-  local src="$1"
-  local dst="$2"
-  if [[ -d "$src" ]]; then
-    if [[ "$MODE" == "--dry-run" ]]; then
-      rsync -avn --exclude="*.pt" --exclude="*.pth" --exclude="*.safetensors" --exclude="*.jsonl" --exclude=".env*" --exclude="*.pem" --exclude="*.key" "$src/" "$dst/"
-    else
-      mkdir -p "$dst"
-      rsync -av --checksum --exclude="*.pt" --exclude="*.pth" --exclude="*.safetensors" --exclude="*.jsonl" --exclude=".env*" --exclude="*.pem" --exclude="*.key" "$src/" "$dst/"
-    fi
-  fi
+is_excluded_rel() {
+  local rel="$1"
+  case "$rel" in
+    */__pycache__/*|__pycache__/*|*/.git/*|.git/*|\
+    原始扫描图片/*|*/原始扫描图片/*|\
+    raw_scan/*|*/raw_scan/*|raw_scans/*|*/raw_scans/*|\
+    original_scan/*|*/original_scan/*|original_scans/*|*/original_scans/*|\
+    original_pdf_pages/*|*/original_pdf_pages/*|\
+    backup/*|*/backup/*|release_preview_*/*|*/release_preview_*/*|\
+    corrected_text/*|*/corrected_text/*|\
+    reports/ocr_manual_review/*|*/reports/ocr_manual_review/*|\
+    reports/original_scan_review/*|*/reports/original_scan_review/*|\
+    v7_3/original_page_review/*|*/v7_3/original_page_review/*|\
+    v7_3/supplement_14_pages/*|*/v7_3/supplement_14_pages/*)
+      return 0 ;;
+  esac
+  case "$(basename "$rel")" in
+    *_backup.*|*.bak|*.tmp) return 0 ;;
+  esac
+  return 1
 }
 
-copy_selected_files() {
+is_allowed_artifact() {
+  local lower="\${1,,}"
+  case "$lower" in
+    *.py|*.md|*.csv|*.json|*.xlsx|*.graphml|*.gexf|*.gephi|*.png|*.docx|*.sh)
+      return 0 ;;
+    *) return 1 ;;
+  esac
+}
+
+copy_filtered_tree() {
   local src_root="$1"
   local dst_root="$2"
-  local pattern="$3"
-  [[ -d "$src_root" ]] || return 0
+  local label="$3"
+
+  if [[ ! -d "$src_root" ]]; then
+    echo "未发现来源，跳过：$src_root"
+    return 0
+  fi
+
+  echo "--- $label ---"
   while IFS= read -r -d '' file; do
-    local rel="${file#"$src_root"/}"
+    local rel="\${file#"$src_root"/}"
     local target="$dst_root/$rel"
+
+    is_excluded_rel "$rel" && continue
+    is_allowed_artifact "$file" || continue
+
     if [[ "$MODE" == "--dry-run" ]]; then
-      printf 'COPY %s -> %s\n' "$file" "$target"
+      if [[ -e "$target" ]]; then
+        if cmp -s "$file" "$target"; then
+          printf 'SAME %s\n' "$file"
+        else
+          printf 'UPDATE %s -> %s\n' "$file" "$target"
+        fi
+      else
+        printf 'COPY %s -> %s\n' "$file" "$target"
+      fi
     else
       mkdir -p "$(dirname "$target")"
-      if [[ -e "$target" ]] && ! cmp -s "$file" "$target"; then
-        echo "目标文件已存在且内容不同，拒绝静默覆盖：$target"
-        exit 1
+      if [[ ! -e "$target" ]] || ! cmp -s "$file" "$target"; then
+        install -m 0644 "$file" "$target"
+        printf 'SYNC %s\n' "$target"
       fi
-      install -m 0644 "$file" "$target"
     fi
-  done < <(find "$src_root" -type f -name "$pattern" ! -path '*/__pycache__/*' -print0)
+  done < <(find "$src_root" -type f -print0)
 }
 
-echo "========== 1. 算法源码 =========="
-copy_selected_files "$ALG_ROOT/src" "$CLONE_DIR/$ALG_DEST/src" "*.py"
-copy_selected_files "$ALG_ROOT/docs" "$CLONE_DIR/$ALG_DEST/docs" "*.md"
-copy_selected_files "$ALG_ROOT/experiments" "$CLONE_DIR/$ALG_DEST/experiments" "*.py"
+copy_one_file() {
+  local src="$1"
+  local target="$2"
+  if [[ ! -f "$src" ]]; then
+    echo "未发现单文件来源，跳过：$src"
+    return 0
+  fi
+  if [[ "$MODE" == "--dry-run" ]]; then
+    if [[ -e "$target" ]]; then
+      if cmp -s "$src" "$target"; then
+        printf 'SAME %s\n' "$src"
+      else
+        printf 'UPDATE %s -> %s\n' "$src" "$target"
+      fi
+    else
+      printf 'COPY %s -> %s\n' "$src" "$target"
+    fi
+  else
+    mkdir -p "$(dirname "$target")"
+    if [[ ! -e "$target" ]] || ! cmp -s "$src" "$target"; then
+      install -m 0644 "$src" "$target"
+      printf 'SYNC %s\n' "$target"
+    fi
+  fi
+}
 
-echo "========== 2. 算法验证报告 =========="
-copy_selected_files "$ALG_ROOT/experiments/model_validation" "$CLONE_DIR/$ALG_DEST/reports/model_validation" "*.json"
-copy_selected_files "$ALG_ROOT/experiments/baseline_comparison" "$CLONE_DIR/$ALG_DEST/reports/baseline_comparison" "*.json"
-
-echo "========== 3. 正式实验运行摘要与完成凭证 =========="
-if [[ -d "$ALG_RESULTS" ]]; then
+copy_run_metadata() {
+  [[ -d "$ALG_RESULTS" ]] || { echo "未发现F盘正式实验目录：$ALG_RESULTS"; return 0; }
+  echo "--- F盘正式实验运行摘要与完成凭证 ---"
   while IFS= read -r -d '' file; do
-    rel="${file#"$ALG_RESULTS"/}"
-    target="$CLONE_DIR/$ALG_DEST/reports/run_metadata/$rel"
+    local rel="\${file#"$ALG_RESULTS"/}"
+    local target="$CLONE_DIR/$ALG_DEST/reports/run_metadata/$rel"
     if [[ "$MODE" == "--dry-run" ]]; then
-      printf 'COPY %s -> %s\n' "$file" "$target"
+      if [[ -e "$target" ]]; then
+        if cmp -s "$file" "$target"; then
+          printf 'SAME %s\n' "$file"
+        else
+          printf 'UPDATE %s -> %s\n' "$file" "$target"
+        fi
+      else
+        printf 'COPY %s -> %s\n' "$file" "$target"
+      fi
     else
       mkdir -p "$(dirname "$target")"
-      if [[ -e "$target" ]] && ! cmp -s "$file" "$target"; then
-        echo "运行摘要已存在且内容不同，拒绝覆盖：$target"
-        exit 1
+      if [[ ! -e "$target" ]] || ! cmp -s "$file" "$target"; then
+        install -m 0644 "$file" "$target"
+        printf 'SYNC %s\n' "$target"
       fi
-      install -m 0644 "$file" "$target"
     fi
   done < <(find "$ALG_RESULTS" -type f \( -name 'run_manifest.json' -o -name 'final_summary.json' -o -name '*.complete.json' \) -print0)
-fi
+}
 
-echo "========== 4. 数据审计摘要 =========="
-copy_selected_files "$ALG_ROOT/datasets/derived" "$CLONE_DIR/$ALG_DEST/reports/data_audits" "*summary*.json"
-copy_selected_files "$ALG_ROOT/datasets/derived" "$CLONE_DIR/$ALG_DEST/reports/data_audits" "*manifest*.json"
+echo "========== 1. 项目研究文档与管理资料 =========="
+copy_filtered_tree "$PROJECT_ROOT/research_3month" "$CLONE_DIR/research_3month" "研究规划、项目文档与已完成记录（跳过唯一进度存档、同步脚本和算法镜像目录）"
+copy_one_file "$PLAN_DOCX" "$CLONE_DIR/research_3month/00_project_management/东北民族地方志知识图谱研究规划方案.docx"
 
-echo "========== 5. 吉林通志V7.3发布包 =========="
-if [[ -d "$PROJECT_ROOT/github_release_jilin" ]]; then
-  copy_tree "$PROJECT_ROOT/github_release_jilin" "$CLONE_DIR/$GRAPH_DEST"
-else
-  echo "未发现github_release_jilin，跳过该来源。"
-fi
+echo "========== 2. BAC-GNN-CRF源码与研发文档 =========="
+copy_filtered_tree "$ALG_ROOT/src" "$CLONE_DIR/$ALG_DEST/src" "算法源码"
+copy_filtered_tree "$ALG_ROOT/docs" "$CLONE_DIR/$ALG_DEST/docs" "算法研发文档（仅可公开的MD文档；不复制论文全文TXT）"
+copy_filtered_tree "$ALG_ROOT/experiments" "$CLONE_DIR/$ALG_DEST/experiments" "算法实验脚本、审核表、分析报告与结构化结果"
+copy_filtered_tree "$ALG_ROOT/datasets/derived" "$CLONE_DIR/$ALG_DEST/reports/data_audits" "派生数据审计摘要与表格（排除JSONL原始/派生数据和二进制数组）"
+copy_run_metadata
 
-echo "========== 6. 吉林通志V7.4已验收审核成果 =========="
-for rel in \
-  run10_15_final_consistency_audit \
-  run11_2_first_batch_source_matching \
-  run11_3_master_audit_ledger \
-  run11_4_full_relation_risk_screening \
-  run11_4_1_rule_validation; do
-  if [[ -d "$AUDIT_ROOT/$rel" ]]; then
-    copy_tree "$AUDIT_ROOT/$rel" "$CLONE_DIR/$GRAPH_ROOT/V7.4_审核过程/$rel"
-  fi
-done
+echo "========== 3. 吉林通志V7.3发布包与基准成果 =========="
+copy_filtered_tree "$PROJECT_ROOT/github_release_jilin" "$CLONE_DIR/$GRAPH_DEST" "V7.3正式发布包"
+copy_filtered_tree "$BASELINE_RELEASE" "$CLONE_DIR/research/jilin-tongzhi-knowledge-graph/v7.3-baseline-release" "V7.3基准发布目录（如存在）"
 
-echo "========== 7. 最终交付目录中的正式文件 =========="
-if [[ -d "$FINAL_DELIVERY" ]]; then
-  while IFS= read -r -d '' file; do
-    rel="${file#"$FINAL_DELIVERY"/}"
-    case "$rel" in
-      backup/*|release_preview_*/*|corrected_text/*|reports/ocr_manual_review/*|reports/original_pdf_pages/*|reports/original_scan_review/*|v7_3/original_page_review/*|v7_3/supplement_14_pages/*)
-        continue
-        ;;
-    esac
-    case "$file" in
-      *.csv|*.json|*.md|*.xlsx|*.graphml|*.gexf|*.gephi|*.png) ;;
-      *) continue ;;
-    esac
-    target="$CLONE_DIR/$GRAPH_ROOT/最终交付补充/$rel"
-    if [[ "$MODE" == "--dry-run" ]]; then
-      printf 'COPY %s -> %s\n' "$file" "$target"
-    else
-      mkdir -p "$(dirname "$target")"
-      if [[ -e "$target" ]] && ! cmp -s "$file" "$target"; then
-        echo "更新已版本化的最终交付文件：$target"
-      fi
-      install -m 0644 "$file" "$target"
-    fi
-  done < <(find "$FINAL_DELIVERY" -type f -print0)
-fi
+echo "========== 4. 吉林通志V7.4全量审核过程归档 =========="
+copy_filtered_tree "$AUDIT_ROOT" "$CLONE_DIR/$GRAPH_ROOT/V7.4_审核过程/全量过程归档" "V7.4全量审核过程（保留候选/待审核状态；排除原始扫描图片、备份和临时文件）"
 
-echo "========== 8. 安全扫描 =========="
+echo "========== 5. 吉林通志最终交付成果 =========="
+copy_filtered_tree "$FINAL_DELIVERY" "$CLONE_DIR/$GRAPH_ROOT/最终交付补充" "最终交付目录（CSV/JSON/MD/XLSX/GraphML/GEXF/Gephi/PNG；排除原始扫描、备份和预览）"
+
+echo "========== 6. 安全扫描 =========="
+MANAGED_PATHS=("$CLONE_DIR/$ALG_DEST" "$CLONE_DIR/$GRAPH_ROOT" "$CLONE_DIR/research_3month")
 if [[ "$MODE" == "--apply" ]]; then
-  if find "$CLONE_DIR/$ALG_DEST" "$CLONE_DIR/$GRAPH_ROOT" -type f \( -name '*.pt' -o -name '*.pth' -o -name '*.safetensors' -o -name '*.jsonl' -o -name '.env*' -o -name '*.pem' -o -name '*.key' -o -name '*.token' -o -name '*.secret' -o -name 'id_rsa*' \) -print -quit 2>/dev/null | grep -q .; then
-    echo "发现禁止同步的权重/密钥文件，停止提交。"
+  if find "\${MANAGED_PATHS[@]}" -type f \( \
+    -name '*.pt' -o -name '*.pth' -o -name '*.safetensors' -o -name '*.jsonl' -o \
+    -name '.env*' -o -name '*.pem' -o -name '*.key' -o -name '*.token' -o \
+    -name '*.secret' -o -name 'id_rsa*' -o -name '*.pdf' -o -name '*.npy' \
+  \) -print -quit 2>/dev/null | grep -q .; then
+    echo "发现禁止同步的权重、原始数据、论文全文或密钥文件，停止提交。"
     exit 1
   fi
-  if find "$CLONE_DIR/$ALG_DEST" "$CLONE_DIR/$GRAPH_ROOT" -type f -size +95M -print -quit 2>/dev/null | grep -q .; then
-    echo "发现超过95MiB的文件，停止提交并单独审查。"
+  LARGE_FILE="$(find "\${MANAGED_PATHS[@]}" -type f -size +95M -print -quit 2>/dev/null || true)"
+  if [[ -n "$LARGE_FILE" ]]; then
+    echo "发现超过95MiB的文件，停止提交并单独审查：$LARGE_FILE"
     exit 1
   fi
 fi
 
 if [[ "$MODE" == "--dry-run" ]]; then
-  echo "预览结束。确认清单后运行：$0 --apply"
+  echo "========== 7. 预览统计 =========="
+  echo "请在终端中另行运行grep统计20261205与run11_5命中情况。"
+  echo "预览结束。确认COPY/UPDATE清单和安全范围后运行：$0 --apply"
   exit 0
 fi
 
-echo "========== 9. 唯一进度存档一致性核验（禁止覆盖） =========="
+echo "========== 7. 唯一进度存档一致性核验（禁止覆盖） =========="
 LOCAL_ARCHIVE="$PROJECT_ROOT/$REMOTE_ARCHIVE"
 REMOTE_TMP="$(mktemp)"
 trap 'rm -f "$REMOTE_TMP"' EXIT
@@ -207,29 +250,58 @@ if ! git -C "$CLONE_DIR" show "origin/main:$REMOTE_ARCHIVE" > "$REMOTE_TMP"; the
 fi
 
 if [[ ! -f "$LOCAL_ARCHIVE" ]]; then
-  mkdir -p "$(dirname "$LOCAL_ARCHIVE")"
-  install -m 0644 "$REMOTE_TMP" "$LOCAL_ARCHIVE"
-  echo "本地唯一进度存档原先不存在，已从远程恢复；未覆盖任何本地文件。"
+  echo "本地唯一进度存档不存在，不能自动认定同步完成；请先人工核验并恢复唯一存档。"
+  exit 1
 elif cmp -s "$REMOTE_TMP" "$LOCAL_ARCHIVE"; then
   echo "本地与远程唯一进度存档完全一致。"
 else
   echo "本地与远程唯一进度存档存在差异；为保护本地研究进度，拒绝自动覆盖并停止提交。"
+  echo "请先比较远程与本地文件的独有内容，再统一到唯一存档。"
   diff -u "$REMOTE_TMP" "$LOCAL_ARCHIVE" | head -n 120 || true
   exit 1
 fi
 
-echo "========== 10. Git提交与推送 =========="
-git -C "$CLONE_DIR" add "$ALG_DEST" "$GRAPH_ROOT"
+echo "========== 8. 生成SHA256同步清单 =========="
+MANIFEST="$CLONE_DIR/research_3month/90_repository_sync/local_artifacts_sha256.txt"
+mkdir -p "$(dirname "$MANIFEST")"
+(
+  cd "$CLONE_DIR"
+  find "$ALG_DEST" "$GRAPH_ROOT" research_3month -type f \
+    ! -path "research_3month/90_repository_sync/local_artifacts_sha256.txt" \
+    -print0 | sort -z | xargs -0 -r sha256sum
+) > "$MANIFEST"
+(
+  cd "$CLONE_DIR"
+  sha256sum -c research_3month/90_repository_sync/local_artifacts_sha256.txt
+)
+
+echo "========== 9. Git提交与推送 =========="
+git -C "$CLONE_DIR" add -A -- "$ALG_DEST" "$GRAPH_ROOT" research_3month
+if [[ -d "$CLONE_DIR/research/jilin-tongzhi-knowledge-graph/v7.3-baseline-release" ]]; then
+  git -C "$CLONE_DIR" add -A -- research/jilin-tongzhi-knowledge-graph/v7.3-baseline-release
+fi
 
 if ! git -C "$CLONE_DIR" diff --cached --quiet; then
   git -C "$CLONE_DIR" -c core.quotepath=false status --short
-  git -C "$CLONE_DIR" commit -m "research: sync verified BAC-GNN-CRF and Jilin Tongzhi artifacts"
+  git -C "$CLONE_DIR" commit -m "research: sync verified algorithm, graph, audit and project artifacts"
   git -C "$CLONE_DIR" push origin main
 else
   echo "没有新增或变化的成果文件，无需重复提交。"
 fi
 
-echo "========== 11. 最终状态 =========="
-git -C "$CLONE_DIR" log -1 --oneline
+echo "========== 10. 远程同步状态核验 =========="
+git -C "$CLONE_DIR" fetch origin main
+LOCAL_HEAD="$(git -C "$CLONE_DIR" rev-parse HEAD)"
+REMOTE_HEAD="$(git -C "$CLONE_DIR" rev-parse origin/main)"
+if [[ "$LOCAL_HEAD" != "$REMOTE_HEAD" ]]; then
+  echo "本地HEAD与远程main不一致，推送验收失败。"
+  exit 1
+fi
 git -C "$CLONE_DIR" status --short
+if [[ -n "$(git -C "$CLONE_DIR" status --porcelain)" ]]; then
+  echo "同步仓库仍有未提交改动，验收失败。"
+  exit 1
+fi
+echo "PASS：本地HEAD与origin/main一致；工作区干净。"
+echo "SHA256清单：$MANIFEST"
 echo "同步脚本执行结束。"
