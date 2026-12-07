@@ -1,0 +1,73 @@
+{
+  "scheme": "BIO",
+  "entity_types": [
+    "BOO",
+    "JOB",
+    "LOC",
+    "ORG",
+    "PER",
+    "WAR"
+  ],
+  "num_labels": 13,
+  "label2id": {
+    "O": 0,
+    "B-BOO": 1,
+    "I-BOO": 2,
+    "B-JOB": 3,
+    "I-JOB": 4,
+    "B-LOC": 5,
+    "I-LOC": 6,
+    "B-ORG": 7,
+    "I-ORG": 8,
+    "B-PER": 9,
+    "I-PER": 10,
+    "B-WAR": 11,
+    "I-WAR": 12
+  },
+  "id2label": {
+    "0": "O",
+    "1": "B-BOO",
+    "2": "I-BOO",
+    "3": "B-JOB",
+    "4": "I-JOB",
+    "5": "B-LOC",
+    "6": "I-LOC",
+    "7": "B-ORG",
+    "8": "I-ORG",
+    "9": "B-PER",
+    "10": "I-PER",
+    "11": "B-WAR",
+    "12": "I-WAR"
+  },
+  "observed_label_counts": {
+    "O": 123967,
+    "B-PER": 11533,
+    "I-PER": 9942,
+    "B-ORG": 2041,
+    "I-ORG": 494,
+    "B-LOC": 3624,
+    "I-LOC": 3049,
+    "B-JOB": 2256,
+    "I-JOB": 5535,
+    "B-WAR": 6,
+    "I-WAR": 17,
+    "B-BOO": 119,
+    "I-BOO": 266
+  },
+  "valid_sample_label_counts": {
+    "O": 123872,
+    "B-PER": 11517,
+    "I-PER": 9922,
+    "B-ORG": 2041,
+    "I-ORG": 494,
+    "B-LOC": 3619,
+    "I-LOC": 3044,
+    "B-JOB": 2253,
+    "I-JOB": 5525,
+    "B-WAR": 6,
+    "I-WAR": 17,
+    "B-BOO": 117,
+    "I-BOO": 254
+  },
+  "label_mapping_policy": "保留C-CLUE原始合法实体类型，不自动映射到吉林通志Schema"
+}

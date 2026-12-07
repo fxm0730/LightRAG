@@ -1,0 +1,1114 @@
+{
+  "task": "ALG-10.5",
+  "version": "1.0",
+  "evaluation_split": "dev",
+  "analysis_method": "paired_entity_overlap_diagnosis",
+  "samples": 189,
+  "baseline": "NER-02",
+  "target": "NER-04",
+  "lost_correct_entities": 69,
+  "error_categories": {
+    "TYPE_ERROR": 20,
+    "NO_OVERLAPPING_PREDICTION": 37,
+    "BOUNDARY_ERROR": 11,
+    "BOUNDARY_AND_TYPE_ERROR": 1
+  },
+  "per_entity_type": {
+    "LOC": {
+      "TYPE_ERROR": 3,
+      "NO_OVERLAPPING_PREDICTION": 13,
+      "BOUNDARY_ERROR": 4
+    },
+    "JOB": {
+      "NO_OVERLAPPING_PREDICTION": 3
+    },
+    "PER": {
+      "NO_OVERLAPPING_PREDICTION": 14,
+      "BOUNDARY_ERROR": 6,
+      "BOUNDARY_AND_TYPE_ERROR": 1
+    },
+    "ORG": {
+      "TYPE_ERROR": 17,
+      "NO_OVERLAPPING_PREDICTION": 7,
+      "BOUNDARY_ERROR": 1
+    }
+  },
+  "recovered_by_intervention": {
+    "ZERO_EXTERNAL_VECTOR": 1,
+    "SELF_LOOP_ONLY": 2,
+    "WITHOUT_GNN_FUSION": 3
+  },
+  "error_records": [
+    {
+      "sample_id": "CCLUE-NER-00149",
+      "source_group": "CHAPTER-0003",
+      "entity": "魏",
+      "type": "LOC",
+      "start": 38,
+      "end": 39,
+      "error_category": "TYPE_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 38,
+          "end": 39,
+          "type": "ORG",
+          "text": "魏"
+        }
+      ],
+      "recovered_by": [],
+      "context": "，谓人曰“亚次斗鸡小儿耳，何足惧哉”梁分魏、相六州为两镇，惧魏军不从，遣彦章将五百"
+    },
+    {
+      "sample_id": "CCLUE-NER-00151",
+      "source_group": "CHAPTER-0003",
+      "entity": "河南",
+      "type": "LOC",
+      "start": 19,
+      "end": 21,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "是时，晋已尽有河北，以铁锁断德胜口，筑河南、北为两城，号“夹寨”。而梁末帝昏乱，小"
+    },
+    {
+      "sample_id": "CCLUE-NER-00158",
+      "source_group": "CHAPTER-0003",
+      "entity": "杨刘",
+      "type": "LOC",
+      "start": 63,
+      "end": 65,
+      "error_category": "BOUNDARY_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 63,
+          "end": 64,
+          "type": "LOC",
+          "text": "杨"
+        }
+      ],
+      "recovered_by": [],
+      "context": "至军，独赐劳凝而不及彦章，军士皆失色。及杨刘之败也，凝乃上书言“彦章使酒轻敌而至于败"
+    },
+    {
+      "sample_id": "CCLUE-NER-00165",
+      "source_group": "CHAPTER-0003",
+      "entity": "裨将",
+      "type": "JOB",
+      "start": 16,
+      "end": 18,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "庄宗以李嗣昭为昭义军节度使，约以裨将守泽州。嗣昭卒，其子继韬以泽、潞叛降于梁"
+    },
+    {
+      "sample_id": "CCLUE-NER-00169",
+      "source_group": "CHAPTER-0003",
+      "entity": "淝河",
+      "type": "LOC",
+      "start": 71,
+      "end": 73,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "阳。世宗攻寿州，围之数重，以方舟载炮，自淝河中流击其城。"
+    },
+    {
+      "sample_id": "CCLUE-NER-00170",
+      "source_group": "CHAPTER-0003",
+      "entity": "淝河",
+      "type": "LOC",
+      "start": 35,
+      "end": 37,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "为“竹龙”，载甲士以攻之，又决其水砦入于淝河。"
+    },
+    {
+      "sample_id": "CCLUE-NER-00171",
+      "source_group": "CHAPTER-0003",
+      "entity": "淮",
+      "type": "LOC",
+      "start": 35,
+      "end": 36,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "，而岁大暑，霖雨弥旬，周兵营寨水深数尺，淮、淝暴涨，炮舟竹龙皆飘南岸，为景兵所焚，"
+    },
+    {
+      "sample_id": "CCLUE-NER-00171",
+      "source_group": "CHAPTER-0003",
+      "entity": "淝",
+      "type": "LOC",
+      "start": 37,
+      "end": 38,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "岁大暑，霖雨弥旬，周兵营寨水深数尺，淮、淝暴涨，炮舟竹龙皆飘南岸，为景兵所焚，周兵"
+    },
+    {
+      "sample_id": "CCLUE-NER-00173",
+      "source_group": "CHAPTER-0003",
+      "entity": "淮上",
+      "type": "LOC",
+      "start": 9,
+      "end": 11,
+      "error_category": "BOUNDARY_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 9,
+          "end": 10,
+          "type": "LOC",
+          "text": "淮"
+        }
+      ],
+      "recovered_by": [],
+      "context": "明年正月，世宗复至淮上，尽破紫金山砦，坏其夹道，景兵大败，诸将"
+    },
+    {
+      "sample_id": "CCLUE-NER-00275",
+      "source_group": "CHAPTER-0007",
+      "entity": "田单",
+      "type": "PER",
+      "start": 5,
+      "end": 7,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "卷八十二·田单列传第二十二田单者，齐诸田疏属也。湣王时"
+    },
+    {
+      "sample_id": "CCLUE-NER-00287",
+      "source_group": "CHAPTER-0007",
+      "entity": "田单",
+      "type": "PER",
+      "start": 43,
+      "end": 45,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "如处女，適人开户。后如脱兔，適不及距：其田单之谓邪。"
+    },
+    {
+      "sample_id": "CCLUE-NER-00298",
+      "source_group": "CHAPTER-0008",
+      "entity": "并汾",
+      "type": "LOC",
+      "start": 37,
+      "end": 39,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "阳，王报曰“夷门，太祖所以兴王业也，北拒并汾，东至淮海，国家藩镇，多在东方，命将出师"
+    },
+    {
+      "sample_id": "CCLUE-NER-00298",
+      "source_group": "CHAPTER-0008",
+      "entity": "淮海",
+      "type": "LOC",
+      "start": 42,
+      "end": 44,
+      "error_category": "BOUNDARY_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 42,
+          "end": 43,
+          "type": "LOC",
+          "text": "淮"
+        }
+      ],
+      "recovered_by": [
+        "WITHOUT_GNN_FUSION"
+      ],
+      "context": "“夷门，太祖所以兴王业也，北拒并汾，东至淮海，国家藩镇，多在东方，命将出师，利于便近"
+    },
+    {
+      "sample_id": "CCLUE-NER-00308",
+      "source_group": "CHAPTER-0008",
+      "entity": "陈州",
+      "type": "LOC",
+      "start": 4,
+      "end": 6,
+      "error_category": "TYPE_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 4,
+          "end": 6,
+          "type": "ORG",
+          "text": "陈州"
+        }
+      ],
+      "recovered_by": [],
+      "context": "秋七月，陈州妖贼母乙自称天子。九月庚寅，供奉官郎公远"
+    },
+    {
+      "sample_id": "CCLUE-NER-00734",
+      "source_group": "CHAPTER-0016",
+      "entity": "后稷",
+      "type": "PER",
+      "start": 9,
+      "end": 11,
+      "error_category": "BOUNDARY_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 8,
+          "end": 11,
+          "type": "PER",
+          "text": "周后稷"
+        }
+      ],
+      "recovered_by": [
+        "ZERO_EXTERNAL_VECTOR",
+        "SELF_LOOP_ONLY",
+        "WITHOUT_GNN_FUSION"
+      ],
+      "context": "卷四·周本纪第四周后稷，名弃。其母有邰氏女，曰姜原。姜原为帝喾"
+    },
+    {
+      "sample_id": "CCLUE-NER-00741",
+      "source_group": "CHAPTER-0016",
+      "entity": "豳",
+      "type": "LOC",
+      "start": 26,
+      "end": 27,
+      "error_category": "TYPE_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 26,
+          "end": 27,
+          "type": "ORG",
+          "text": "豳"
+        }
+      ],
+      "recovered_by": [],
+      "context": "，杀人父子而君之，予不忍为”乃与私属遂去豳，度漆、沮，逾梁山，止於岐下。豳人举国扶"
+    },
+    {
+      "sample_id": "CCLUE-NER-00745",
+      "source_group": "CHAPTER-0016",
+      "entity": "辛甲大夫",
+      "type": "PER",
+      "start": 13,
+      "end": 17,
+      "error_category": "BOUNDARY_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 13,
+          "end": 15,
+          "type": "PER",
+          "text": "辛甲"
+        }
+      ],
+      "recovered_by": [],
+      "context": "太颠、闳夭、散宜生、鬻子、辛甲大夫之徒皆往归之。崇侯虎谮西伯於殷纣曰“西伯"
+    },
+    {
+      "sample_id": "CCLUE-NER-00746",
+      "source_group": "CHAPTER-0016",
+      "entity": "有莘氏",
+      "type": "ORG",
+      "start": 9,
+      "end": 12,
+      "error_category": "TYPE_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 9,
+          "end": 12,
+          "type": "PER",
+          "text": "有莘氏"
+        }
+      ],
+      "recovered_by": [],
+      "context": "闳夭之徒患之。乃求有莘氏美女，骊戎之文马，有熊九驷，他奇怪物，因"
+    },
+    {
+      "sample_id": "CCLUE-NER-00750",
+      "source_group": "CHAPTER-0016",
+      "entity": "羑里",
+      "type": "LOC",
+      "start": 11,
+      "end": 13,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "西伯盖即位五十年。其囚羑里，盖益易之八卦为六十四卦。诗人道西伯，盖"
+    },
+    {
+      "sample_id": "CCLUE-NER-00750",
+      "source_group": "CHAPTER-0016",
+      "entity": "芮",
+      "type": "ORG",
+      "start": 42,
+      "end": 43,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "十四卦。诗人道西伯，盖受命之年称王而断虞芮之讼。后十年而崩，谥为文王。改法度，制正"
+    },
+    {
+      "sample_id": "CCLUE-NER-00751",
+      "source_group": "CHAPTER-0016",
+      "entity": "毕",
+      "type": "LOC",
+      "start": 8,
+      "end": 9,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "九年，武王上祭于毕。东观兵，至于盟津。为文王木主，载以车，"
+    },
+    {
+      "sample_id": "CCLUE-NER-00754",
+      "source_group": "CHAPTER-0016",
+      "entity": "盟津",
+      "type": "LOC",
+      "start": 66,
+      "end": 68,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "千人，以东伐纣。十一年十二月戊午，师毕渡盟津，诸侯咸会。"
+    },
+    {
+      "sample_id": "CCLUE-NER-00757",
+      "source_group": "CHAPTER-0016",
+      "entity": "千夫长",
+      "type": "JOB",
+      "start": 21,
+      "end": 24,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "有国冢君，司徒、司马、司空，亚旅、师氏，千夫长、百夫长，及庸、蜀、羌、髳、微、纑、彭、"
+    },
+    {
+      "sample_id": "CCLUE-NER-00757",
+      "source_group": "CHAPTER-0016",
+      "entity": "庸",
+      "type": "ORG",
+      "start": 30,
+      "end": 31,
+      "error_category": "TYPE_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 30,
+          "end": 31,
+          "type": "LOC",
+          "text": "庸"
+        }
+      ],
+      "recovered_by": [],
+      "context": "马、司空，亚旅、师氏，千夫长、百夫长，及庸、蜀、羌、髳、微、纑、彭、濮人，称尔戈，"
+    },
+    {
+      "sample_id": "CCLUE-NER-00757",
+      "source_group": "CHAPTER-0016",
+      "entity": "蜀",
+      "type": "ORG",
+      "start": 32,
+      "end": 33,
+      "error_category": "TYPE_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 32,
+          "end": 33,
+          "type": "LOC",
+          "text": "蜀"
+        }
+      ],
+      "recovered_by": [],
+      "context": "司空，亚旅、师氏，千夫长、百夫长，及庸、蜀、羌、髳、微、纑、彭、濮人，称尔戈，比尔"
+    },
+    {
+      "sample_id": "CCLUE-NER-00757",
+      "source_group": "CHAPTER-0016",
+      "entity": "羌",
+      "type": "ORG",
+      "start": 34,
+      "end": 35,
+      "error_category": "TYPE_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 34,
+          "end": 35,
+          "type": "LOC",
+          "text": "羌"
+        }
+      ],
+      "recovered_by": [],
+      "context": "，亚旅、师氏，千夫长、百夫长，及庸、蜀、羌、髳、微、纑、彭、濮人，称尔戈，比尔干，"
+    },
+    {
+      "sample_id": "CCLUE-NER-00757",
+      "source_group": "CHAPTER-0016",
+      "entity": "髳",
+      "type": "ORG",
+      "start": 36,
+      "end": 37,
+      "error_category": "TYPE_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 36,
+          "end": 37,
+          "type": "LOC",
+          "text": "髳"
+        }
+      ],
+      "recovered_by": [],
+      "context": "旅、师氏，千夫长、百夫长，及庸、蜀、羌、髳、微、纑、彭、濮人，称尔戈，比尔干，立尔"
+    },
+    {
+      "sample_id": "CCLUE-NER-00757",
+      "source_group": "CHAPTER-0016",
+      "entity": "微",
+      "type": "ORG",
+      "start": 38,
+      "end": 39,
+      "error_category": "TYPE_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 38,
+          "end": 39,
+          "type": "LOC",
+          "text": "微"
+        }
+      ],
+      "recovered_by": [],
+      "context": "师氏，千夫长、百夫长，及庸、蜀、羌、髳、微、纑、彭、濮人，称尔戈，比尔干，立尔矛，"
+    },
+    {
+      "sample_id": "CCLUE-NER-00757",
+      "source_group": "CHAPTER-0016",
+      "entity": "纑",
+      "type": "ORG",
+      "start": 40,
+      "end": 41,
+      "error_category": "TYPE_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 40,
+          "end": 41,
+          "type": "LOC",
+          "text": "纑"
+        }
+      ],
+      "recovered_by": [],
+      "context": "，千夫长、百夫长，及庸、蜀、羌、髳、微、纑、彭、濮人，称尔戈，比尔干，立尔矛，予其"
+    },
+    {
+      "sample_id": "CCLUE-NER-00757",
+      "source_group": "CHAPTER-0016",
+      "entity": "彭",
+      "type": "ORG",
+      "start": 42,
+      "end": 43,
+      "error_category": "TYPE_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 42,
+          "end": 43,
+          "type": "LOC",
+          "text": "彭"
+        }
+      ],
+      "recovered_by": [],
+      "context": "夫长、百夫长，及庸、蜀、羌、髳、微、纑、彭、濮人，称尔戈，比尔干，立尔矛，予其誓”"
+    },
+    {
+      "sample_id": "CCLUE-NER-00763",
+      "source_group": "CHAPTER-0016",
+      "entity": "毛叔郑",
+      "type": "PER",
+      "start": 0,
+      "end": 3,
+      "error_category": "BOUNDARY_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 0,
+          "end": 2,
+          "type": "PER",
+          "text": "毛叔"
+        }
+      ],
+      "recovered_by": [],
+      "context": "毛叔郑奉明水，卫康叔封布兹，召公奭赞采，师尚父"
+    },
+    {
+      "sample_id": "CCLUE-NER-00768",
+      "source_group": "CHAPTER-0016",
+      "entity": "洛汭",
+      "type": "LOC",
+      "start": 78,
+      "end": 80,
+      "error_category": "BOUNDARY_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 78,
+          "end": 79,
+          "type": "LOC",
+          "text": "洛"
+        }
+      ],
+      "recovered_by": [],
+      "context": "日夜劳来定我西土，我维显服，及德方明。自洛汭延于伊汭，居易毋固，其有夏之居。"
+    },
+    {
+      "sample_id": "CCLUE-NER-00768",
+      "source_group": "CHAPTER-0016",
+      "entity": "伊汭",
+      "type": "LOC",
+      "start": 82,
+      "end": 84,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "定我西土，我维显服，及德方明。自洛汭延于伊汭，居易毋固，其有夏之居。"
+    },
+    {
+      "sample_id": "CCLUE-NER-00769",
+      "source_group": "CHAPTER-0016",
+      "entity": "殷",
+      "type": "ORG",
+      "start": 93,
+      "end": 94,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "克殷，后二年，问箕子殷所以亡。箕子不忍言殷恶，以存亡国宜告。武王亦丑，故问以天道。"
+    },
+    {
+      "sample_id": "CCLUE-NER-00774",
+      "source_group": "CHAPTER-0016",
+      "entity": "保",
+      "type": "JOB",
+      "start": 3,
+      "end": 4,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "召公为保，周公为师，东伐淮夷，残奄，迁其君薄姑。"
+    },
+    {
+      "sample_id": "CCLUE-NER-00774",
+      "source_group": "CHAPTER-0016",
+      "entity": "殷",
+      "type": "ORG",
+      "start": 40,
+      "end": 41,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [
+        "WITHOUT_GNN_FUSION"
+      ],
+      "context": "君薄姑。成王自奄归，在宗周，作多方。既绌殷命，袭淮夷，归在丰，作周官。"
+    },
+    {
+      "sample_id": "CCLUE-NER-00781",
+      "source_group": "CHAPTER-0016",
+      "entity": "虞",
+      "type": "ORG",
+      "start": 10,
+      "end": 11,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "昔我先王世后稷以服事虞、夏。及夏之衰也，弃稷不务，我先王不窋用"
+    },
+    {
+      "sample_id": "CCLUE-NER-00781",
+      "source_group": "CHAPTER-0016",
+      "entity": "夏",
+      "type": "ORG",
+      "start": 12,
+      "end": 13,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "昔我先王世后稷以服事虞、夏。及夏之衰也，弃稷不务，我先王不窋用失其"
+    },
+    {
+      "sample_id": "CCLUE-NER-00781",
+      "source_group": "CHAPTER-0016",
+      "entity": "夏",
+      "type": "ORG",
+      "start": 15,
+      "end": 16,
+      "error_category": "TYPE_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 15,
+          "end": 16,
+          "type": "PER",
+          "text": "夏"
+        }
+      ],
+      "recovered_by": [],
+      "context": "昔我先王世后稷以服事虞、夏。及夏之衰也，弃稷不务，我先王不窋用失其官，而"
+    },
+    {
+      "sample_id": "CCLUE-NER-00786",
+      "source_group": "CHAPTER-0016",
+      "entity": "犬戎氏",
+      "type": "ORG",
+      "start": 76,
+      "end": 79,
+      "error_category": "TYPE_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 76,
+          "end": 79,
+          "type": "PER",
+          "text": "犬戎氏"
+        }
+      ],
+      "recovered_by": [],
+      "context": "无不听，远无不服。今自大毕、伯士之终也，犬戎氏以其职来王，天子曰予必以不享征之，且观之"
+    },
+    {
+      "sample_id": "CCLUE-NER-00792",
+      "source_group": "CHAPTER-0016",
+      "entity": "懿王",
+      "type": "PER",
+      "start": 24,
+      "end": 26,
+      "error_category": "BOUNDARY_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 24,
+          "end": 29,
+          "type": "PER",
+          "text": "懿王太子燮"
+        }
+      ],
+      "recovered_by": [
+        "SELF_LOOP_ONLY"
+      ],
+      "context": "共王弟辟方立，是为孝王。孝王崩，诸侯复立懿王太子燮，是为夷王。夷王崩，子厉王胡立。厉"
+    },
+    {
+      "sample_id": "CCLUE-NER-00799",
+      "source_group": "CHAPTER-0016",
+      "entity": "厉王",
+      "type": "PER",
+      "start": 75,
+      "end": 77,
+      "error_category": "BOUNDARY_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 75,
+          "end": 80,
+          "type": "PER",
+          "text": "厉王太子静"
+        }
+      ],
+      "recovered_by": [],
+      "context": "，三年，乃相与畔，袭厉王。厉王出奔於彘。厉王太子静匿召公之家，国人闻之，乃围之。召公"
+    },
+    {
+      "sample_id": "CCLUE-NER-00801",
+      "source_group": "CHAPTER-0016",
+      "entity": "武",
+      "type": "PER",
+      "start": 39,
+      "end": 40,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "为宣王。宣王即位，二相辅之，脩政，法文、武、成、康之遗风，诸侯复宗周。十二年，鲁武"
+    },
+    {
+      "sample_id": "CCLUE-NER-00801",
+      "source_group": "CHAPTER-0016",
+      "entity": "成",
+      "type": "PER",
+      "start": 41,
+      "end": 42,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "王。宣王即位，二相辅之，脩政，法文、武、成、康之遗风，诸侯复宗周。十二年，鲁武公来"
+    },
+    {
+      "sample_id": "CCLUE-NER-00804",
+      "source_group": "CHAPTER-0016",
+      "entity": "夏",
+      "type": "ORG",
+      "start": 21,
+      "end": 22,
+      "error_category": "TYPE_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 21,
+          "end": 22,
+          "type": "PER",
+          "text": "夏"
+        }
+      ],
+      "recovered_by": [],
+      "context": "无所演，民乏财用，不亡何待。昔伊、洛竭而夏亡，河竭而商亡。今周德若二代之季矣，其川"
+    },
+    {
+      "sample_id": "CCLUE-NER-00804",
+      "source_group": "CHAPTER-0016",
+      "entity": "河",
+      "type": "LOC",
+      "start": 24,
+      "end": 25,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "，民乏财用，不亡何待。昔伊、洛竭而夏亡，河竭而商亡。今周德若二代之季矣，其川原又塞"
+    },
+    {
+      "sample_id": "CCLUE-NER-00806",
+      "source_group": "CHAPTER-0016",
+      "entity": "襃",
+      "type": "ORG",
+      "start": 73,
+      "end": 74,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "氏之衰也，有二神龙止於夏帝庭而言曰“余，襃之二君”夏帝卜杀之与去之与止之，莫吉。"
+    },
+    {
+      "sample_id": "CCLUE-NER-00807",
+      "source_group": "CHAPTER-0016",
+      "entity": "夏",
+      "type": "ORG",
+      "start": 31,
+      "end": 32,
+      "error_category": "TYPE_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 31,
+          "end": 32,
+          "type": "PER",
+          "text": "夏"
+        }
+      ],
+      "recovered_by": [],
+      "context": "於是布币而策告之，龙亡而漦在，椟而去之。夏亡，传此器殷。殷亡，又传此器周。比三代，"
+    },
+    {
+      "sample_id": "CCLUE-NER-00812",
+      "source_group": "CHAPTER-0016",
+      "entity": "周室",
+      "type": "ORG",
+      "start": 67,
+      "end": 69,
+      "error_category": "BOUNDARY_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 67,
+          "end": 68,
+          "type": "ORG",
+          "text": "周"
+        }
+      ],
+      "recovered_by": [],
+      "context": "。平王立，东迁于雒邑，辟戎寇。平王之时，周室衰微，诸侯彊并弱，齐、楚、秦、晋始大，政"
+    },
+    {
+      "sample_id": "CCLUE-NER-00813",
+      "source_group": "CHAPTER-0016",
+      "entity": "太山",
+      "type": "LOC",
+      "start": 80,
+      "end": 82,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "五年，郑怨，与鲁易许田。许田，天子之用事太山田也。"
+    },
+    {
+      "sample_id": "CCLUE-NER-00814",
+      "source_group": "CHAPTER-0016",
+      "entity": "王",
+      "type": "PER",
+      "start": 69,
+      "end": 70,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "，周公黑肩欲杀庄王而立王子克。辛伯告王，王杀周公。王子克奔燕。十五年，庄王崩，子釐"
+    },
+    {
+      "sample_id": "CCLUE-NER-00817",
+      "source_group": "CHAPTER-0016",
+      "entity": "王",
+      "type": "PER",
+      "start": 62,
+      "end": 63,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "。齐桓公使管仲平戎于周，使隰朋平戎于晋。王以上卿礼管仲。管仲辞曰“臣贱有司也，有天"
+    },
+    {
+      "sample_id": "CCLUE-NER-00818",
+      "source_group": "CHAPTER-0016",
+      "entity": "王",
+      "type": "PER",
+      "start": 73,
+      "end": 74,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "。十二年，叔带复归于周。十三年，郑伐滑，王使游孙、伯服请滑，郑人囚之。"
+    },
+    {
+      "sample_id": "CCLUE-NER-00819",
+      "source_group": "CHAPTER-0016",
+      "entity": "王",
+      "type": "PER",
+      "start": 28,
+      "end": 29,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "不与厉公爵，又怨襄王之与卫滑，故囚伯服。王怒，将以翟伐郑。富辰谏曰“凡我周之东徙，"
+    },
+    {
+      "sample_id": "CCLUE-NER-00819",
+      "source_group": "CHAPTER-0016",
+      "entity": "王",
+      "type": "PER",
+      "start": 81,
+      "end": 82,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "郑之由定，今以小怨弃之”王不听。十五年，王降翟师以伐郑。王德翟人，将以其女为后。"
+    },
+    {
+      "sample_id": "CCLUE-NER-00819",
+      "source_group": "CHAPTER-0016",
+      "entity": "翟",
+      "type": "ORG",
+      "start": 83,
+      "end": 84,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "由定，今以小怨弃之”王不听。十五年，王降翟师以伐郑。王德翟人，将以其女为后。"
+    },
+    {
+      "sample_id": "CCLUE-NER-00819",
+      "source_group": "CHAPTER-0016",
+      "entity": "王",
+      "type": "PER",
+      "start": 89,
+      "end": 90,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "怨弃之”王不听。十五年，王降翟师以伐郑。王德翟人，将以其女为后。"
+    },
+    {
+      "sample_id": "CCLUE-NER-00820",
+      "source_group": "CHAPTER-0016",
+      "entity": "王",
+      "type": "PER",
+      "start": 35,
+      "end": 36,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "劳，王弃亲亲翟，不可从”王不听。十六年，王绌翟后，翟人来诛，杀谭伯。富辰曰“吾数谏"
+    },
+    {
+      "sample_id": "CCLUE-NER-00830",
+      "source_group": "CHAPTER-0016",
+      "entity": "文",
+      "type": "PER",
+      "start": 19,
+      "end": 20,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "显王五年，贺秦献公，献公称伯。九年，致文武胙於秦孝公。二十五年，秦会诸侯於周。二"
+    },
+    {
+      "sample_id": "CCLUE-NER-00830",
+      "source_group": "CHAPTER-0016",
+      "entity": "文",
+      "type": "PER",
+      "start": 68,
+      "end": 69,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "秦孝公。三十三年，贺秦惠王。三十五年，致文武胙於秦惠王。四十四年，秦惠王称王。其后"
+    },
+    {
+      "sample_id": "CCLUE-NER-00830",
+      "source_group": "CHAPTER-0016",
+      "entity": "慎靓王定",
+      "type": "PER",
+      "start": 105,
+      "end": 109,
+      "error_category": "BOUNDARY_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 105,
+          "end": 108,
+          "type": "PER",
+          "text": "慎靓王"
+        }
+      ],
+      "recovered_by": [],
+      "context": "王。其后诸侯皆为王。四十八年，显王崩，子慎靓王定立。慎靓王立六年，崩，子赧王延立。"
+    },
+    {
+      "sample_id": "CCLUE-NER-00832",
+      "source_group": "CHAPTER-0016",
+      "entity": "周",
+      "type": "ORG",
+      "start": 59,
+      "end": 60,
+      "error_category": "TYPE_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 59,
+          "end": 60,
+          "type": "PER",
+          "text": "周"
+        }
+      ],
+      "recovered_by": [],
+      "context": "，楚救之。而楚以周为秦故，将伐之。苏代为周说楚王曰“何以周为秦之祸也。言周之为秦甚"
+    },
+    {
+      "sample_id": "CCLUE-NER-00836",
+      "source_group": "CHAPTER-0016",
+      "entity": "东周",
+      "type": "ORG",
+      "start": 18,
+      "end": 20,
+      "error_category": "TYPE_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 18,
+          "end": 20,
+          "type": "PER",
+          "text": "东周"
+        }
+      ],
+      "recovered_by": [],
+      "context": "周君不入秦，秦必不敢逾河而攻南阳矣”东周与西周战，韩救西周。或为东周说韩王曰“西"
+    },
+    {
+      "sample_id": "CCLUE-NER-00837",
+      "source_group": "CHAPTER-0016",
+      "entity": "雍氏",
+      "type": "ORG",
+      "start": 2,
+      "end": 4,
+      "error_category": "TYPE_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 2,
+          "end": 4,
+          "type": "PER",
+          "text": "雍氏"
+        }
+      ],
+      "recovered_by": [],
+      "context": "楚围雍氏，韩徵甲与粟於东周，东周君恐，召苏代而告"
+    },
+    {
+      "sample_id": "CCLUE-NER-00837",
+      "source_group": "CHAPTER-0016",
+      "entity": "雍氏",
+      "type": "ORG",
+      "start": 78,
+      "end": 80,
+      "error_category": "TYPE_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 78,
+          "end": 80,
+          "type": "PER",
+          "text": "雍氏"
+        }
+      ],
+      "recovered_by": [],
+      "context": "“子苟能，请以国听子”代见韩相国曰“楚围雍氏，期三月也，今五月不能拔，是楚病也。今相"
+    },
+    {
+      "sample_id": "CCLUE-NER-00843",
+      "source_group": "CHAPTER-0016",
+      "entity": "犯",
+      "type": "PER",
+      "start": 0,
+      "end": 1,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "犯请以九鼎自入於王，王受九鼎而图犯”梁王曰"
+    },
+    {
+      "sample_id": "CCLUE-NER-00844",
+      "source_group": "CHAPTER-0016",
+      "entity": "周",
+      "type": "ORG",
+      "start": 55,
+      "end": 56,
+      "error_category": "TYPE_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 55,
+          "end": 56,
+          "type": "PER",
+          "text": "周"
+        }
+      ],
+      "recovered_by": [],
+      "context": "曰“善”遂使城周。四十五年，周君之秦客谓周曰“公不若誉秦王之孝，因以应为太后养地，"
+    },
+    {
+      "sample_id": "CCLUE-NER-00846",
+      "source_group": "CHAPTER-0016",
+      "entity": "相国",
+      "type": "PER",
+      "start": 25,
+      "end": 27,
+      "error_category": "BOUNDARY_AND_TYPE_ERROR",
+      "overlapping_predictions": [
+        {
+          "start": 25,
+          "end": 26,
+          "type": "JOB",
+          "text": "相"
+        }
+      ],
+      "recovered_by": [],
+      "context": "，则令不行矣”五十八年，三晋距秦。周令其相国之秦，以秦之轻也，还其行。客谓相国曰“秦"
+    },
+    {
+      "sample_id": "CCLUE-NER-00849",
+      "source_group": "CHAPTER-0016",
+      "entity": "毕",
+      "type": "LOC",
+      "start": 83,
+      "end": 84,
+      "error_category": "NO_OVERLAPPING_PREDICTION",
+      "overlapping_predictions": [],
+      "recovered_by": [],
+      "context": "犬戎败幽王，周乃东徙于洛邑。所谓“周公葬毕”，毕在镐东南杜中。"
+    }
+  ],
+  "source_sha256": {
+    "/home/fangx/bac_gnn_crf_research/experiments/model_validation/alg_10_3_ner02_ner03_ner04_error_analysis_v1_0.json": "eb65964a3596156436b5517d1dd63f00f85513c306482c1484dcdeea8752bb56",
+    "/home/fangx/bac_gnn_crf_research/experiments/model_validation/alg_10_4_ner04_semantic_intervention_v1_0.json": "b5bf70dc7c033277e48921919e56f0387123c9dddf77e8cbe95c59f4074c3baa",
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_bac_aligned_v1_0/dev.jsonl": "c4e76b6182021ca5855d74ac55d65186cf40b59e4cbc3878526cd171864617e9"
+  },
+  "model_inference_performed": false,
+  "parameter_updates": 0,
+  "test_set_used": false,
+  "validation": "PASS"
+}

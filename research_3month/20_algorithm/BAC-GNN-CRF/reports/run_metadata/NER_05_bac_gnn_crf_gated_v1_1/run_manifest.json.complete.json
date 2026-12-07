@@ -1,0 +1,9 @@
+{
+  "schema": "NER04_COMPLETE_V1",
+  "artifact": "run_manifest.json",
+  "artifact_type": "json",
+  "size_bytes": 5880,
+  "sha256": "88d386043663fcedb032fb20b664dbc4bf822b65b5de6baf40919d434d895d24",
+  "complete": true,
+  "metadata": {}
+}

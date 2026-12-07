@@ -1,0 +1,13 @@
+﻿主体,关系,客体,来源数据集,来源文件,来源行号,对应审查记录数,复核编号,是否跨复核编号
+秦,作战,中山,train,train_data.json,1774,2,R054;R089,是
+秦,作战,宋,train,train_data.json,980,2,R054;R089,是
+秦,作战,赵,train,train_data.json,2568,2,R054;R089,是
+秦,作战,魏,train,train_data.json,1055,2,R054;R089,是
+韩,作战,秦,train,train_data.json,1465,2,R054;R089,是
+魏,作战,秦,train,train_data.json,1522,2,R054;R089,是
+宋,作战,秦,dev,dev_data.json,51,2,R054,否
+秦,作战,韩,dev,dev_data.json,191,2,R054,否
+秦,作战,齐,dev,dev_data.json,761,2,R054,否
+赵,作战,秦,dev,dev_data.json,732,2,R054,否
+齐,作战,秦,dev,dev_data.json,717,2,R054,否
+中山,作战,秦,test,test_data.json,287,1,R089,否

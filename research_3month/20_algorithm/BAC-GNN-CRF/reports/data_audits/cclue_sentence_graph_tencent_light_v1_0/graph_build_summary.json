@@ -1,0 +1,86 @@
+{
+  "task": "ALG-09.1",
+  "version": "1.0",
+  "experiment_candidate": "NER-04",
+  "resource_type": "TENCENT_LIGHT_THIRD_PARTY_SUBSET",
+  "resource_revision": "b7b9fccfd5dd34cfc340607c58986ac2970e3a13",
+  "resource_path": "/mnt/f/bac_embedding_resources/tencent_light_143613_200d/light_Tencent_AILab_ChineseEmbedding.bin",
+  "resource_download_source": "https://modelscope.cn/models/lili666/text2vec-word2vec-tencent-chinese/resolve/master/light_Tencent_AILab_ChineseEmbedding.bin",
+  "resource_sha256": "5515923c7e67cdc7eb42996546e0bad273c8452f3bfad6db0794e51c848d151b",
+  "resource_bytes": 116021049,
+  "source_vocabulary_size": 143613,
+  "embedding_dimension": 200,
+  "minimum_term_length": 2,
+  "matching_vocabulary_size": 129306,
+  "matched_vocabulary_size": 4807,
+  "graph_statistics": {
+    "train": {
+      "graphs": 1521,
+      "character_nodes": 131042,
+      "lexical_nodes": 16030,
+      "total_nodes": 147072,
+      "edges": 65148,
+      "graphs_with_lexical_nodes": 1514,
+      "graphs_without_lexical_nodes": 7,
+      "max_nodes_per_graph": 164,
+      "max_edges_per_graph": 156,
+      "unique_matched_words": 4532,
+      "lexical_graph_coverage": 0.9953977646285339,
+      "chapter_nodes": 0
+    },
+    "dev": {
+      "graphs": 189,
+      "character_nodes": 15820,
+      "lexical_nodes": 1840,
+      "total_nodes": 17660,
+      "edges": 7562,
+      "graphs_with_lexical_nodes": 188,
+      "graphs_without_lexical_nodes": 1,
+      "max_nodes_per_graph": 164,
+      "max_edges_per_graph": 172,
+      "unique_matched_words": 938,
+      "lexical_graph_coverage": 0.9947089947089947,
+      "chapter_nodes": 0
+    }
+  },
+  "comparison_with_ner03_graphs": {
+    "train": {
+      "old_lexical_nodes": 8564,
+      "new_lexical_nodes": 16030,
+      "old_coverage": 0.8967784352399737,
+      "new_coverage": 0.9953977646285339
+    },
+    "dev": {
+      "old_lexical_nodes": 1122,
+      "new_lexical_nodes": 1840,
+      "old_coverage": 0.8994708994708994,
+      "new_coverage": 0.9947089947089947
+    }
+  },
+  "dictionary_derived_from_gold_labels": false,
+  "dev_labels_used_for_dictionary": false,
+  "dev_text_used_for_vector_cache": true,
+  "full_external_dictionary_frozen": true,
+  "original_full_tencent_resource": false,
+  "chapter_nodes_enabled": 0,
+  "model_training_performed": false,
+  "test_set_used": false,
+  "builder_sha256": "71970ad963abe8d7042397042ffa5e83f0bb43e3daeb51855e810c40fcfb8a1c",
+  "protected_input_sha256": {
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_bac_aligned_v1_0/train.jsonl": "0ff049b9fc46711a57b33b784947f6de9f39579ccf7af73ffd46e6bb3094a169",
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_bac_aligned_v1_0/dev.jsonl": "c4e76b6182021ca5855d74ac55d65186cf40b59e4cbc3878526cd171864617e9",
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_sentence_graph_experimental_v1_0/graph_build_summary.json": "057b5d803ae06acae714493ae37897cb305f11dc2ec6f46c2ddd92da2ddc51e0",
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_sentence_graph_experimental_v1_0/train_graphs.jsonl": "4b9d883bd55ce0bebf5a066f1452c6a1476fd10213aee7dfd65c83f0cd113c01",
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_sentence_graph_experimental_v1_0/dev_graphs.jsonl": "189f1b37f1c86ccedc5770531763f5aba1ba5d3fb786a8b7250ce7b6306c5e2c",
+    "/home/fangx/bac_gnn_crf_research/src/bac_gnn_graph_v1_0.py": "32c332e18c3e4c71c6231fff2b2743b26765577010f410203c58c6b815b92ffc",
+    "/home/fangx/bac_gnn_crf_research/src/bac_gnn_lexicon_v1_0.py": "d1bd803cbf9db911b9031d57741f82b5b3948329744f73f9d4ad3ef17b74b38d",
+    "/home/fangx/bac_gnn_crf_research/src/bac_gnn_batch_v1_0.py": "c1be5328d256ec453144be3f7e16f4c53e48d56a624f83d3ddc4a6bceff6d243"
+  },
+  "output_sha256": {
+    "word_vectors.npy": "4e3b912ac903970dff6ef6f5380c9103a18614b54ccbfaf27eeeea719de6bbd0",
+    "train_graphs.jsonl": "af82fbf76271b0391a165511600d906353537a12dae809416def6ed77eba61a6",
+    "dev_graphs.jsonl": "b91e2179eb205a9074b3e41481269f8ba3fef068014be3ad38c3591377ddf8ab",
+    "word_to_id.json": "b1054117b76e7a30127723002af569036b04f16528d8d792d315463c2df71d64"
+  },
+  "validation": "PASS"
+}

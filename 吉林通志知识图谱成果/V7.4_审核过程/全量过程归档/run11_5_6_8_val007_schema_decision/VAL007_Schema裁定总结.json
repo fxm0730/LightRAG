@@ -1,0 +1,27 @@
+{
+  "样本ID": "VAL-007",
+  "生成时间": "2026-12-02T16:54:57",
+  "基准表行索引": 55,
+  "原始标签数量": 8,
+  "英文关系代码数量": 4,
+  "原始证据数量": 24,
+  "代表性精确匹配证据数量": 4,
+  "建议保留关系": [
+    "RECORDED_IN"
+  ],
+  "当前实体组合不适用": [
+    "DESCRIBES",
+    "HAS_SOURCE_REGION",
+    "HAS_APPLICABLE_PLACE"
+  ],
+  "是否存在实质问题_候选": true,
+  "是否需要事件中介": false,
+  "文献记载节点建模": "后续统一设计",
+  "人工终审状态": "待完成",
+  "是否批准修改": false,
+  "输入文件SHA256": {
+    "results/audit_v74_military/run11_5_6_7_val007_final_decision/VAL007_24条证据综合裁定表.csv": "d9e85ca8752923d0848ddce1afada9b6dba21be6a54cba66323c58ac530c85e4",
+    "results/audit_v74_military/run11_5_5_schema_constraints/schema_relation_constraints.json": "7d23af9bf5581807ed509531d4c81f315035aa4917048093f305ba70bb574b1c",
+    "results/audit_v74_military/run11_5_6_4_2_semantic_review/V74_100条样本人工复核表.csv": "82fec8a3bac0a8ca5425663c7cd7be6e386191ddecfb3cad49d05dcdfcb642a8"
+  }
+}

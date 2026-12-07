@@ -1,0 +1,560 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-11-27">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="4" title="relation" type="string" />
+      <attribute id="5" title="description" type="string" />
+      <attribute id="6" title="source_id" type="string" />
+      <attribute id="7" title="file_path" type="string" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="entity_id" type="string" />
+      <attribute id="1" title="entity_type" type="string" />
+      <attribute id="2" title="description" type="string" />
+      <attribute id="3" title="source_id" type="string" />
+    </attributes>
+    <nodes>
+      <node id="n95" label="布占泰">
+        <attvalues>
+          <attvalue for="0" value="布占泰" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="布占泰（Bujantai）是乌拉国（乌喇）的贝勒。他出身于乌拉贝勒家族，为乌拉贝勒满泰之弟。在一次战斗中被生擒，被擒后他自称恐被杀而不敢明言，叩首不已；后被太祖高皇帝释放，并获赐猞狸孙裘。获释后，他由人护送归部，因兴尼雅争立欲杀他而未能得逞，最终被立为乌拉国主（乌拉贝勒）。此后，原文记载他在冬十二月率三百人前来谒见。他曾发兵万人邀击诸路；又因失去宜罕山城而大为恐惧，遂开始遣使往来、复通前好，并执叶赫贝勒纳林布禄属下五十人送交我方使臣。然而他后来又背弃盟约，侵扰所属窝集部，欲娶叶赫贝勒布斋之女，又以鸣镝射其所娶公主，并率兵迎战。&lt;SEP&gt;烏拉國首領，曾率臣六人乘舟跪於河中乞求，後又悔罪求和；將子綽啟鼐及十七臣之子送葉赫為質，娶我國所聘女，幽寘所娶我國兩公主，最終率兵三萬與我軍戰於富勒哈城。&lt;SEP&gt;乌拉国贝勒，满泰之弟，战败后投奔叶赫国，原文载太祖曾赦其死、赡养之并以三女妻之。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0059-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0060-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0264-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0265-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0266-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0268-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0271-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0273-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0274-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0275-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n19" label="太祖">
+        <attvalues>
+          <attvalue for="0" value="太祖" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="太祖 (Taizu) is a title applied to several distinct historical rulers in the provided descriptions, each summarized separately below.&#10;&#10;**清太祖努尔哈赤 (Qing Taizu Nurhaci)**&#10;The majority of the descriptions refer to Nurhaci, the founding ruler and military commander of the Later Jin. He is depicted as personally wielding the bow, ordering generals on campaigns, and leading troops in person. He subdued the Hoifa (辉发) tribe, established his capital at Shengjing (盛京), and was revered by later generations. He rebuked envoys from the Yehe and other tribes, settling matters by drawing his sword, and proclaimed himself &quot;Manchu,&quot; recalling grievances between his ancestors and the Ming. Regarding the plundering of forts by the Zhusheli and Neyin routes aided by Yehe troops, he commented, pursued and ambushed the enemy, and led the princes and ministers in worship at the Tangzi. As a leader who issued orders and fought, he launched surprise attacks, interrogated Bujantai, arranged marriages, administered oaths, and dispatched his son Cuyen to campaign against the Warka tribe. He rewarded those who submitted early, gave ministers' daughters in marriage, sent envoys to welcome the mother of Empress Xiaoci, and promised his daughter to Bayindari, later sending envoys to reproach him for breaking the agreement before campaigning against Hoifa, capturing the city, and executing Bayindari and his son. He rewarded meritorious officials with armor, horses, and the title &quot;Darhan,&quot; and sent Eidu and Abatai to campaign against the Woji tribe. Enraged by Bujantai's betrayal, he personally led an army against Ula; he restrained his princes and ministers who wished to fight, reiterated his earlier words, then stepped forward and led a charge that routed the Ula army. He ascended the west gate tower of Ula city, planted military banners, sent envoys to instruct the Yehe beile, and gave three of his daughters to Bujantai. He received the chief of Usu city, poured him wine from a golden cup, and bestowed robes; he welcomed submitters, held banquets in the hall, ordered them to assemble separately, and rewarded those who wished to stay. In the fourth year of Tianming he personally led the campaign against Yehe and had the East City besieged and destroyed. As a commander directing siege operations, he sent men with a yellow canopy to proclaim that surrendering defenders would be spared, decreed that a son who urged his father to surrender and was refused should not be killed for the father's crime, and shared his food with the Fourth Beile and Delege'er. He personally gave wine from a golden cup to Buyanggu and ordered Buyanggu strangled while sparing Burhanggu. He also sent generals against the Eastern Sea tribes, welcomed the victorious army outside the city, and selected elite cavalry under a beile to relieve Korchin.&#10;&#10;**辽太祖 (Liao Taizu)**&#10;Liao Taizu attacked Bohai and captured Buyeo city, reorganized it as the Dongdan kingdom, appointed his eldest son Turuyu to govern it, and resolved to pacify Bohai because of an auspicious yellow dragon omen.&#10;&#10;**金太祖 (Jin Taizu)**&#10;Jin Taizu, born on the seventh month of autumn in the fourth year of Xianyong (戊申) of the Liao, founded his state in the fifth year of Tianqing of the Liao. He sent Dubusu and Gualgjia Saha to garrison posts and captured the wives and children of Huanta Bosuo. He personally led troops against the Liao army, and when an alarm arose at night he sounded drums and lit beacon fires as he advanced. In the ninth month of the seventh year (of his reign) he was buried at the Ningshen Hall southwest of the palace city, and his coffin was later relocated, with a stele erected by archery in the He?eri tribe.&#10;&#10;**Unspecified Taizu**&#10;One description, using the title 太祖 without specifying which ruler, records that the various tribes each had their own tallies and that those who arbitrarily established them contrary to Taizu's deliberations were punished under the law, after which orders were unified and the people obeyed without doubt.&lt;SEP&gt;原文所记采纳乘破竹之势径造忽汗城之议并连取两城、拔扶馀城、围忽汗城的君主。&lt;SEP&gt;辽太祖，伐渤海先破东平府迁民实之。&lt;SEP&gt;清太祖，序文将其与太宗并列，记述其亲御威弧及命将出师之事。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0021-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0241-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0246-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0261-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0262-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0263-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0264-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0266-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0267-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0269-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0270-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0272-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0273-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0274-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0275-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0276-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0278-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0279-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0280-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0281-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0282-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0284-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0323-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0356-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0358-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0360-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0362-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0366-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0369-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0420-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0429-chunk-000&lt;SEP&gt;jilin_tongzhi_jilin_body-021-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n693" label="阿拜">
+        <attvalues>
+          <attvalue for="0" value="阿拜" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="太祖第三子，率兵一千由北路征东海呼尔哈部。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0284-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n603" label="旺格">
+        <attvalues>
+          <attvalue for="0" value="旺格" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="東海窩集部呼爾哈路首領，原文记载率百人來朝獻狐皮。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0266-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n1319" label="瓜爾佳薩哈">
+        <attvalues>
+          <attvalue for="0" value="瓜爾佳薩哈" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="太祖派遣的戍守将领，取欢塔博索妻子而还。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0358-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n1351" label="宗雄">
+        <attvalues>
+          <attvalue for="0" value="宗雄" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="原文记载以右翼先驰辽左军的金军将领。&lt;SEP&gt;原文记载其以千户穆昆身份按视泰州地土，包土来奏。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0362-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0365-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n579" label="额亦都">
+        <attvalues>
+          <attvalue for="0" value="额亦都" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="率百人挑战叶赫兵的将领。&lt;SEP&gt;原文记载为巴图鲁额亦都、扎尔固齐，奉命与巴雅喇等率兵征窝集部。&lt;SEP&gt;原文记载由太祖派遣率兵千人前往窝集部之那木都禄、绥芬、宁古塔、尼玛察四路招抚路长。&lt;SEP&gt;奉命与何和哩、扈尔汉率兵二千往征扎库塔城的将领。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0264-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0269-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0272-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0273-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n596" label="布揚古">
+        <attvalues>
+          <attvalue for="0" value="布揚古" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="葉赫貝勒，原文记载其願以妹歸太祖。&lt;SEP&gt;葉赫貝勒，居西城，率兵出城迎戰後倉皇入城。&lt;SEP&gt;東城破後大懼，使人告願降，因懷疑不敢出。&lt;SEP&gt;叶赫首领，被大贝勒引见太祖，跪拜不恭，饮酒沾唇而已，后被太祖下令缢杀。&lt;SEP&gt;布齋之子，嗣為貝勒，分居西城。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0266-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0279-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0281-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0282-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0283-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n606" label="叶赫贝勒">
+        <attvalues>
+          <attvalue for="0" value="叶赫贝勒" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="叶赫部首领，曾率兵征讨，被太祖攻克二城。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0267-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n647" label="额勒伸">
+        <attvalues>
+          <attvalue for="0" value="额勒伸" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="环近路长，与图勒伸一同率五百户来归。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0273-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n664" label="穆哈連">
+        <attvalues>
+          <attvalue for="0" value="穆哈連" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="後金大臣，受命率兵千人征東海呼爾哈路並收其遺民。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0279-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n643" label="阿巴泰">
+        <attvalues>
+          <attvalue for="0" value="阿巴泰" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="原文记载为太祖第七子，奉命同大臣费英东、安费扬古率兵千人征讨乌尔固辰、穆稜二路，俘千余人而还。&lt;SEP&gt;台吉，原文列为奉命统兵往援科尔沁的人员之一。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0272-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0284-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n611" label="舒尔哈齐">
+        <attvalues>
+          <attvalue for="0" value="舒尔哈齐" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="太祖之弟，奉命与褚英、代善等率兵迁徙斐优城众，见异兆欲还兵。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0267-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n605" label="博济哩">
+        <attvalues>
+          <attvalue for="0" value="博济哩" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="地方首领，其长每年朝谒并乞婚，被太祖赐婚。&lt;SEP&gt;原文记载为呼尔哈部长，太祖遣其谕令窝集部归还所掠甲胄，弗从。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0267-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0272-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n1353" label="宗干">
+        <attvalues>
+          <attvalue for="0" value="宗干" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="原文记载请求以中军助战的金军将领。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0362-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n702" label="莽古爾泰">
+        <attvalues>
+          <attvalue for="0" value="莽古爾泰" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="三贝勒，被太祖命统精骑往援科尔沁。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0284-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n1318" label="都僕速">
+        <attvalues>
+          <attvalue for="0" value="都僕速" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="太祖派遣的戍守将领之一。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0358-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n657" label="布扬古">
+        <attvalues>
+          <attvalue for="0" value="布扬古" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="叶赫贝勒，太祖遣使晓谕的对象之一。&lt;SEP&gt;叶赫贝勒，与锦台什一同闻后金兵往征，遣使向明开原总兵马林告急。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0275-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0278-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n598" label="代善">
+        <attvalues>
+          <attvalue for="0" value="代善" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="貝勒，原文记载錦台什願以女妻之。&lt;SEP&gt;太祖次子，与褚英等率兵执行迁徙任务，反对还兵。&lt;SEP&gt;与褚英同策马而前、各率兵五百分二路奋击，追斩乌拉统兵贝勒博克多。&lt;SEP&gt;原文记载为我国贝勒，纳林布禄以锦台什之女许配之。&lt;SEP&gt;贝勒，率精兵邀击布占泰败兵。&lt;SEP&gt;大贝勒，天命四年正月受太祖之命率大臣十六人、兵五千往守扎喀关以防明兵。&lt;SEP&gt;大贝勒，原文列为奉命统兵往援科尔沁的贝勒之一。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0266-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0267-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0268-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0269-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0275-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0278-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0284-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n667" label="四贝勒">
+        <attvalues>
+          <attvalue for="0" value="四贝勒" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="太祖第四子，锦台什之妹所生，奉命攻西城并被派往劝降锦台什。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0280-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n646" label="图勒伸">
+        <attvalues>
+          <attvalue for="0" value="图勒伸" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="环近路长，与额勒伸一同率五百户来归。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0273-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n604" label="彰格">
+        <attvalues>
+          <attvalue for="0" value="彰格" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="東海窩集部呼爾哈路首領，原文记载率百人來朝獻狐皮。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0266-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n692" label="雅護喀穆達尼">
+        <attvalues>
+          <attvalue for="0" value="雅護喀穆達尼" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="太祖遣率兵征东海卦勒察部的大臣。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0284-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n575" label="拜音达哩">
+        <attvalues>
+          <attvalue for="0" value="拜音达哩" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="辉发贝勒，原文记载其被纠合参与四国合兵劫瑚布察寨。&lt;SEP&gt;辉发贝勒，率兵万人参与联军。&lt;SEP&gt;原文记载为辉发贝勒，其族人多投附叶赫，部众有叛谋，因恐惧以臣七人之子为质乞援。&lt;SEP&gt;辉发部首领，先叛附叶赫，欺骗太祖背约不娶其女，筑三层城自固，被太祖率兵征讨诛杀父子。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0262-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0263-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0269-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0270-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n567" label="圖爾德">
+        <attvalues>
+          <attvalue for="0" value="圖爾德" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="叶赫部派遣的使者，向太祖转达其主之言，请求分割土地。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0261-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n633" label="舒爾哈齊">
+        <attvalues>
+          <attvalue for="0" value="舒爾哈齊" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="原文记载为阿敏之父。&lt;SEP&gt;贝勒，原文列为奉命统兵往援科尔沁的贝勒之一。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0271-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0284-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n580" label="锦台什">
+        <attvalues>
+          <attvalue for="0" value="锦台什" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="叶赫贝勒，见布斋被杀后恸哭，溃奔。&lt;SEP&gt;原文记载为纳林布禄之弟，其女许配我国贝勒代善。&lt;SEP&gt;叶赫贝勒，太祖遣使晓谕的对象之一。&lt;SEP&gt;叶赫贝勒，闻后金兵往征，遣使向明开原总兵马林告急。&lt;SEP&gt;据高台坚守的首领，城破后携妻及幼子登高台，拒绝速降，令亲臣阿尔塔什来见太祖。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0264-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0269-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0275-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0278-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0280-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n610" label="策穆特赫">
+        <attvalues>
+          <attvalue for="0" value="策穆特赫" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="斐优城长，来朝告状请求移家归附。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0267-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n665" label="布爾杭古">
+        <attvalues>
+          <attvalue for="0" value="布爾杭古" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="布揚古之弟，隨布揚古率兵出城西門。&lt;SEP&gt;東城破後大懼，使人告願降，因懷疑不敢出。&lt;SEP&gt;布扬古之弟，因大贝勒的缘故被宽宥死罪，协助叶赫防守。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0279-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0281-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0282-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n1352" label="罗索尼楚赫">
+        <attvalues>
+          <attvalue for="0" value="罗索尼楚赫" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="原文记载冲击辽军坚阵、九陷阵的金军将领。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0362-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n1267" label="景祖">
+        <attvalues>
+          <attvalue for="0" value="景祖" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="原文記載其以幣馬求於雅達而命烏古鼐為國相。&lt;SEP&gt;原文記自景祖以來兩世四主志業相因，卒定離析，一切治以本部法令。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0352-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0356-chunk-000" />
+        </attvalues>
+      </node>
+      <node id="n658" label="三坦瑚什木">
+        <attvalues>
+          <attvalue for="0" value="三坦瑚什木" />
+          <attvalue for="1" value="人物" />
+          <attvalue for="2" value="乌苏城城长，在兵围之下开门投降，匍匐谒见太祖。" />
+          <attvalue for="3" value="jilin_tongzhi_0018_p0276-chunk-000" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="n95" target="n598" id="51" label="参与" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="参与" />
+          <attvalue for="5" value="原文载贝勒代善率精兵邀击布占泰败兵，使其势不能敌而逃遁。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0275-chunk-000" />
+          <attvalue for="7" value="0018_p0275.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n567" id="14" label="参与" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="参与" />
+          <attvalue for="5" value="原文记载叶赫遣使图尔德前来，太祖与之对话并叱责其主之言。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0261-chunk-000" />
+          <attvalue for="7" value="0018_p0261.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n95" id="15" label="关联于（待细分）；配偶为；参与" weight="4.0">
+        <attvalues>
+          <attvalue for="4" value="关联于（待细分）；配偶为；参与" />
+          <attvalue for="5" value="太祖擒获布占泰后解其缚，赐猞猁孙裘赡养之。&lt;SEP&gt;原文记载冬十二月烏拉貝勒布占泰率三百人來謁，太宗賜甲冑五十、敕書十道禮遣之。&lt;SEP&gt;布占泰在太祖征乌拉事件中率兵迎战，与太祖军队相持河岸。&lt;SEP&gt;原文载太祖曾以三女嫁给布占泰。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0264-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0266-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0273-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0275-chunk-000" />
+          <attvalue for="7" value="0018_p0264.txt&lt;SEP&gt;0018_p0266.txt&lt;SEP&gt;0018_p0273.txt&lt;SEP&gt;0018_p0275.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n596" id="16" label="配偶为；参与" weight="2.0">
+        <attvalues>
+          <attvalue for="4" value="配偶为；参与" />
+          <attvalue for="5" value="原文记载葉赫貝勒布揚古願以妹歸太祖，太祖許焉。&lt;SEP&gt;太祖亲自以金卮赐酒给布扬古，后下令缢杀布扬古。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0266-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0282-chunk-000" />
+          <attvalue for="7" value="0018_p0266.txt&lt;SEP&gt;0018_p0282.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n603" id="17" label="关联于（待细分）" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="关联于（待细分）" />
+          <attvalue for="5" value="原文记载春正月東海窩集部之呼爾哈路長旺格、彰格率百人來朝獻狐皮。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0266-chunk-000" />
+          <attvalue for="7" value="0018_p0266.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n604" id="18" label="关联于（待细分）" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="关联于（待细分）" />
+          <attvalue for="5" value="原文记载春正月東海窩集部之呼爾哈路長旺格、彰格率百人來朝獻狐皮。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0266-chunk-000" />
+          <attvalue for="7" value="0018_p0266.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n606" id="19" label="参与" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="参与" />
+          <attvalue for="5" value="太祖因叶赫贝勒率兵征讨而进行军事回应，攻克二城。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0267-chunk-000" />
+          <attvalue for="7" value="0018_p0267.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n605" id="20" label="参与" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="参与" />
+          <attvalue for="5" value="太祖嘉奖博济哩率先归附，并因乞婚而以大臣女六配其六长。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0267-chunk-000" />
+          <attvalue for="7" value="0018_p0267.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n610" id="21" label="参与" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="参与" />
+          <attvalue for="5" value="策穆特赫来朝告知请求移家归附，太祖命舒尔哈齐等率兵迁徙其众。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0267-chunk-000" />
+          <attvalue for="7" value="0018_p0267.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n611" id="22" label="关联于（待细分）" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="关联于（待细分）" />
+          <attvalue for="5" value="原文称舒尔哈齐为太祖之弟，并奉命率兵。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0267-chunk-000" />
+          <attvalue for="7" value="0018_p0267.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n575" id="23" label="配偶为" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="配偶为" />
+          <attvalue for="5" value="原文载太祖许以女赐拜音达哩为婚，后拜音达哩背约不娶。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0270-chunk-000" />
+          <attvalue for="7" value="0018_p0270.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n579" id="24" label="参与" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="参与" />
+          <attvalue for="5" value="太祖派遣额亦都率兵千人前往窝集部四路招抚。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0272-chunk-000" />
+          <attvalue for="7" value="0018_p0272.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n643" id="25" label="参与" weight="2.0">
+        <attvalues>
+          <attvalue for="4" value="参与" />
+          <attvalue for="5" value="太祖命第七子阿巴泰同大臣费英东、安费扬古率兵征讨乌尔固辰、穆稜二路。&lt;SEP&gt;太祖命台吉阿巴泰等统精骑往援科尔沁。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0272-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0284-chunk-000" />
+          <attvalue for="7" value="0018_p0272.txt&lt;SEP&gt;0018_p0284.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n646" id="26" label="参与" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="参与" />
+          <attvalue for="5" value="图勒伸率五百户来归，归附太祖。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0273-chunk-000" />
+          <attvalue for="7" value="0018_p0273.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n647" id="27" label="参与" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="参与" />
+          <attvalue for="5" value="额勒伸率五百户来归，归附太祖。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0273-chunk-000" />
+          <attvalue for="7" value="0018_p0273.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n580" id="28" label="参与" weight="2.0">
+        <attvalues>
+          <attvalue for="4" value="参与" />
+          <attvalue for="5" value="原文载太祖遣使晓谕叶赫贝勒锦台什，责其以恩为仇而问罪往征。&lt;SEP&gt;太祖遣人劝谕锦台什投降，并当面责让其离间诸舅与太祖为难。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0275-chunk-000&lt;SEP&gt;jilin_tongzhi_0018_p0280-chunk-000" />
+          <attvalue for="7" value="0018_p0275.txt&lt;SEP&gt;0018_p0280.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n657" id="29" label="参与" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="参与" />
+          <attvalue for="5" value="原文载太祖遣使晓谕叶赫贝勒布扬古，责其以恩为仇而问罪往征。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0275-chunk-000" />
+          <attvalue for="7" value="0018_p0275.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n658" id="30" label="参与" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="参与" />
+          <attvalue for="5" value="原文记载三坦瑚什木匍匐谒见太祖，太祖酌金卮饮之并各赐冠服。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0276-chunk-000" />
+          <attvalue for="7" value="0018_p0276.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n664" id="31" label="担任职务" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="担任职务" />
+          <attvalue for="5" value="太祖遣大臣穆哈連率兵千人征東海呼爾哈路，穆哈連以大臣身分受命。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0279-chunk-000" />
+          <attvalue for="7" value="0018_p0279.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n667" id="32" label="父母为" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="父母为" />
+          <attvalue for="5" value="原文称四贝勒为太祖皇子。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0280-chunk-000" />
+          <attvalue for="7" value="0018_p0280.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n665" id="33" label="参与" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="参与" />
+          <attvalue for="5" value="太祖因大贝勒的缘故宽宥布尔杭古死罪，助叶赫防守。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0282-chunk-000" />
+          <attvalue for="7" value="0018_p0282.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n692" id="34" label="参与" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="参与" />
+          <attvalue for="5" value="原文记载太祖遣大臣雅護喀穆達尼率兵征东海卦勒察部。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0284-chunk-000" />
+          <attvalue for="7" value="0018_p0284.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n693" id="35" label="参与" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="参与" />
+          <attvalue for="5" value="原文记载太祖遣第三子阿拜率兵一千由北路征东海呼尔哈部。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0284-chunk-000" />
+          <attvalue for="7" value="0018_p0284.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n702" id="36" label="参与" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="参与" />
+          <attvalue for="5" value="太祖选精骑五千，命三贝勒莽古尔泰等统之往援科尔沁。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0284-chunk-000" />
+          <attvalue for="7" value="0018_p0284.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n598" id="37" label="参与" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="参与" />
+          <attvalue for="5" value="太祖选精骑五千，命大贝勒代善等统之而往。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0284-chunk-000" />
+          <attvalue for="7" value="0018_p0284.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n633" id="38" label="参与" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="参与" />
+          <attvalue for="5" value="太祖命贝勒舒尔哈齐等统精骑往援科尔沁。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0284-chunk-000" />
+          <attvalue for="7" value="0018_p0284.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n1267" id="39" label="父母为" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="父母为" />
+          <attvalue for="5" value="原文稱自景祖以來兩世四主志業相因，太祖在景祖以來世系之中，原文未明言父子，僅據世次並述。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0356-chunk-000" />
+          <attvalue for="7" value="0018_p0356.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n1318" id="40" label="关联于（待细分）" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="关联于（待细分）" />
+          <attvalue for="5" value="太祖使都僕速等戍所。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0358-chunk-000" />
+          <attvalue for="7" value="0018_p0358.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n1319" id="41" label="关联于（待细分）" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="关联于（待细分）" />
+          <attvalue for="5" value="太祖使瓜尔佳萨哈等戍所。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0358-chunk-000" />
+          <attvalue for="7" value="0018_p0358.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n1351" id="42" label="参与" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="参与" />
+          <attvalue for="5" value="原文记载宗雄以右翼先驰辽左军，助金主败辽兵。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0362-chunk-000" />
+          <attvalue for="7" value="0018_p0362.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n1352" id="43" label="参与" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="参与" />
+          <attvalue for="5" value="原文记载罗索尼楚赫冲辽军坚阵，九陷阵力战而出。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0362-chunk-000" />
+          <attvalue for="7" value="0018_p0362.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n19" target="n1353" id="44" label="参与" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="参与" />
+          <attvalue for="5" value="原文记载宗干请以中军助战，辽兵遂败。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0362-chunk-000" />
+          <attvalue for="7" value="0018_p0362.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n596" target="n665" id="123" label="关联于（待细分）" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="关联于（待细分）" />
+          <attvalue for="5" value="原文明确记载布尔杭古是布扬古之弟。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0282-chunk-000" />
+          <attvalue for="7" value="0018_p0282.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n580" target="n598" id="117" label="父母为" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="父母为" />
+          <attvalue for="5" value="原文记载纳林布禄以其弟锦台什所许我国贝勒代善之女妻蒙古喀尔喀贝勒斋赛，即锦台什为代善配偶之父。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0269-chunk-000" />
+          <attvalue for="7" value="0018_p0269.txt" />
+        </attvalues>
+      </edge>
+      <edge source="n580" target="n667" id="120" label="关联于（待细分）" weight="1.0">
+        <attvalues>
+          <attvalue for="4" value="关联于（待细分）" />
+          <attvalue for="5" value="原文称四贝勒为锦台什之妹所生，即锦台什的外甥。" />
+          <attvalue for="6" value="jilin_tongzhi_0018_p0280-chunk-000" />
+          <attvalue for="7" value="0018_p0280.txt" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

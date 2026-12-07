@@ -1,0 +1,33 @@
+{
+  "label_to_id": {
+    "O": 0,
+    "B-BOO": 1,
+    "B-JOB": 2,
+    "B-LOC": 3,
+    "B-ORG": 4,
+    "B-PER": 5,
+    "B-WAR": 6,
+    "I-BOO": 7,
+    "I-JOB": 8,
+    "I-LOC": 9,
+    "I-ORG": 10,
+    "I-PER": 11,
+    "I-WAR": 12
+  },
+  "id_to_label": [
+    "O",
+    "B-BOO",
+    "B-JOB",
+    "B-LOC",
+    "B-ORG",
+    "B-PER",
+    "B-WAR",
+    "I-BOO",
+    "I-JOB",
+    "I-LOC",
+    "I-ORG",
+    "I-PER",
+    "I-WAR"
+  ],
+  "mapping_source": "train"
+}

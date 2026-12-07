@@ -1,0 +1,240 @@
+{
+  "project": "吉林通志 V7.2",
+  "source": "results/final_delivery/v7_1/jilin_v7_1_normalized.graphml",
+  "output": "results/final_delivery/v7_2/jilin_v7_2_normalized.graphml",
+  "original_nodes": 6957,
+  "output_nodes": 6957,
+  "original_edges": 7649,
+  "output_edges": 7649,
+  "duplicate_label_records_fixed": 7,
+  "missing_relations_added": 1,
+  "new_relation_type": "DIFFERENT_FROM",
+  "changed_records": [
+    {
+      "source": "吉林通志",
+      "target": "上諭",
+      "old_keywords": [
+        "CITES",
+        "INVOLVES_WORK",
+        "RECORDED_IN",
+        "引用",
+        "涉及作品",
+        "記載於",
+        "记载于"
+      ],
+      "new_keywords": [
+        "CITES",
+        "INVOLVES_WORK",
+        "RECORDED_IN",
+        "引用",
+        "涉及作品",
+        "记载于"
+      ]
+    },
+    {
+      "source": "吉林通志",
+      "target": "東珠",
+      "old_keywords": [
+        "RECORDED_IN",
+        "記載於",
+        "记载于"
+      ],
+      "new_keywords": [
+        "RECORDED_IN",
+        "记载于"
+      ]
+    },
+    {
+      "source": "貝勒",
+      "target": "納林布祿",
+      "old_keywords": [
+        "HOLDS_OFFICE",
+        "担任职官",
+        "擔任職官"
+      ],
+      "new_keywords": [
+        "HOLDS_OFFICE",
+        "担任职官"
+      ]
+    },
+    {
+      "source": "貝勒",
+      "target": "錦台什",
+      "old_keywords": [
+        "HOLDS_OFFICE",
+        "担任职官",
+        "擔任職官"
+      ],
+      "new_keywords": [
+        "HOLDS_OFFICE",
+        "担任职官"
+      ]
+    },
+    {
+      "source": "貝勒",
+      "target": "布揚古",
+      "old_keywords": [
+        "HOLDS_OFFICE",
+        "担任职官",
+        "擔任職官"
+      ],
+      "new_keywords": [
+        "HOLDS_OFFICE",
+        "担任职官"
+      ]
+    },
+    {
+      "source": "防禦",
+      "target": "伊勒杭阿",
+      "old_keywords": [
+        "HOLDS_OFFICE",
+        "担任职官",
+        "擔任職官"
+      ],
+      "new_keywords": [
+        "HOLDS_OFFICE",
+        "担任职官"
+      ]
+    },
+    {
+      "source": "布揚古",
+      "target": "西城",
+      "old_keywords": [
+        "LOCATED_IN",
+        "位于",
+        "位於"
+      ],
+      "new_keywords": [
+        "LOCATED_IN",
+        "位于"
+      ]
+    },
+    {
+      "source": "正身旗丁",
+      "target": "雜項壯丁",
+      "old_keywords": [],
+      "new_keywords": [
+        "DIFFERENT_FROM",
+        "不同于"
+      ],
+      "source_file": "0018_p0146.txt"
+    }
+  ],
+  "verification": [
+    {
+      "source": "吉林通志",
+      "target": "上諭",
+      "actual_keywords": [
+        "CITES",
+        "INVOLVES_WORK",
+        "RECORDED_IN",
+        "引用",
+        "涉及作品",
+        "记载于"
+      ],
+      "expected_keywords": [
+        "CITES",
+        "INVOLVES_WORK",
+        "RECORDED_IN",
+        "引用",
+        "涉及作品",
+        "记载于"
+      ],
+      "passed": true
+    },
+    {
+      "source": "吉林通志",
+      "target": "東珠",
+      "actual_keywords": [
+        "RECORDED_IN",
+        "记载于"
+      ],
+      "expected_keywords": [
+        "RECORDED_IN",
+        "记载于"
+      ],
+      "passed": true
+    },
+    {
+      "source": "貝勒",
+      "target": "納林布祿",
+      "actual_keywords": [
+        "HOLDS_OFFICE",
+        "担任职官"
+      ],
+      "expected_keywords": [
+        "HOLDS_OFFICE",
+        "担任职官"
+      ],
+      "passed": true
+    },
+    {
+      "source": "貝勒",
+      "target": "錦台什",
+      "actual_keywords": [
+        "HOLDS_OFFICE",
+        "担任职官"
+      ],
+      "expected_keywords": [
+        "HOLDS_OFFICE",
+        "担任职官"
+      ],
+      "passed": true
+    },
+    {
+      "source": "貝勒",
+      "target": "布揚古",
+      "actual_keywords": [
+        "HOLDS_OFFICE",
+        "担任职官"
+      ],
+      "expected_keywords": [
+        "HOLDS_OFFICE",
+        "担任职官"
+      ],
+      "passed": true
+    },
+    {
+      "source": "防禦",
+      "target": "伊勒杭阿",
+      "actual_keywords": [
+        "HOLDS_OFFICE",
+        "担任职官"
+      ],
+      "expected_keywords": [
+        "HOLDS_OFFICE",
+        "担任职官"
+      ],
+      "passed": true
+    },
+    {
+      "source": "布揚古",
+      "target": "西城",
+      "actual_keywords": [
+        "LOCATED_IN",
+        "位于"
+      ],
+      "expected_keywords": [
+        "LOCATED_IN",
+        "位于"
+      ],
+      "passed": true
+    },
+    {
+      "source": "正身旗丁",
+      "target": "雜項壯丁",
+      "actual_keywords": [
+        "DIFFERENT_FROM",
+        "不同于"
+      ],
+      "expected_keywords": [
+        "DIFFERENT_FROM",
+        "不同于"
+      ],
+      "passed": true
+    }
+  ],
+  "structural_errors": [],
+  "original_v7_1_unchanged": true,
+  "acceptance": "通过"
+}

@@ -1,0 +1,7 @@
+﻿审核编号,原文行号,Token起始位置,Token结束位置,实体文本,原始标签,修订标签,修订依据,审核状态
+BIO001,1457,3,4,刺史,I-JOB I-JOB,B-JOB I-JOB,官职实体起始边界修正,人工批准
+BIO002,1477,54,57,开府长史,I-JOB I-JOB I-JOB I-JOB,B-JOB I-JOB I-JOB I-JOB,官职实体起始边界修正,人工批准
+BIO003,1528,56,59,平西将军,B-LOC I-LOC I-JOB I-JOB,B-JOB I-JOB I-JOB I-JOB,官职实体类型及边界修正,人工批准
+BIO004,1612,81,82,长史,I-JOB I-JOB,B-JOB I-JOB,官职实体起始边界修正,人工批准
+BIO005,1704,53,54,刺史,I-JOB I-JOB,B-JOB I-JOB,官职实体起始边界修正,人工批准
+TYPE001,1477,49,51,贺拔胜,B-JOB I-JOB I-JOB,B-PER I-PER I-PER,人物实体类型修正,人工批准

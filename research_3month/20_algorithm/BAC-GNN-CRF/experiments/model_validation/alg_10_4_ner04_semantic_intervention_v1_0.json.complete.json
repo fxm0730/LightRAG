@@ -1,0 +1,9 @@
+{
+  "schema": "NER04_COMPLETE_V1",
+  "artifact": "alg_10_4_ner04_semantic_intervention_v1_0.json",
+  "artifact_type": "json",
+  "size_bytes": 888160,
+  "sha256": "b5bf70dc7c033277e48921919e56f0387123c9dddf77e8cbe95c59f4074c3baa",
+  "complete": true,
+  "metadata": {}
+}

@@ -1,0 +1,70 @@
+{
+  "任务编号": "ALG-02.5.2",
+  "来源裁定性质": "AI辅助候选文献归属",
+  "有效样本数量": 1900,
+  "候选来源组数量": 34,
+  "候选古籍数量": 4,
+  "各古籍样本分布": [
+    {
+      "candidate_book": "三国志",
+      "train": 494,
+      "dev": 0,
+      "test": 50,
+      "total": 544,
+      "chapter_groups": 7,
+      "active_splits": "train,test",
+      "cross_split_book_overlap": true
+    },
+    {
+      "candidate_book": "北齐书",
+      "train": 266,
+      "dev": 0,
+      "test": 0,
+      "total": 266,
+      "chapter_groups": 5,
+      "active_splits": "train",
+      "cross_split_book_overlap": false
+    },
+    {
+      "candidate_book": "史记",
+      "train": 435,
+      "dev": 135,
+      "test": 0,
+      "total": 570,
+      "chapter_groups": 10,
+      "active_splits": "train,dev",
+      "cross_split_book_overlap": true
+    },
+    {
+      "candidate_book": "新五代史",
+      "train": 326,
+      "dev": 54,
+      "test": 140,
+      "total": 520,
+      "chapter_groups": 12,
+      "active_splits": "train,dev,test",
+      "cross_split_book_overlap": true
+    }
+  ],
+  "跨集合重叠古籍": [
+    "三国志",
+    "史记",
+    "新五代史"
+  ],
+  "跨篇章边界候选组": [
+    "CHAPTER-0027",
+    "CHAPTER-0029",
+    "CHAPTER-0030"
+  ],
+  "篇章级候选划分": "保留V1.0",
+  "候选古籍级独立性": "不满足",
+  "权威文献逐篇核验": "待完成",
+  "正式数据集冻结": "尚未执行",
+  "模型训练": "尚未执行",
+  "原始数据修改": false,
+  "输入文件SHA256": {
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_split_v1_0/train.jsonl": "e0b9dacd4b3f272130af5077a0b1bda0b7618b3049bfd485cbd6e13fda41f05c",
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_split_v1_0/dev.jsonl": "3e932772edf390ad3ed44caaff150de85e57a3931d950a40bf5ea715ab80bb59",
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_split_v1_0/test.jsonl": "aef8e362d10d8c9a437ed1b540f2aeaea2b9a7feb694d26c04f08499668fd04c"
+  }
+}

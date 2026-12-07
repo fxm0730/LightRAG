@@ -1,0 +1,9 @@
+{
+  "schema": "NER04_COMPLETE_V1",
+  "artifact": "alg_11_2_ner05_trainer_validation_v1_1.json",
+  "artifact_type": "json",
+  "size_bytes": 6146,
+  "sha256": "3ec93e8b54c0370c709be7e1ee3b2b76046f399a1c82b54c24b7193caeeb21da",
+  "complete": true,
+  "metadata": {}
+}

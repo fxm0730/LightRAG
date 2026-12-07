@@ -1,0 +1,51 @@
+{
+  "task": "ALG-06.4.1",
+  "validated_at": "2026-12-04T04:05:00.771715+00:00",
+  "model": "BAC-CRF",
+  "model_id": "Jihuai/bert-ancient-chinese",
+  "model_revision": "1eb4c2023b541119a81c39be9151ca292f836492",
+  "model_source": "/home/fangx/bac_gnn_crf_research/src/bac_crf_model.py",
+  "model_source_sha256": "77bac2f048348dbf9dc5eeb830f80171eb7844da7b0a4527966f7414285f3039",
+  "encoder_parameters": 114794496,
+  "total_parameters": 114804688,
+  "num_labels": 13,
+  "sample_count": 4,
+  "sample_ids": [
+    "CCLUE-NER-00001",
+    "CCLUE-NER-00002",
+    "CCLUE-NER-00003",
+    "CCLUE-NER-00004"
+  ],
+  "sample_split": "train",
+  "emission_shape": [
+    4,
+    123,
+    13
+  ],
+  "forward_loss": 2.5814404487609863,
+  "backward_loss": 2.606890916824341,
+  "invalid_bio_transitions": 0,
+  "gradient_statistics": {
+    "BAC": {
+      "gradient_tensors": 197,
+      "finite": true,
+      "nonzero": true
+    },
+    "Linear": {
+      "gradient_tensors": 2,
+      "finite": true,
+      "nonzero": true
+    },
+    "CRF": {
+      "gradient_tensors": 3,
+      "finite": true,
+      "nonzero": true
+    }
+  },
+  "peak_gpu_memory_mb": 1151.47705078125,
+  "optimizer_updates": 0,
+  "protected_files_verified": true,
+  "formal_training_performed": false,
+  "test_set_used": false,
+  "validation": "PASS"
+}

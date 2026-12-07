@@ -1,0 +1,11 @@
+﻿验证样本ID,起点,关系,终点,来源文件,来源数量,缺失数量,缺失文件,证据准备状态
+VAL-011,三姓,"ADMINISTRATIVELY_WITHIN,行政隶属",宁古塔,0018_p0133.txt,1,0,,文件齐全
+VAL-012,尼滿,"PARTICIPATES_IN,参与",扎福尼,0018_p0288.txt,1,0,,文件齐全
+VAL-013,吉林通志,"CITES,引用",李儼,0018_p0338.txt,1,0,,文件齐全
+VAL-014,冊府元龜,"RECORDED_IN,记载于",高正祠,0018_p0325.txt,1,0,,文件齐全
+VAL-015,和哩布,"PARTICIPATES_IN,参与",乌春,0018_p0350.txt,1,0,,文件齐全
+VAL-016,塔海,"HOLDS_OFFICE,担任职官",宣慰使,0018_p0381.txt,1,0,,文件齐全
+VAL-017,熊,"USES_OBJECT,使用物品",松子,0018_p0257.txt,1,0,,文件齐全
+VAL-018,卦勒察,"PARTICIPATES_IN,参与",九部合兵来侵,0018_p0262.txt,1,0,,文件齐全
+VAL-019,双城堡,"DISTRIBUTED_IN,分布于",京旗闲散,0018_p0168.txt,1,0,,文件齐全
+VAL-020,四月,"ASSOCIATED_WITH_CALENDAR,关联节令",鷹鸇窩雛捕取,0018_p0066.txt,1,0,,文件齐全

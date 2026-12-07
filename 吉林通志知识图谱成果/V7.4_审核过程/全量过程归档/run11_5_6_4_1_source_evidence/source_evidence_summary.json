@@ -1,0 +1,56 @@
+{
+  "version": "V7.4-run11.5.6.4.1",
+  "status": "pending_original_text_verification",
+  "sample_count": 100,
+  "unique_source_ids": 111,
+  "historical_source_overlap": 2,
+  "source_status_counts": {
+    "全部来源已匹配": 100
+  },
+  "candidate_stores": [
+    {
+      "path": "rag_storage_dongbei_test/dongbei_single_page/kv_store_text_chunks.json",
+      "valid_chunks": 1,
+      "matched_source_ids": 0
+    },
+    {
+      "path": "rag_storage_dongbei_test_v2/dongbei_single_page_v2/kv_store_text_chunks.json",
+      "valid_chunks": 1,
+      "matched_source_ids": 0
+    },
+    {
+      "path": "rag_storage_dongbei_test_v3/dongbei_single_page_v3/kv_store_text_chunks.json",
+      "valid_chunks": 1,
+      "matched_source_ids": 0
+    },
+    {
+      "path": "rag_storage_dongbei_test_v4/dongbei_single_page_v4/kv_store_text_chunks.json",
+      "valid_chunks": 1,
+      "matched_source_ids": 0
+    },
+    {
+      "path": "rag_storage_jilin_v5/jilin_tongzhi_v5/kv_store_text_chunks.json",
+      "valid_chunks": 10,
+      "matched_source_ids": 2
+    },
+    {
+      "path": "rag_storage_jilin_v6/jilin_tongzhi_v6/kv_store_text_chunks.json",
+      "valid_chunks": 413,
+      "matched_source_ids": 111
+    }
+  ],
+  "store_sha256": {
+    "rag_storage_dongbei_test/dongbei_single_page/kv_store_text_chunks.json": "2b3b53f77bbb646639b50562ceaeab08b3a961a11a1c67e4a47ae03b05f67682",
+    "rag_storage_dongbei_test_v2/dongbei_single_page_v2/kv_store_text_chunks.json": "564da7fdaf794ec4ed53c55c0fe037d0f85c66a0d65842838d50ffeba1b0ec3a",
+    "rag_storage_dongbei_test_v3/dongbei_single_page_v3/kv_store_text_chunks.json": "17421a12ec64fb32980b7595a1453e38852771bb1c80b34cb928d5ebe00a9a39",
+    "rag_storage_dongbei_test_v4/dongbei_single_page_v4/kv_store_text_chunks.json": "1f8a8c9b4adca0c795d4dc41492bb18a05b2358f78ff95107c55bf6d0d76b4bb",
+    "rag_storage_jilin_v5/jilin_tongzhi_v5/kv_store_text_chunks.json": "06b7468fd26dfcb65b690a88b179e8ec09c3e92004948aba04a51fc26eca9a1b",
+    "rag_storage_jilin_v6/jilin_tongzhi_v6/kv_store_text_chunks.json": "e2e35a0679622cdd978ef57a81f23a84082116060ce50b622a38fc9207f4cc65"
+  },
+  "input_sha256": {
+    "results/audit_v74_military/run11_5_6_3_independent_validation/V74_独立样本人工盲审表.csv": "ed826392901b1073db924237bf3661406252ad12faf1e9d623c3e93244db198c",
+    "results/audit_v74_military/run11_5_6_3_independent_validation/validation_manifest.json": "b2aed540c49750829e79735241a1aeb0e786a72d2253c1a1903f1ed0a35ee760",
+    "github_release_jilin/data/tables/jilin_v73_relations_baseline_fixed.csv": "73099ac9e55b13c13a21400e897fee8cfde27b2aff6475785771d2aa92af3ebe",
+    "results/audit_v74_military/run11_3_master_audit_ledger/run11_3_第一批14条基准关系对应表.csv": "b78ab3c7d56dfeb2d493b9b858e895bea23df15f1f9f50c211c7765f9f6ef584"
+  }
+}

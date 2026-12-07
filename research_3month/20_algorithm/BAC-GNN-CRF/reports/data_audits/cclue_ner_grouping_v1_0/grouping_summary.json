@@ -1,0 +1,29 @@
+{
+  "任务编号": "ALG-02.3",
+  "结构合格样本数量": 1900,
+  "继续隔离样本数量": 2,
+  "候选来源分组数量": 31,
+  "候选篇章边界数量": 31,
+  "重复文本组数量": 0,
+  "涉及重复文本样本数量": 0,
+  "跨候选分组重复文本组数量": 0,
+  "重复文本标注冲突组数量": 0,
+  "重复约束合并后分组数量": 31,
+  "最大候选分组样本数量": 156,
+  "最大约束分组样本数量": 156,
+  "历史泄漏报告数量": 3,
+  "正式文献来源核验": "尚未完成",
+  "近似重复检测": "尚未完成",
+  "训练验证测试划分": "尚未执行",
+  "自动修改标签数量": 0,
+  "永久删除样本数量": 0,
+  "输入文件SHA256": {
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_standard_v1_0/samples.jsonl": "ea2b06632daa2b82c7138b5044411bfe8a7e35bd9cb67823de5510f3f1c18aea",
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_standard_v1_0/quarantine.jsonl": "2f3bb1dd8a9dd03dd71bb6d092a15fee6a9149e6470982fbd89336fc6bfbd9b0",
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_standard_v1_0/label_schema.json": "ae03f83b5b31ff147bc0f6f926fc9bb132cd04b879fb2ffcf241678eed8ae618",
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_standard_v1_0/dataset_summary.json": "52e4f8d5d365724873580314c77cfb4948c10be11df33ef87b626519351b10fb",
+    "/home/fangx/bac_gnn_crf_research/experiments/data_audit/exact_leakage_details.csv": "bd680bbadaa6abd98eb5a0c6cfd80573ced0fd850c878952d4014f86b4cd2004",
+    "/home/fangx/bac_gnn_crf_research/experiments/data_audit/pairwise_split_leakage_details.csv": "c6db8697996615f47a60f1c18486ccb762e9dc3ecb5ceae2adddfa8f164dd801",
+    "/home/fangx/bac_gnn_crf_research/experiments/data_audit/data_audit_manifest.txt": "2de21609f1a5c10df586eeb94367cfd403e6b7e67e82dc03a75857912ff5bf91"
+  }
+}

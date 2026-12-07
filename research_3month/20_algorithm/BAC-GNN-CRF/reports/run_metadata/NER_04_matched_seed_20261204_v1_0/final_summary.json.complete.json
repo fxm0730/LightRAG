@@ -1,0 +1,9 @@
+{
+  "schema": "NER04_COMPLETE_V1",
+  "artifact": "final_summary.json",
+  "artifact_type": "json",
+  "size_bytes": 4057,
+  "sha256": "ea198de2d04b441418c61b21b3e3bbb0ecb86dcbc060b9ff7b818accf0d03535",
+  "complete": true,
+  "metadata": {}
+}

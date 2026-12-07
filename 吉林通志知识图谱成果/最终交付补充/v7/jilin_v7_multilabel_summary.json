@@ -1,0 +1,9 @@
+{
+  "total_multilabel_records": 131,
+  "structure_distribution": {
+    "多对多标签": 122,
+    "标签数量不匹配": 7,
+    "标签缺失": 2
+  },
+  "review_file": "results/final_delivery/v7/jilin_v7_multilabel_review.csv"
+}

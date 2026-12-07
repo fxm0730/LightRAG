@@ -1,0 +1,40 @@
+{
+  "任务编号": "ALG-02.4.1",
+  "有效样本数量": 1900,
+  "继续隔离样本数量": 2,
+  "候选篇章标题数量": 34,
+  "隔离样本恢复标题数量": 2,
+  "样本内部标题数量": 3,
+  "候选来源分组数量": 34,
+  "近似重复候选文本对数量": 0,
+  "跨来源组近似重复候选数量": 0,
+  "归一化重复文本组数量": 0,
+  "合并后划分约束组数量": 31,
+  "最大约束组样本数量": 156,
+  "最大约束组样本比例": 0.082105,
+  "包含WAR实体的约束组数量": 4,
+  "WAR实体约束组": [
+    "CHAPTER-0001",
+    "CHAPTER-0007",
+    "CHAPTER-0010",
+    "CHAPTER-0026"
+  ],
+  "检测参数": {
+    "ngram": 5,
+    "jaccard_threshold": 0.8,
+    "containment_threshold": 0.9,
+    "minimum_containment_shared_grams": 10,
+    "longest_common_substring_threshold": 30
+  },
+  "正式文献来源核验": "待完成",
+  "近似重复语义终审": "待完成",
+  "正式数据集划分": "尚未执行",
+  "自动修改标签数量": 0,
+  "永久删除样本数量": 0,
+  "输入文件SHA256": {
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_grouping_v1_0/grouped_samples.jsonl": "da658ee5029de08a1b778a87c8316c3fa0537b484756e1317cf7ca4c1da56316",
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_grouping_v1_0/grouping_summary.json": "03fac086772b702b2ee2fb2a4e8ffcc2d99ed9c6ddaf643dd1f73140c1e82cdb",
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_standard_v1_0/quarantine.jsonl": "2f3bb1dd8a9dd03dd71bb6d092a15fee6a9149e6470982fbd89336fc6bfbd9b0",
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_standard_v1_0/label_schema.json": "ae03f83b5b31ff147bc0f6f926fc9bb132cd04b879fb2ffcf241678eed8ae618"
+  }
+}

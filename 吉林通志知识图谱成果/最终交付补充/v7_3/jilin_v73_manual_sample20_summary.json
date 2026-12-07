@@ -1,0 +1,11 @@
+{
+  "sample_size": 20,
+  "distribution": {
+    "地点": 7,
+    "时间": 7,
+    "人物": 6
+  },
+  "source_file": "results/final_delivery/v7_3/jilin_v73_405_manual_review.csv",
+  "sample_file": "results/final_delivery/v7_3/jilin_v73_manual_sample20.csv",
+  "graph_modified": false
+}

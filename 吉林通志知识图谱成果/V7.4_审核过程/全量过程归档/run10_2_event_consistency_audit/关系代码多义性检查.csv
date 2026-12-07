@@ -1,0 +1,6 @@
+﻿原始关系代码,语义数量,语义列表,是否存在多义映射
+LOCATED_IN,4,到达地点；派遣地点；行动地点；驻守于/任职于,True
+OCCURS_AT,2,发生地点；征讨对象,True
+OCCURS_DURING,1,发生时间,False
+PARTICIPATES_IN,1,参与,False
+新增关系,1,派遣/发起,False

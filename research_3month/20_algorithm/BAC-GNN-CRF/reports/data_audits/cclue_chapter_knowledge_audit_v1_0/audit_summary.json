@@ -1,0 +1,21 @@
+{
+  "task": "ALG-07.2.3",
+  "execution_status": "COMPLETED",
+  "knowledge_validation_status": "PENDING",
+  "chapter_groups": 31,
+  "train_samples": 1521,
+  "dev_samples": 189,
+  "candidate_book_counts": {
+    "史记": 570,
+    "新五代史": 380,
+    "三国志": 494,
+    "北齐书": 266
+  },
+  "cross_chapter_risk_groups": 3,
+  "cross_chapter_risk_samples": 135,
+  "quarantine_boundaries": 2,
+  "externally_verified_groups": 0,
+  "approved_chapter_groups": 0,
+  "protected_files_verified": true,
+  "test_set_used": false
+}

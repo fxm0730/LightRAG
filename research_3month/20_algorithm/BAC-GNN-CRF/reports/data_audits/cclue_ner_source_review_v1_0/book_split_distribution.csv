@@ -1,0 +1,5 @@
+﻿candidate_book,train,dev,test,total,chapter_groups,active_splits,cross_split_book_overlap
+三国志,494,0,50,544,7,"train,test",True
+北齐书,266,0,0,266,5,train,False
+史记,435,135,0,570,10,"train,dev",True
+新五代史,326,54,140,520,12,"train,dev,test",True

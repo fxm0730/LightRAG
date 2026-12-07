@@ -1,0 +1,48 @@
+{
+  "任务编号": "ALG-02.2",
+  "生成时间": "2026-12-03T16:25:42",
+  "数据集": "cclue_ner_standard_v1_0",
+  "输入样本数量": 1902,
+  "结构合格样本数量": 1900,
+  "隔离待审核样本数量": 2,
+  "异常原因统计": {
+    "文本存在连续分隔符待确认": 2,
+    "文本与标签Token数量不一致": 2
+  },
+  "合法样本Token总数": 162681,
+  "合法样本实体总数": 19553,
+  "实体类型数量": 6,
+  "实体类型": [
+    "BOO",
+    "JOB",
+    "LOC",
+    "ORG",
+    "PER",
+    "WAR"
+  ],
+  "BIO标签数量": 13,
+  "实体数量分布": {
+    "PER": 11517,
+    "ORG": 2041,
+    "LOC": 3619,
+    "JOB": 2253,
+    "WAR": 6,
+    "BOO": 117
+  },
+  "最长样本Token数": 128,
+  "平均样本Token数": 85.62,
+  "超过126个Token的合格样本": 83,
+  "自动修改原始标签数量": 0,
+  "自动截断样本数量": 0,
+  "永久删除样本数量": 0,
+  "训练验证测试划分": "尚未执行",
+  "来源分组": "尚未完成",
+  "BERT子词对齐": "尚未执行",
+  "人工语义终审": "本轮未执行",
+  "正式训练": "尚未执行",
+  "输入文件SHA256": {
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_manual_v1_1/source.txt": "4266bd668ee68f27548659742b00ccebe6f7605b4d283c6de6720a8ec7cccf5f",
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_manual_v1_1/target.txt": "893d2c2b9f133b7b0f42431b0c80604ac1af208dc4f0df36cde4e1ce8b4eabc8",
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_manual_v1_1/manual_correction_log.csv": "108bdbdc56b60cc4bf4c43110504293e0149672e2c06909ecd8c4eb2281ef0ce"
+  }
+}

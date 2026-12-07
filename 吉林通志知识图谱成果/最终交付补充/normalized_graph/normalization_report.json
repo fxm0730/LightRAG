@@ -1,0 +1,14 @@
+{
+  "source": "rag_storage_jilin_v6/jilin_tongzhi_v6/graph_chunk_entity_relation.graphml",
+  "normalized_graph": "results/final_delivery/normalized_graph/jilin_v6_normalized.graphml",
+  "original_nodes": 6958,
+  "normalized_nodes": 6958,
+  "original_edges": 7650,
+  "normalized_edges": 7650,
+  "changed_labels": 200,
+  "unchanged_labels": 6459,
+  "skipped_records": 990,
+  "canonical_relation_types": 22,
+  "original_sha256": "3ac4a5ae2b0eb10b5217c8d9f8627fe8ffd6a049539b33533e5bda57fdf97f94",
+  "original_unchanged": true
+}

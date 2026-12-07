@@ -1,0 +1,96 @@
+{
+  "任务编号": "ALG-02.4.2",
+  "数据集版本": "v1.0",
+  "数据集状态": "实验候选划分",
+  "随机种子": 20261203,
+  "随机搜索次数": 30000,
+  "有效样本数量": 1900,
+  "隔离样本数量": 2,
+  "实体总数": 19553,
+  "Token总数": 162681,
+  "约束组数量": 31,
+  "目标划分比例": {
+    "train": 0.8,
+    "dev": 0.1,
+    "test": 0.1
+  },
+  "各集合统计": {
+    "train": {
+      "样本数量": 1521,
+      "实际样本比例": 0.800526,
+      "目标样本比例": 0.8,
+      "约束组数量": 24,
+      "Token数量": 131042,
+      "实体数量": 15734,
+      "实体类型分布": {
+        "PER": 9331,
+        "LOC": 3025,
+        "JOB": 1788,
+        "ORG": 1510,
+        "BOO": 76,
+        "WAR": 4
+      },
+      "缺失实体类型": []
+    },
+    "dev": {
+      "样本数量": 189,
+      "实际样本比例": 0.099474,
+      "目标样本比例": 0.1,
+      "约束组数量": 4,
+      "Token数量": 15820,
+      "实体数量": 1865,
+      "实体类型分布": {
+        "PER": 1038,
+        "LOC": 254,
+        "JOB": 143,
+        "ORG": 402,
+        "BOO": 27,
+        "WAR": 1
+      },
+      "缺失实体类型": []
+    },
+    "test": {
+      "样本数量": 190,
+      "实际样本比例": 0.1,
+      "目标样本比例": 0.1,
+      "约束组数量": 3,
+      "Token数量": 15819,
+      "实体数量": 1954,
+      "实体类型分布": {
+        "PER": 1148,
+        "LOC": 340,
+        "JOB": 322,
+        "ORG": 129,
+        "BOO": 14,
+        "WAR": 1
+      },
+      "缺失实体类型": []
+    }
+  },
+  "三个集合均覆盖全部实体类型": true,
+  "样本跨集合重复数量": 0,
+  "约束组跨集合数量": 0,
+  "候选来源组跨集合数量": 0,
+  "已检测近似重复约束违反数量": 0,
+  "自动修改标签数量": 0,
+  "永久删除样本数量": 0,
+  "正式文献来源核验": "待完成",
+  "正式实验数据集冻结": "尚未执行",
+  "模型训练": "尚未执行",
+  "评价限制": [
+    "篇章来源分组仍属于候选识别",
+    "近似重复检测存在阈值及方法限制",
+    "WAR实体仅6个，类别评价稳定性有限",
+    "本数据集不是吉林通志领域金标准",
+    "候选划分冻结后不得依据测试结果重新划分"
+  ],
+  "输入文件SHA256": {
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_grouping_v1_1/grouped_samples.jsonl": "1eabb7617a00ad868452df95ae46f7077c7825c581af95a7296873c91c8768eb",
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_grouping_v1_1/split_constraint_groups.jsonl": "d83e33bb421ed594e20e50007234e8b9121b2a77e3324bca19cf6ffc6ab580be",
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_grouping_v1_1/grouping_summary.json": "45d96a141384956be9623aa2d8963d4918b685cfda2f729d2e184b885c4f2812",
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_grouping_v1_1/near_duplicate_pairs.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_grouping_v1_1/normalized_duplicates.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_standard_v1_0/quarantine.jsonl": "2f3bb1dd8a9dd03dd71bb6d092a15fee6a9149e6470982fbd89336fc6bfbd9b0",
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_standard_v1_0/label_schema.json": "ae03f83b5b31ff147bc0f6f926fc9bb132cd04b879fb2ffcf241678eed8ae618"
+  }
+}

@@ -1,0 +1,740 @@
+{
+  "original_edges": 7650,
+  "normalized_edges": 7650,
+  "statistics": {
+    "已规范化": 6459,
+    "不在22类字典中": 860,
+    "多标签或不完整标签": 131,
+    "未统一中文标签": 200
+  },
+  "unknown_english_types": {
+    "FOLLOWS_INSTITUTION": 137,
+    "HAS_APPLICABLE_PLACE": 81,
+    "CITES": 169,
+    "INVOLVES_WORK": 111,
+    "ETHNIC_ORIGIN_CLAIM": 67,
+    "EDITION_OF": 20,
+    "EXCERPTED_IN": 27,
+    "USES_OBJECT": 181,
+    "HAS_SPOUSE": 9,
+    "PRACTICES_CUSTOM": 27,
+    "MADE_OF": 14,
+    "HAS_SOURCE_REGION": 5,
+    "WORSHIPS": 10,
+    "APPLIES_TO": 2
+  },
+  "unmatched_examples": [
+    {
+      "source": "吉林",
+      "target": "沙都林扎布",
+      "english": "LOCATED_IN",
+      "original": "位於",
+      "expected": "位于"
+    },
+    {
+      "source": "吉林",
+      "target": "都察院衙門",
+      "english": "AFFILIATED_WITH",
+      "original": "組織隸屬",
+      "expected": "组织隶属"
+    },
+    {
+      "source": "吉林",
+      "target": "張琛",
+      "english": "HAS_NATIVE_PLACE",
+      "original": "籍貫為",
+      "expected": "籍贯为"
+    },
+    {
+      "source": "吉林",
+      "target": "阿勒楚喀",
+      "english": "ADMINISTRATIVELY_WITHIN",
+      "original": "行政隸屬",
+      "expected": "行政隶属"
+    },
+    {
+      "source": "太宗",
+      "target": "追勦喀木尼堪部逃人葉雷事件",
+      "english": "PARTICIPATES_IN",
+      "original": "參與",
+      "expected": "参与"
+    },
+    {
+      "source": "銘安",
+      "target": "銘安前往查辦阿勒楚喀協領英林等開賭斂錢案",
+      "english": "PARTICIPATES_IN",
+      "original": "參與",
+      "expected": "参与"
+    },
+    {
+      "source": "吉林通志",
+      "target": "吉林通志卷一",
+      "english": "FROM_DOCUMENT",
+      "original": "出自文獻",
+      "expected": "出自文献"
+    },
+    {
+      "source": "吉林通志",
+      "target": "趙殿最",
+      "english": "RECORDED_IN",
+      "original": "記載於",
+      "expected": "记载于"
+    },
+    {
+      "source": "吉林通志",
+      "target": "盛京土產雜詠十二首",
+      "english": "RECORDED_IN",
+      "original": "記載於",
+      "expected": "记载于"
+    },
+    {
+      "source": "吉林通志",
+      "target": "人濩",
+      "english": "RECORDED_IN",
+      "original": "記載於",
+      "expected": "记载于"
+    },
+    {
+      "source": "吉林通志",
+      "target": "青嘉努",
+      "english": "RECORDED_IN",
+      "original": "記載於",
+      "expected": "记载于"
+    },
+    {
+      "source": "吉林通志",
+      "target": "烏扎拉部",
+      "english": "RECORDED_IN",
+      "original": "記載於",
+      "expected": "记载于"
+    },
+    {
+      "source": "吉林通志",
+      "target": "追勦喀木尼堪部逃人葉雷事件",
+      "english": "RECORDED_IN",
+      "original": "記載於",
+      "expected": "记载于"
+    },
+    {
+      "source": "吉林通志",
+      "target": "征瓦爾喀事件",
+      "english": "RECORDED_IN",
+      "original": "記載於",
+      "expected": "记载于"
+    },
+    {
+      "source": "盛京",
+      "target": "翰林院所屬",
+      "english": "OCCURS_AT",
+      "original": "發生地點",
+      "expected": "发生地点"
+    },
+    {
+      "source": "盛京",
+      "target": "都察院衙門",
+      "english": "AFFILIATED_WITH",
+      "original": "組織隸屬",
+      "expected": "组织隶属"
+    },
+    {
+      "source": "黑龍江",
+      "target": "都察院衙門",
+      "english": "AFFILIATED_WITH",
+      "original": "組織隸屬",
+      "expected": "组织隶属"
+    },
+    {
+      "source": "東三省",
+      "target": "綠營",
+      "english": "CONCERNS_GROUP",
+      "original": "記載涉及人群",
+      "expected": "记载涉及人群"
+    },
+    {
+      "source": "長白山",
+      "target": "覺羅武默訥等自長白山還京復命",
+      "english": "OCCURS_AT",
+      "original": "發生地點",
+      "expected": "发生地点"
+    },
+    {
+      "source": "長白山",
+      "target": "長白山祀禮",
+      "english": "CUSTOM_PRACTICED_IN",
+      "original": "習俗適用地域",
+      "expected": "习俗适用地域"
+    },
+    {
+      "source": "長白山",
+      "target": "武默訥",
+      "english": "PARTICIPATES_IN",
+      "original": "參與",
+      "expected": "参与"
+    },
+    {
+      "source": "長白山",
+      "target": "費耀色",
+      "english": "PARTICIPATES_IN",
+      "original": "參與",
+      "expected": "参与"
+    },
+    {
+      "source": "長白山",
+      "target": "吉林通志卷一",
+      "english": "DESCRIBES",
+      "original": "記述對象",
+      "expected": "记述对象"
+    },
+    {
+      "source": "甲申",
+      "target": "李成梁",
+      "english": "OCCURS_DURING",
+      "original": "發生時間",
+      "expected": "发生时间"
+    },
+    {
+      "source": "夫餘",
+      "target": "永初五年",
+      "english": "OCCURS_DURING",
+      "original": "發生時間",
+      "expected": "发生时间"
+    },
+    {
+      "source": "夫餘",
+      "target": "熹平三年",
+      "english": "OCCURS_DURING",
+      "original": "發生時間",
+      "expected": "发生时间"
+    },
+    {
+      "source": "夫餘",
+      "target": "公孫度",
+      "english": "PARTICIPATES_IN",
+      "original": "參與",
+      "expected": "参与"
+    },
+    {
+      "source": "副都統",
+      "target": "沙都林扎布",
+      "english": "HOLDS_OFFICE",
+      "original": "擔任職官",
+      "expected": "担任职官"
+    },
+    {
+      "source": "副都統",
+      "target": "富爾丹",
+      "english": "HOLDS_OFFICE",
+      "original": "擔任職官",
+      "expected": "担任职官"
+    },
+    {
+      "source": "副都統",
+      "target": "柏英",
+      "english": "HOLDS_OFFICE",
+      "original": "擔任職官",
+      "expected": "担任职官"
+    },
+    {
+      "source": "副都統",
+      "target": "華山",
+      "english": "HOLDS_OFFICE",
+      "original": "擔任職官",
+      "expected": "担任职官"
+    },
+    {
+      "source": "副都統",
+      "target": "崇歡",
+      "english": "HOLDS_OFFICE",
+      "original": "擔任職官",
+      "expected": "担任职官"
+    },
+    {
+      "source": "遼陽",
+      "target": "人濩",
+      "english": "LOCATED_IN",
+      "original": "位於",
+      "expected": "位于"
+    },
+    {
+      "source": "雲騎尉",
+      "target": "德雲",
+      "english": "HOLDS_OFFICE",
+      "original": "擔任職官",
+      "expected": "担任职官"
+    },
+    {
+      "source": "甯古塔",
+      "target": "富爾丹",
+      "english": "LOCATED_IN",
+      "original": "位於",
+      "expected": "位于"
+    },
+    {
+      "source": "秦世銓",
+      "target": "知縣",
+      "english": "HOLDS_OFFICE",
+      "original": "擔任職官",
+      "expected": "担任职官"
+    },
+    {
+      "source": "秦世銓",
+      "target": "0018_p0043",
+      "english": "RECORDED_IN",
+      "original": "記載於",
+      "expected": "记载于"
+    },
+    {
+      "source": "托龍武",
+      "target": "候選同知",
+      "english": "HOLDS_OFFICE",
+      "original": "擔任職官",
+      "expected": "担任职官"
+    },
+    {
+      "source": "托龍武",
+      "target": "國子助教",
+      "english": "HOLDS_OFFICE",
+      "original": "擔任職官",
+      "expected": "担任职官"
+    },
+    {
+      "source": "托龍武",
+      "target": "山西",
+      "english": "HAS_NATIVE_PLACE",
+      "original": "籍貫為",
+      "expected": "籍贯为"
+    },
+    {
+      "source": "托龍武",
+      "target": "0018_p0043",
+      "english": "RECORDED_IN",
+      "original": "記載於",
+      "expected": "记载于"
+    },
+    {
+      "source": "黃曦",
+      "target": "0018_p0043",
+      "english": "RECORDED_IN",
+      "original": "記載於",
+      "expected": "记载于"
+    },
+    {
+      "source": "金葆楨",
+      "target": "0018_p0043",
+      "english": "RECORDED_IN",
+      "original": "記載於",
+      "expected": "记载于"
+    },
+    {
+      "source": "吳振安",
+      "target": "工部",
+      "english": "AFFILIATED_WITH",
+      "original": "組織隸屬",
+      "expected": "组织隶属"
+    },
+    {
+      "source": "沙都林扎布",
+      "target": "庫楚特依巴圖魯",
+      "english": "HOLDS_OFFICE",
+      "original": "擔任職官",
+      "expected": "担任职官"
+    },
+    {
+      "source": "沙都林扎布",
+      "target": "0018_p0043",
+      "english": "RECORDED_IN",
+      "original": "記載於",
+      "expected": "记载于"
+    },
+    {
+      "source": "富爾丹",
+      "target": "0018_p0043",
+      "english": "RECORDED_IN",
+      "original": "記載於",
+      "expected": "记载于"
+    },
+    {
+      "source": "柏英",
+      "target": "伯都訥",
+      "english": "LOCATED_IN",
+      "original": "位於",
+      "expected": "位于"
+    },
+    {
+      "source": "柏英",
+      "target": "0018_p0043",
+      "english": "RECORDED_IN",
+      "original": "記載於",
+      "expected": "记载于"
+    },
+    {
+      "source": "候選同知",
+      "target": "衣佩璋",
+      "english": "HOLDS_OFFICE",
+      "original": "擔任職官",
+      "expected": "担任职官"
+    },
+    {
+      "source": "吉林通志卷一",
+      "target": "私探人蕩事件",
+      "english": "DESCRIBES",
+      "original": "記述對象",
+      "expected": "记述对象"
+    },
+    {
+      "source": "葉赫",
+      "target": "青嘉努",
+      "english": "PARTICIPATES_IN",
+      "original": "參與",
+      "expected": "参与"
+    },
+    {
+      "source": "葉赫",
+      "target": "揚吉努",
+      "english": "PARTICIPATES_IN",
+      "original": "參與",
+      "expected": "参与"
+    },
+    {
+      "source": "葉赫",
+      "target": "狩獵於葉赫事件",
+      "english": "OCCURS_AT",
+      "original": "發生地點",
+      "expected": "发生地点"
+    },
+    {
+      "source": "貝勒",
+      "target": "青嘉努",
+      "english": "HOLDS_OFFICE",
+      "original": "擔任職官",
+      "expected": "担任职官"
+    },
+    {
+      "source": "貝勒",
+      "target": "揚吉努",
+      "english": "HOLDS_OFFICE",
+      "original": "擔任職官",
+      "expected": "担任职官"
+    },
+    {
+      "source": "貝勒",
+      "target": "布齋",
+      "english": "HOLDS_OFFICE",
+      "original": "擔任職官",
+      "expected": "担任职官"
+    },
+    {
+      "source": "瓦爾喀",
+      "target": "征瓦爾喀事件",
+      "english": "PARTICIPATES_IN",
+      "original": "參與",
+      "expected": "参与"
+    },
+    {
+      "source": "達珠瑚",
+      "target": "瓦爾喀部",
+      "english": "PARTICIPATES_IN",
+      "original": "參與",
+      "expected": "参与"
+    },
+    {
+      "source": "兵部",
+      "target": "綠營官",
+      "english": "CONCERNS_GROUP",
+      "original": "記載涉及人群",
+      "expected": "记载涉及人群"
+    },
+    {
+      "source": "武默訥",
+      "target": "內大臣",
+      "english": "HOLDS_OFFICE",
+      "original": "擔任職官",
+      "expected": "担任职官"
+    },
+    {
+      "source": "費耀色",
+      "target": "侍衞",
+      "english": "HOLDS_OFFICE",
+      "original": "擔任職官",
+      "expected": "担任职官"
+    },
+    {
+      "source": "十六年丁巳九月丙子",
+      "target": "覺羅武默訥等自長白山還京復命",
+      "english": "OCCURS_DURING",
+      "original": "發生時間",
+      "expected": "发生时间"
+    },
+    {
+      "source": "十八年冬十月戊子",
+      "target": "私探人蕩條例",
+      "english": "APPLIES_DURING",
+      "original": "適用時期",
+      "expected": "适用时期"
+    },
+    {
+      "source": "大暑",
+      "target": "長白山祀禮",
+      "english": "ASSOCIATED_WITH_CALENDAR",
+      "original": "關聯節令",
+      "expected": "关联节令"
+    },
+    {
+      "source": "私探人蕩條例",
+      "target": "吏戶兵刑四部",
+      "english": "AFFILIATED_WITH",
+      "original": "組織隸屬",
+      "expected": "组织隶属"
+    },
+    {
+      "source": "議政王大臣",
+      "target": "私探人蕩事件",
+      "english": "PARTICIPATES_IN",
+      "original": "參與",
+      "expected": "参与"
+    },
+    {
+      "source": "內閣",
+      "target": "長白山祀禮",
+      "english": "PARTICIPATES_IN",
+      "original": "參與",
+      "expected": "参与"
+    },
+    {
+      "source": "四月",
+      "target": "珠軒",
+      "english": "APPLIES_DURING",
+      "original": "適用時期",
+      "expected": "适用时期"
+    },
+    {
+      "source": "筆帖式",
+      "target": "烏勒喜寵阿",
+      "english": "HOLDS_OFFICE",
+      "original": "擔任職官",
+      "expected": "担任职官"
+    },
+    {
+      "source": "東珠",
+      "target": "混同江",
+      "english": "PRODUCES",
+      "original": "出產",
+      "expected": "出产"
+    },
+    {
+      "source": "東珠",
+      "target": "烏拉甯古塔諸河",
+      "english": "PRODUCES",
+      "original": "出產",
+      "expected": "出产"
+    },
+    {
+      "source": "滿漢子弟",
+      "target": "設立學校",
+      "english": "CONCERNS_GROUP",
+      "original": "記載涉及人群",
+      "expected": "记载涉及人群"
+    },
+    {
+      "source": "上諭",
+      "target": "兵部奏遵議副都統等官處分一摺",
+      "english": "FROM_DOCUMENT",
+      "original": "出自文獻",
+      "expected": "出自文献"
+    },
+    {
+      "source": "上諭",
+      "target": "都察院奏吉林民人張琛呈訴阿勒楚喀協領英林等開賭斂錢等情",
+      "english": "FROM_DOCUMENT",
+      "original": "出自文獻",
+      "expected": "出自文献"
+    },
+    {
+      "source": "開原",
+      "target": "李成梁",
+      "english": "OCCURS_AT",
+      "original": "發生地點",
+      "expected": "发生地点"
+    },
+    {
+      "source": "船廠",
+      "target": "趙殿最",
+      "english": "PARTICIPATES_IN",
+      "original": "參與",
+      "expected": "参与"
+    },
+    {
+      "source": "船廠",
+      "target": "設立學校",
+      "english": "CUSTOM_PRACTICED_IN",
+      "original": "習俗適用地域",
+      "expected": "习俗适用地域"
+    },
+    {
+      "source": "上諭內閣",
+      "target": "華山",
+      "english": "RECORDED_IN",
+      "original": "記載於",
+      "expected": "记载于"
+    },
+    {
+      "source": "上諭內閣",
+      "target": "四十年乙未十月庚寅",
+      "english": "HAS_APPLICABLE_TIME",
+      "original": "記載適用時間",
+      "expected": "记载适用时间"
+    },
+    {
+      "source": "上諭內閣",
+      "target": "十月庚戌",
+      "english": "HAS_APPLICABLE_TIME",
+      "original": "記載適用時間",
+      "expected": "记载适用时间"
+    },
+    {
+      "source": "吏部",
+      "target": "歸化城",
+      "english": "AFFILIATED_WITH",
+      "original": "組織隸屬",
+      "expected": "组织隶属"
+    },
+    {
+      "source": "吏部",
+      "target": "游牧二處",
+      "english": "AFFILIATED_WITH",
+      "original": "組織隸屬",
+      "expected": "组织隶属"
+    },
+    {
+      "source": "薩喇善",
+      "target": "Inner Court",
+      "english": "AFFILIATED_WITH",
+      "original": "組織隸屬",
+      "expected": "组织隶属"
+    },
+    {
+      "source": "世宗憲皇帝實錄",
+      "target": "趙殿最",
+      "english": "RECORDED_IN",
+      "original": "記載於",
+      "expected": "记载于"
+    },
+    {
+      "source": "趙殿最",
+      "target": "給事中",
+      "english": "HOLDS_OFFICE",
+      "original": "擔任職官",
+      "expected": "担任职官"
+    },
+    {
+      "source": "趙殿最",
+      "target": "設立學校",
+      "english": "PARTICIPATES_IN",
+      "original": "參與",
+      "expected": "参与"
+    },
+    {
+      "source": "文童應試傳遞喧關",
+      "target": "今歲鄉試子弟潛行應試",
+      "english": "HAS_COMPONENT_ACTIVITY",
+      "original": "包含環節",
+      "expected": "包含环节"
+    },
+    {
+      "source": "華山",
+      "target": "延綏鎮總兵",
+      "english": "HOLDS_OFFICE",
+      "original": "擔任職官",
+      "expected": "担任职官"
+    },
+    {
+      "source": "華山",
+      "target": "烏拉齊人",
+      "english": "HAS_ETHNIC_AFFILIATION",
+      "original": "族群歸屬",
+      "expected": "族群归属"
+    },
+    {
+      "source": "綠營",
+      "target": "八旗都統",
+      "english": "CONCERNS_GROUP",
+      "original": "記載涉及人群",
+      "expected": "记载涉及人群"
+    },
+    {
+      "source": "吉林將軍",
+      "target": "長順",
+      "english": "HOLDS_OFFICE",
+      "original": "擔任職官",
+      "expected": "担任职官"
+    },
+    {
+      "source": "協領",
+      "target": "烏勒喜佈",
+      "english": "HOLDS_OFFICE",
+      "original": "擔任職官",
+      "expected": "担任职官"
+    },
+    {
+      "source": "協領",
+      "target": "英林",
+      "english": "HOLDS_OFFICE",
+      "original": "擔任職官",
+      "expected": "担任职官"
+    },
+    {
+      "source": "防禦",
+      "target": "託林",
+      "english": "HOLDS_OFFICE",
+      "original": "擔任職官",
+      "expected": "担任职官"
+    },
+    {
+      "source": "軍台",
+      "target": "劉鴻恩",
+      "english": "DISTRIBUTED_IN",
+      "original": "分布於",
+      "expected": "分布于"
+    },
+    {
+      "source": "劉鴻恩",
+      "target": "總洊保都司",
+      "english": "HOLDS_OFFICE",
+      "original": "擔任職官",
+      "expected": "担任职官"
+    },
+    {
+      "source": "劉鴻恩",
+      "target": "開設賭局",
+      "english": "PARTICIPATES_IN",
+      "original": "參與",
+      "expected": "参与"
+    },
+    {
+      "source": "貢生",
+      "target": "蕭德馨",
+      "english": "HOLDS_OFFICE",
+      "original": "擔任職官",
+      "expected": "担任职官"
+    },
+    {
+      "source": "貢生",
+      "target": "張朝翰",
+      "english": "HOLDS_OFFICE",
+      "original": "擔任職官",
+      "expected": "担任职官"
+    }
+  ],
+  "multi_label_statistics": {
+    "英文标签数量:2": 111,
+    "中文标签数量:2": 117,
+    "英文标签数量:4": 2,
+    "中文标签数量:4": 3,
+    "英文标签数量:3": 10,
+    "中文标签数量:3": 9,
+    "英文标签数量:1": 6,
+    "英文标签数量:0": 1,
+    "中文标签数量:0": 2,
+    "英文标签数量:5": 1
+  }
+}

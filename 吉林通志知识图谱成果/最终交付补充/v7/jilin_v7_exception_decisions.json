@@ -1,0 +1,15 @@
+{
+  "total": 9,
+  "duplicate_label_cases": 7,
+  "missing_relation_cases": 1,
+  "entity_identity_cases": 1,
+  "new_relation_types": [
+    "DIFFERENT_FROM",
+    "SAME_AS"
+  ],
+  "source_evidence": [
+    "0018_p0146.txt",
+    "0018_p0219.txt"
+  ],
+  "graph_modified": false
+}

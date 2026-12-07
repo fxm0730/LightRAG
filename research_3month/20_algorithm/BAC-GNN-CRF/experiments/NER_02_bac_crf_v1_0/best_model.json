@@ -1,0 +1,5 @@
+{
+  "epoch": 4,
+  "dev_f1": 0.8770920502092049,
+  "checkpoint": "epoch_04.pt"
+}

@@ -1,0 +1,7 @@
+﻿中文类型,标准类型代码,定义
+军事征讨事件,MilitaryCampaign,军事主体组织兵力实施征讨的行动
+派遣事件,DispatchEvent,主体派遣人员执行任务的行为
+奏报事件,ReportingEvent,向上级或有关机构报告军事及行政情况的行为
+到达事件,ArrivalEvent,人物或群体抵达指定地点的行为
+行猎事件,HuntingEvent,人物在特定地点实施行猎的活动
+军事返还阶段,ReturnPhase,军事行动中部队返回或师还的阶段

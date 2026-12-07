@@ -1,0 +1,272 @@
+{
+  "task": "ALG-05.3.2",
+  "created_at": "2026-12-03T09:13:18.231733+00:00",
+  "model": "BERT-CRF",
+  "experiment_type": "training_pipeline_smoke_test",
+  "configuration": {
+    "seed": 20261203,
+    "train_samples": 32,
+    "dev_samples": 16,
+    "batch_size": 2,
+    "gradient_accumulation_steps": 4,
+    "epochs": 1,
+    "bert_learning_rate": 2e-05,
+    "head_learning_rate": 0.001,
+    "weight_decay": 0.01,
+    "max_grad_norm": 1.0,
+    "warmup_steps": 1,
+    "dropout": 0.1
+  },
+  "dataset_manifest_sha256": "18fc368390c6c1b9b4b7e538c8190ebf518f2ab1ccd9f7247a72454f16841cef",
+  "source_code_sha256": "04a4cfdc292d0b53df57c4596b62ac173e681ec914739a8fb82f2c38db0882dc",
+  "local_weight_sha256": "3404a1ffd8da507042e8161013ba2a4fc49858b4e3f8fbf5ce5724f94883aec3",
+  "official_weight_hash_verified": false,
+  "train_sample_ids": [
+    "CCLUE-NER-00331",
+    "CCLUE-NER-00092",
+    "CCLUE-NER-00533",
+    "CCLUE-NER-00977",
+    "CCLUE-NER-00897",
+    "CCLUE-NER-00975",
+    "CCLUE-NER-00211",
+    "CCLUE-NER-01456",
+    "CCLUE-NER-01086",
+    "CCLUE-NER-00341",
+    "CCLUE-NER-00227",
+    "CCLUE-NER-01640",
+    "CCLUE-NER-01440",
+    "CCLUE-NER-01213",
+    "CCLUE-NER-01245",
+    "CCLUE-NER-01756",
+    "CCLUE-NER-01899",
+    "CCLUE-NER-01737",
+    "CCLUE-NER-00483",
+    "CCLUE-NER-01208",
+    "CCLUE-NER-00970",
+    "CCLUE-NER-01484",
+    "CCLUE-NER-00893",
+    "CCLUE-NER-01494",
+    "CCLUE-NER-01417",
+    "CCLUE-NER-00343",
+    "CCLUE-NER-01656",
+    "CCLUE-NER-01148",
+    "CCLUE-NER-00073",
+    "CCLUE-NER-01149",
+    "CCLUE-NER-01401",
+    "CCLUE-NER-01287"
+  ],
+  "dev_sample_ids": [
+    "CCLUE-NER-00156",
+    "CCLUE-NER-00777",
+    "CCLUE-NER-00147",
+    "CCLUE-NER-00809",
+    "CCLUE-NER-00774",
+    "CCLUE-NER-00283",
+    "CCLUE-NER-00738",
+    "CCLUE-NER-00737",
+    "CCLUE-NER-00305",
+    "CCLUE-NER-00311",
+    "CCLUE-NER-00746",
+    "CCLUE-NER-00308",
+    "CCLUE-NER-00768",
+    "CCLUE-NER-00164",
+    "CCLUE-NER-00177",
+    "CCLUE-NER-00772"
+  ],
+  "optimizer_updates": 4,
+  "batch_loss_history": [
+    {
+      "batch": 1,
+      "token_count": 183,
+      "loss": 2.83837628364563
+    },
+    {
+      "batch": 2,
+      "token_count": 200,
+      "loss": 2.808255910873413
+    },
+    {
+      "batch": 3,
+      "token_count": 183,
+      "loss": 2.8723785877227783
+    },
+    {
+      "batch": 4,
+      "token_count": 151,
+      "loss": 2.831324815750122
+    },
+    {
+      "batch": 5,
+      "token_count": 176,
+      "loss": 2.741956949234009
+    },
+    {
+      "batch": 6,
+      "token_count": 74,
+      "loss": 2.7499639987945557
+    },
+    {
+      "batch": 7,
+      "token_count": 230,
+      "loss": 2.834742784500122
+    },
+    {
+      "batch": 8,
+      "token_count": 188,
+      "loss": 2.813122272491455
+    },
+    {
+      "batch": 9,
+      "token_count": 245,
+      "loss": 2.0090155601501465
+    },
+    {
+      "batch": 10,
+      "token_count": 213,
+      "loss": 1.96743643283844
+    },
+    {
+      "batch": 11,
+      "token_count": 151,
+      "loss": 2.107577323913574
+    },
+    {
+      "batch": 12,
+      "token_count": 234,
+      "loss": 2.0576746463775635
+    },
+    {
+      "batch": 13,
+      "token_count": 115,
+      "loss": 1.467278242111206
+    },
+    {
+      "batch": 14,
+      "token_count": 147,
+      "loss": 1.4367505311965942
+    },
+    {
+      "batch": 15,
+      "token_count": 150,
+      "loss": 1.783240556716919
+    },
+    {
+      "batch": 16,
+      "token_count": 167,
+      "loss": 1.5656347274780273
+    }
+  ],
+  "optimizer_update_history": [
+    {
+      "update": 1,
+      "effective_tokens": 717,
+      "mean_loss": 2.837167881190195,
+      "gradient_norm_before_clipping": 14.805150032043457,
+      "learning_rates_used": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "next_learning_rates": [
+        2e-05,
+        2e-05,
+        0.001,
+        0.001
+      ]
+    },
+    {
+      "update": 2,
+      "effective_tokens": 668,
+      "mean_loss": 2.7948197404781503,
+      "gradient_norm_before_clipping": 15.654486656188965,
+      "learning_rates_used": [
+        2e-05,
+        2e-05,
+        0.001,
+        0.001
+      ],
+      "next_learning_rates": [
+        1.3333333333333333e-05,
+        1.3333333333333333e-05,
+        0.0006666666666666666,
+        0.0006666666666666666
+      ]
+    },
+    {
+      "update": 3,
+      "effective_tokens": 843,
+      "mean_loss": 2.0296711928762434,
+      "gradient_norm_before_clipping": 16.27781105041504,
+      "learning_rates_used": [
+        1.3333333333333333e-05,
+        1.3333333333333333e-05,
+        0.0006666666666666666,
+        0.0006666666666666666
+      ],
+      "next_learning_rates": [
+        6.666666666666667e-06,
+        6.666666666666667e-06,
+        0.0003333333333333333,
+        0.0003333333333333333
+      ]
+    },
+    {
+      "update": 4,
+      "effective_tokens": 579,
+      "mean_loss": 1.5697520015976796,
+      "gradient_norm_before_clipping": 13.366654396057129,
+      "learning_rates_used": [
+        6.666666666666667e-06,
+        6.666666666666667e-06,
+        0.0003333333333333333,
+        0.0003333333333333333
+      ],
+      "next_learning_rates": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "parameter_changes": {
+    "BERT": {
+      "max_absolute_change": 4.009157419204712e-05,
+      "updated": true
+    },
+    "Linear": {
+      "max_absolute_change": 0.002006193622946739,
+      "updated": true
+    },
+    "CRF": {
+      "max_absolute_change": 0.002004660665988922,
+      "updated": true
+    }
+  },
+  "validation_metrics": {
+    "loss": 1.4755620017113529,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "invalid_predicted_bio_transitions": 6,
+    "gold_entity_support": {
+      "PER": 75,
+      "LOC": 25,
+      "ORG": 23,
+      "BOO": 10,
+      "JOB": 24
+    }
+  },
+  "peak_allocated_gpu_mb": 1967.79,
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "optimizer": "AdamW",
+  "scheduler": "linear_with_warmup",
+  "bio_constrained_decoding": false,
+  "formal_dataset_frozen": false,
+  "formal_training_executed": false,
+  "test_set_model_evaluation": false,
+  "model_weights_saved": false,
+  "protected_files_unchanged": true,
+  "technical_validation": "PASS"
+}

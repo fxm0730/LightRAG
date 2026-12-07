@@ -1,0 +1,39 @@
+{
+  "files": [
+    {
+      "filename": "alignment_summary.json",
+      "bytes": 12452,
+      "sha256": "335508fbd7836fbe1005377cb1ca7f69b4c6b6d064561ed92a8eff7b99576828"
+    },
+    {
+      "filename": "dev.jsonl",
+      "bytes": 903440,
+      "sha256": "2a67e47f57de4bb4c60e262bc6d48ce3bd463402da1e0948b046de315f8c093c"
+    },
+    {
+      "filename": "forced_unk_details.jsonl",
+      "bytes": 2261,
+      "sha256": "2ca1c7e7fb5bc525a724a77bcde217a3e851bdaeb9eb6ccfbcbb07dbc0e545f2"
+    },
+    {
+      "filename": "label_mapping.json",
+      "bytes": 449,
+      "sha256": "f76653f9a8bdbc756f8474ad7b557b75ba73fa001da8e77c81ca190ae0ebcc89"
+    },
+    {
+      "filename": "test.jsonl",
+      "bytes": 905840,
+      "sha256": "7551a3ba066fc8318f3017b7afa5adf02b8d926e72a8004d9ff060207d90068f"
+    },
+    {
+      "filename": "train.jsonl",
+      "bytes": 7474281,
+      "sha256": "90029cc155c8c9cf89b7b3b7fabaea612c6ac209a3208f20ff2e92512e051b4e"
+    },
+    {
+      "filename": "unknown_token_details.jsonl",
+      "bytes": 475695,
+      "sha256": "4a36d143f4624c881db08f1ccb018c86c0d70a654fbd093209069a3e3008d033"
+    }
+  ]
+}

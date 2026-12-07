@@ -1,0 +1,13 @@
+﻿适用对象,属性英文名,属性中文名,数据类型,必填性,定义/约束,适用实体/记录
+通用,entity_id,实体唯一标识,String,必填,全局唯一，不随名称修改,所有实体
+通用,canonical_name,规范名称,String,必填,统一检索名称，不覆盖原文写法,所有实体
+通用,source_name,原文名称/写法,String,建议必填,逐字保留原文异体字、音译或转写,所有实体
+通用,alias_names,其他名称,String[],可选,仅收录有依据的名称，并标注称谓性质,所有实体
+通用,entity_type,实体类型,Enum,必填,必须来自实体类型表,所有实体
+通用,description,描述,Text,可选,区分原文记载与研究者说明,所有实体
+通用,valid_time_start/end,有效时间起止,Date/String,可选,允许朝代、年号、年代或不详,所有实体
+通用,time_precision,时间精度,Enum,可选,具体年/年代/世纪/朝代/约/不详,所有实体
+通用,place_scope,空间范围,EntityRef/String,可选,关联地理实体,所有实体
+通用,certainty,确定性状态,Enum,必填,confirmed/probable/uncertain/disputed/unknown,所有实体
+历史事件,event_type,事件类型,Enum,必填,迁徙/战争/设治/驻防/建置/会盟/贸易/其他,历史事件
+历史事件,event_time,发生时间/范围,DateRange/String,可选,同时保留原文时间表达,历史事件

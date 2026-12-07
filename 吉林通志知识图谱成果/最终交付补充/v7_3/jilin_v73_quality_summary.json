@@ -1,0 +1,36 @@
+{
+  "nodes": 6957,
+  "edges": 7649,
+  "isolated_entities": 1219,
+  "connected_components": 1537,
+  "largest_component": 4832,
+  "component_size_distribution": {
+    "4832": 1,
+    "15": 1,
+    "13": 1,
+    "12": 1,
+    "11": 1,
+    "10": 1,
+    "9": 1,
+    "8": 3,
+    "7": 5,
+    "6": 3,
+    "5": 11,
+    "4": 18,
+    "3": 90,
+    "2": 181,
+    "1": 1219
+  },
+  "entity_type_count": 17,
+  "original_entity_type_count": 28,
+  "relation_label_mismatches": 0,
+  "multilabel_edges_over_two_labels": 123,
+  "output_files": {
+    "isolated_entities": "results/final_delivery/v7_3/jilin_v73_isolated_entities.csv",
+    "components": "results/final_delivery/v7_3/jilin_v73_component_distribution.csv",
+    "entity_types": "results/final_delivery/v7_3/jilin_v73_entity_type_candidates.csv",
+    "relation_mismatch": "results/final_delivery/v7_3/jilin_v73_relation_label_mismatch.csv",
+    "multilabel": "results/final_delivery/v7_3/jilin_v73_multilabel_review.csv"
+  },
+  "graph_modified": false
+}

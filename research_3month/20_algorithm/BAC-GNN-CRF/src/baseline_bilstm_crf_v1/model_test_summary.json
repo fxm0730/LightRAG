@@ -1,0 +1,96 @@
+{
+  "任务编号": "ALG-05.1",
+  "模型名称": "BiLSTM-CRF",
+  "模型定位": "轻量级补充对照模型",
+  "模型配置": {
+    "vocab_size": 3360,
+    "num_labels": 13,
+    "embedding_dim": 128,
+    "hidden_dim": 128,
+    "dropout": 0.2,
+    "padding_idx": 0
+  },
+  "随机种子": 20261203,
+  "技术测试结果": {
+    "cpu": {
+      "输入张量形状": [
+        16,
+        128
+      ],
+      "输出张量形状": [
+        16,
+        128,
+        13
+      ],
+      "模型参数数量": 697808,
+      "技术测试损失": 2.520986557006836,
+      "前向计算": "通过",
+      "反向传播": "通过",
+      "序列解码长度": "通过",
+      "Padding隔离": "通过",
+      "填充标签损失隔离": "通过",
+      "梯度有限性": "通过",
+      "Padding嵌入梯度保护": "通过",
+      "梯度范数": {
+        "embedding.weight": 0.015111238695681095,
+        "encoder.weight_ih_l0": 0.18743135035037994,
+        "encoder.weight_hh_l0": 0.04118851572275162,
+        "encoder.bias_ih_l0": 0.09081658720970154,
+        "encoder.bias_hh_l0": 0.09081658720970154,
+        "encoder.weight_ih_l0_reverse": 0.20926566421985626,
+        "encoder.weight_hh_l0_reverse": 0.042363833636045456,
+        "encoder.bias_ih_l0_reverse": 0.104294054210186,
+        "encoder.bias_hh_l0_reverse": 0.104294054210186,
+        "classifier.weight": 0.4457259476184845,
+        "classifier.bias": 0.6559033393859863,
+        "crf.start_transitions": 0.006432489026337862,
+        "crf.end_transitions": 0.009374970570206642,
+        "crf.transitions": 0.5597233772277832
+      }
+    },
+    "cuda": {
+      "输入张量形状": [
+        16,
+        128
+      ],
+      "输出张量形状": [
+        16,
+        128,
+        13
+      ],
+      "模型参数数量": 697808,
+      "技术测试损失": 2.5910887718200684,
+      "前向计算": "通过",
+      "反向传播": "通过",
+      "序列解码长度": "通过",
+      "Padding隔离": "通过",
+      "填充标签损失隔离": "通过",
+      "梯度有限性": "通过",
+      "Padding嵌入梯度保护": "通过",
+      "梯度范数": {
+        "embedding.weight": 0.015948178246617317,
+        "encoder.weight_ih_l0": 0.21087662875652313,
+        "encoder.weight_hh_l0": 0.04176674038171768,
+        "encoder.bias_ih_l0": 0.09731371700763702,
+        "encoder.bias_hh_l0": 0.09731371700763702,
+        "encoder.weight_ih_l0_reverse": 0.18901556730270386,
+        "encoder.weight_hh_l0_reverse": 0.04398718103766441,
+        "encoder.bias_ih_l0_reverse": 0.0911511704325676,
+        "encoder.bias_hh_l0_reverse": 0.0911511704325676,
+        "classifier.weight": 0.46366697549819946,
+        "classifier.bias": 0.6570708751678467,
+        "crf.start_transitions": 0.0064354850910604,
+        "crf.end_transitions": 0.009559501893818378,
+        "crf.transitions": 0.5607106685638428
+      }
+    }
+  },
+  "使用训练集": true,
+  "读取验证集样本": false,
+  "读取测试集样本": false,
+  "执行反向传播技术测试": true,
+  "优化器参数更新次数": 0,
+  "正式模型训练": false,
+  "正式性能评价": false,
+  "BAC-GNN-CRF完整模型": false
+}

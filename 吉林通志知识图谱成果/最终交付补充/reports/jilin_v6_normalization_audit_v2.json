@@ -1,0 +1,946 @@
+{
+  "original_edges": 7650,
+  "normalized_edges": 7650,
+  "statistics": {
+    "规范化通过": 6659,
+    "待扩充关系类型": 860,
+    "多标签或不完整结构": 131
+  },
+  "unknown_relation_types": {
+    "FOLLOWS_INSTITUTION": 137,
+    "HAS_APPLICABLE_PLACE": 81,
+    "CITES": 169,
+    "INVOLVES_WORK": 111,
+    "ETHNIC_ORIGIN_CLAIM": 67,
+    "EDITION_OF": 20,
+    "EXCERPTED_IN": 27,
+    "USES_OBJECT": 181,
+    "HAS_SPOUSE": 9,
+    "PRACTICES_CUSTOM": 27,
+    "MADE_OF": 14,
+    "HAS_SOURCE_REGION": 5,
+    "WORSHIPS": 10,
+    "APPLIES_TO": 2
+  },
+  "unmatched_examples": [],
+  "multi_label_examples": [
+    {
+      "source": "吉林",
+      "target": "吉林通志序",
+      "keywords": "DESCRIBES,HAS_APPLICABLE_PLACE,记载适用地域,记述对象",
+      "description": "序文记述吉林在东三省中的地位、历史沿革及纂修志书的缘由。<SEP>序文为吉林而作，论述吉林建置沿革及无专书之事。",
+      "file_path": "0018_p0021.txt<SEP>jilin_body-021.txt"
+    },
+    {
+      "source": "吉林",
+      "target": "渤海",
+      "keywords": "DISTRIBUTED_IN,LOCATED_IN,位于,分布于",
+      "description": "原文引“三人渤海當一虎”之谣，与吉林劲旅天下称最并述，反映渤海与吉林地域关联。<SEP>原文记载渤海在吉林之地立学，表明其活动于吉林地区。<SEP>原文稱渤海所置五京十五府六十二州多在今吉林、烏拉、甯古塔及朝鮮界。<SEP>原文称渤海国土当全在吉林。",
+      "file_path": "0018_p0023.txt<SEP>0018_p0035.txt<SEP>0018_p0416.txt<SEP>0018_p0433.txt"
+    },
+    {
+      "source": "吉林",
+      "target": "吉林通志",
+      "keywords": "DESCRIBES,HAS_APPLICABLE_PLACE,HAS_SOURCE_REGION,RECORDED_IN,来源地域,记载于,记载适用地域,记述对象",
+      "description": "The relation (吉林, 吉林通志) denotes the connection between Jilin and the *Jilin Tongzhi* (吉林通志), a comprehensive local gazetteer documenting the Jilin region. The *Jilin Tongzhi* is a local chronicle whose contents pertain to Jilin territory and Jilin local affairs, serving as the source gazetteer for the region and cited across multiple volumes covering diverse administrative, geographical, historical, and penal matters. Its content derives from Jilin, and the work records Jilin local affairs.\n\nSpecific volumes are attested in the descriptions. Volume One (卷一) records the geography of Jilin, noting its vast expanse of several thousand *li* divided into twelve districts; the original text is marked \"Jilin Tongzhi, Volume One\" (吉林通志卷一), and the main text (版心) is likewise marked \"Jilin Tongzhi Volume\" (吉林通志卷), identifying the passage as recorded within the work. Volume Two (卷二) records matters such as trial cultivation (试垦) in Jilin and the settlement of imperial clansmen (宗室安置). Volume Three (卷三) is cited in the original text as \"吉林通志卷三\" and records affairs related to the Jilin region. Volume Four (卷四) is contained in the original text as *Jilin Tongzhi* content, recording historical events of the Jilin region; the original text contains the phrase \"吉林通志卷四,\" and this gazetteer records Jilin local historical affairs. Volume Five (卷五) is likewise attested: the passage originates from Volume Five of the *Jilin Tongzhi*, which records matters of the Jilin region, including Jilin-related cases and historical events. Volume Six (卷六) is marked in the original text as \"吉林通志卷六,\" indicating that the content is recorded within the *Jilin Tongzhi* and concerns Jilin-related affairs and deeds. Volume Twenty-One (卷二一) contains accounts of Jilin related to banishment to slavery (发遣为奴) and deportation for garrison duty (遣戍). Additionally, the *Jilin Tongzhi* records Jilin local affairs, with one passage involving Jilin penal matters (刑名) and officials (官员).\n\nTaken together, these descriptions establish the *Jilin Tongzhi* as the chronicle of Jilin, with its various volumes documenting geography, local administration, land cultivation, clan settlement, historical events, penal exile, and officialdom.<SEP>《吉林通志》卷八所记为吉林地方史事。<SEP>原文标注出处为吉林通志卷十，记吉林地方史地。",
+      "file_path": "0018_p0040.txt<SEP>0018_p0067.txt<SEP>0018_p0092.txt<SEP>0018_p0097.txt<SEP>0018_p0105.txt<SEP>0018_p0113.txt<SEP>0018_p0116.txt<SEP>0018_p0117.txt<SEP>0018_p0138.txt<SEP>0018_p0139.txt<SEP>0018_p0142.txt<SEP>0018_p0145.txt<SEP>0018_p0155.txt<SEP>0018_p0181.txt<SEP>0018_p0195.txt<SEP>0018_p0196.txt<SEP>0018_p0202.txt<SEP>0018_p0205.txt<SEP>0018_p0210.txt<SEP>0018_p0228.txt<SEP>0018_p0233.txt<SEP>0018_p0234.txt<SEP>0018_p0301.txt<SEP>0018_p0437.txt"
+    },
+    {
+      "source": "吉林",
+      "target": "吉林将军",
+      "keywords": "AFFILIATED_WITH,LOCATED_IN,位于,组织隶属",
+      "description": "吉林将军为吉林地区官员，受谕严查朝鲜逃人越境。<SEP>吉林将军为该处即吉林地方的职官，原文以该处历任将军称之。<SEP>原文载字寄盛京吉林将军等，令其照常齎送虎子、毋庸进献熊豹。<SEP>原文将吉林将军职官与吉林地名直接关联。",
+      "file_path": "0018_p0088.txt<SEP>0018_p0103.txt<SEP>0018_p0126.txt<SEP>0018_p0184.txt"
+    },
+    {
+      "source": "吉林",
+      "target": "富俊",
+      "keywords": "AFFILIATED_WITH,HAS_APPLICABLE_PLACE,LOCATED_IN,PARTICIPATES_IN,位于,参与,组织隶属,记载适用地域",
+      "description": "原文载富俊奏称吉林兵丁皆有孳生马匹、打牲为业，并无不能骑马之人。<SEP>原文记载富俊于吉林开垦屯田一事锐意办理。<SEP>原文就富俊请改发吉林司课读一事加以申饬，涉及富俊与吉林之关联。<SEP>原文称富俊任吉林将军最久且仍莅斯任，主理吉林流民查禁事务。",
+      "file_path": "0018_p0119.txt<SEP>0018_p0121.txt<SEP>0018_p0127.txt<SEP>0018_p0141.txt"
+    },
+    {
+      "source": "吉林",
+      "target": "奉天",
+      "keywords": "ADMINISTRATIVELY_WITHIN,LOCATED_IN,位于,行政隶属",
+      "description": "原文载耆英奏请吉林与奉天一体饬禁捕打鹿茸。<SEP>原文明确记载吉林与奉天接壤，并在接壤之处安排巡查缉捕。",
+      "file_path": "0018_p0161.txt<SEP>0018_p0162.txt"
+    },
+    {
+      "source": "吉林",
+      "target": "柳條邊",
+      "keywords": "ADMINISTRATIVELY_WITHIN,LOCATED_IN,位于,行政隶属",
+      "description": "原文“盛京吉林各分界”记载柳条边划分盛京与吉林地界。<SEP>原文称柳条边东绕吉林而过虞村而止。",
+      "file_path": "0018_p0233.txt<SEP>0018_p0248.txt"
+    },
+    {
+      "source": "遼",
+      "target": "通州",
+      "keywords": "ADMINISTRATIVELY_WITHIN,PARTICIPATES_IN,参与,行政隶属",
+      "description": "辽将燕颇余党千余户城于通州，表明通州属辽。<SEP>原文记载辽破龙州后迁其民于通州之地。",
+      "file_path": "0018_p0329.txt<SEP>0018_p0421.txt"
+    },
+    {
+      "source": "唐書",
+      "target": "靺鞨",
+      "keywords": "DESCRIBES,RECORDED_IN,记载于,记述对象",
+      "description": "原文称以《唐书》考之，诸部奔散微弱咸在初唐之世。<SEP>原文提及《唐书·靺鞨传》及地理志。",
+      "file_path": "0018_p0411.txt<SEP>0018_p0438.txt"
+    },
+    {
+      "source": "吉林通志",
+      "target": "諭大學士等流徙甯古塔烏喇人犯",
+      "keywords": "FROM_DOCUMENT,RECORDED_IN,出自文献,记载于",
+      "description": "原文出自吉林通志卷八，该条记述记载于吉林通志中。<SEP>该条记述出自吉林通志卷八，原文标注吉林通志卷八。",
+      "file_path": "0018_p0066.txt"
+    },
+    {
+      "source": "吉林通志",
+      "target": "上諭內閣",
+      "keywords": "FROM_DOCUMENT,RECORDED_IN,出自文獻,记载于",
+      "description": "上谕内阁内容记载于吉林通志。<SEP>吉林通志卷一记载了谕令内阁的上谕内容。<SEP>上谕内阁内容记载于《吉林通志》。<SEP>該條上諭記載見於吉林通志卷。<SEP>原文出自吉林通志卷二，记载上谕内阁内容。",
+      "file_path": "0018_p0077.txt<SEP>0018_p0078.txt<SEP>0018_p0083.txt<SEP>0018_p0091.txt<SEP>0018_p0167.txt"
+    },
+    {
+      "source": "吉林通志",
+      "target": "上谕内阁",
+      "keywords": "INVOLVES_WORK,RECORDED_IN,涉及作品,记载于",
+      "description": "原文所载上谕内阁内容见于吉林通志卷首。<SEP>上谕内阁内容记载于吉林通志卷二。<SEP>原文标注《吉林通志》卷二，其上记载两道上谕内阁文书。<SEP>原文中的上谕内阁文字见于《吉林通志》卷二。",
+      "file_path": "0018_p0089.txt<SEP>0018_p0100.txt<SEP>0018_p0101.txt<SEP>0018_p0120.txt"
+    },
+    {
+      "source": "吉林通志",
+      "target": "上谕",
+      "keywords": "CITES,EXCERPTED_IN,RECORDED_IN,引用,摘录见于,记载于",
+      "description": "The relation between \"上谕\" (imperial edicts) and the \"吉林通志\" (Jilin General Gazetteer) concerns the documentation and preservation of imperial edicts within this gazetteer. The \"吉林通志\" serves as a textual repository in which the content of various imperial edicts is recorded and cited. According to the available descriptions, these edicts are recorded across multiple volumes of the work, including Volume 2 (卷二), Volume 3 (卷三), Volume 4 (卷四), Volume 5 (卷五), and, in one instance, Volume 21 (卷二一). The recorded material includes various types of edicts, such as those directed to the Grand Council (谕军机大臣) and those issued to the Grand Secretariat (谕内阁); for example, one citation records an edict to the Grand Secretariat dated the guichou day of the sixth month of the first year of the Tongzhi reign (同治元年六月癸丑), while another notes edicts received by the Prince Regent and Grand Councilors (议政王军机大臣等). The source text explicitly identifies the \"吉林通志\" as the location where these edicts are preserved, with individual entries marking the relevant volume and quoting the edict content beneath it. While most descriptions agree that the edicts are documented in Volumes 2 through 5, the reference to Volume 21 may indicate either an additional location or a discrepancy in citation, which cannot be fully resolved from the given information.<SEP>该上谕内容见于吉林通志卷五。",
+      "file_path": "0018_p0108.txt<SEP>0018_p0121.txt<SEP>0018_p0123.txt<SEP>0018_p0128.txt<SEP>0018_p0142.txt<SEP>0018_p0144.txt<SEP>0018_p0157.txt<SEP>0018_p0159.txt<SEP>0018_p0164.txt<SEP>0018_p0175.txt<SEP>0018_p0180.txt<SEP>0018_p0192.txt<SEP>0018_p0194.txt<SEP>0018_p0209.txt<SEP>0018_p0211.txt<SEP>0018_p0222.txt"
+    },
+    {
+      "source": "吉林通志",
+      "target": "上諭",
+      "keywords": "CITES,INVOLVES_WORK,RECORDED_IN,引用,涉及作品,記載於,记载于",
+      "description": "吉林通志卷一一收录了相关上谕。<SEP>原文所载上谕文字见于吉林通志卷二。<SEP>吉林通志卷三引用了上谕内容。<SEP>原文标注吉林通志卷二之下引述上谕内容。<SEP>上谕内容记载于吉林通志卷四。<SEP>原文兩道上諭內容記載於吉林通志卷五。<SEP>該上諭內容記載於吉林通志卷五。",
+      "file_path": "0018_p0112.txt<SEP>0018_p0126.txt<SEP>0018_p0132.txt<SEP>0018_p0137.txt<SEP>0018_p0181.txt<SEP>0018_p0203.txt<SEP>0018_p0207.txt"
+    },
+    {
+      "source": "吉林通志",
+      "target": "吉林通志卷二",
+      "keywords": "EDITION_OF,EXCERPTED_IN,摘录见于,版本属于",
+      "description": "原文标注吉林通志卷二，为该段文字所属卷次。<SEP>原文版心标注吉林通志卷二，该段文字见于《吉林通志》卷二。",
+      "file_path": "0018_p0136.txt<SEP>0018_p0150.txt"
+    },
+    {
+      "source": "吉林通志",
+      "target": "招墾",
+      "keywords": "DESCRIBES,RECORDED_IN,记载于,记述对象",
+      "description": "原文关于招垦章程及道光五年起承种的记载见于吉林通志卷二。<SEP>吉林通志卷四记载了招垦事宜。",
+      "file_path": "0018_p0136.txt<SEP>0018_p0173.txt"
+    },
+    {
+      "source": "吉林通志",
+      "target": "甯古塔",
+      "keywords": "DESCRIBES,RECORDED_IN,记载于,记述对象",
+      "description": "甯古塔官兵差务筹款生息等事记载于吉林通志卷三。<SEP>吉林通志记载达发哈鱼产于宁古塔诸处。<SEP>原文相关内容标注吉林通志卷七。",
+      "file_path": "0018_p0158.txt<SEP>0018_p0258.txt<SEP>0018_p0294.txt"
+    },
+    {
+      "source": "吉林通志",
+      "target": "東珠",
+      "keywords": "RECORDED_IN,記載於,记载于",
+      "description": "吉林通志卷六記載了東珠的產地、採集與用途。<SEP>原文在吉林通志卷七記載境內所產東珠等珍異之物。",
+      "file_path": "0018_p0250.txt<SEP>0018_p0260.txt"
+    },
+    {
+      "source": "吉林通志",
+      "target": "册府元龟",
+      "keywords": "CITES,EXCERPTED_IN,引用,摘录见于",
+      "description": "《吉林通志》卷八引用《册府元龟》记载魏景元末东夷来贡。<SEP>原文标注引册府元龟等文献，为吉林通志所引用。<SEP>《册府元龟》内容摘录见于《吉林通志》。",
+      "file_path": "0018_p0299.txt<SEP>0018_p0303.txt<SEP>0018_p0308.txt"
+    },
+    {
+      "source": "吉林通志",
+      "target": "册府元龜",
+      "keywords": "CITES,EXCERPTED_IN,引用,摘录见于",
+      "description": "《吉林通志》卷八引录《册府元龟》相关内容。<SEP>原文在朝贡记事中标注“册府元龜九”，并见于“吉林通志卷八”，二者为出处与摘录关系。",
+      "file_path": "0018_p0302.txt<SEP>0018_p0311.txt"
+    },
+    {
+      "source": "吉林通志",
+      "target": "渤海",
+      "keywords": "DESCRIBES,RECORDED_IN,记载于,记述对象",
+      "description": "吉林通志卷八记载渤海相关史事。<SEP>原文出自吉林通志卷十，记载渤海国建置及地理。<SEP>原文标注《吉林通志》卷十，记述渤海四至、建置及辽破渤海等事。",
+      "file_path": "0018_p0318.txt<SEP>0018_p0415.txt<SEP>0018_p0438.txt"
+    },
+    {
+      "source": "吉林通志",
+      "target": "建州",
+      "keywords": "DESCRIBES,RECORDED_IN,记载于,记述对象",
+      "description": "吉林通志卷八载有关于建州地望及黄龙府说的考证。<SEP>《吉林通志》卷十记载初为建州卫。",
+      "file_path": "0018_p0328.txt<SEP>0018_p0391.txt"
+    },
+    {
+      "source": "吉林通志",
+      "target": "宏簡錄",
+      "keywords": "CITES,EXCERPTED_IN,引用,摘录见于",
+      "description": "原文标注引宏简录卷二百的内容。<SEP>原文注'宏简录'，显示吉林通志相关记事参据宏简录。<SEP>吉林通志卷九原文标注宏简录，说明相关内容摘录自宏简录。",
+      "file_path": "0018_p0338.txt<SEP>0018_p0354.txt<SEP>0018_p0359.txt"
+    },
+    {
+      "source": "吉林通志",
+      "target": "阿固達",
+      "keywords": "DESCRIBES,RECORDED_IN,记载于,记述对象",
+      "description": "原文卷八記載阿固達在頭魚宴上辭舞及蕭奉先建議誅殺之事。<SEP>吉林通志卷八记载阿固达随猎、起兵、赴咸州等事。",
+      "file_path": "0018_p0341.txt<SEP>0018_p0342.txt"
+    },
+    {
+      "source": "吉林通志",
+      "target": "續資治通鑑",
+      "keywords": "CITES,EXCERPTED_IN,引用,摘录见于",
+      "description": "吉林通志卷九原文标注通鑑，说明相关内容摘录自续资治通鉴。<SEP>原文出现续资治通鉴标注，表明引录该书内容。",
+      "file_path": "0018_p0359.txt<SEP>0018_p0360.txt"
+    },
+    {
+      "source": "吉林通志",
+      "target": "吉林通志卷十",
+      "keywords": "EDITION_OF,EXCERPTED_IN,HAS_COMPONENT_ACTIVITY,包含环节,摘录见于,版本属于",
+      "description": "卷十为《吉林通志》的卷次。<SEP>原文标注吉林通志卷十，表明该段文字摘录自吉林通志卷十。<SEP>原文标注'吉林通志卷十'，表明本条记述出自《吉林通志》卷十。",
+      "file_path": "0018_p0402.txt<SEP>0018_p0430.txt<SEP>0018_p0436.txt"
+    },
+    {
+      "source": "皇上",
+      "target": "圣训志五",
+      "keywords": "DESCRIBES,RECORDED_IN,记载于,记述对象",
+      "description": "圣训志五记述皇上于光绪元年六月初三日所发上谕。<SEP>皇上的上谕被记载于《吉林通志》圣训志五中。",
+      "file_path": "0018_p0198.txt"
+    },
+    {
+      "source": "太祖",
+      "target": "布占泰",
+      "keywords": "AFFILIATED_WITH,HAS_SPOUSE,PARTICIPATES_IN,参与,组织隶属,配偶为",
+      "description": "太祖擒获布占泰后解其缚，赐猞猁孙裘赡养之。<SEP>原文记载冬十二月烏拉貝勒布占泰率三百人來謁，太宗賜甲冑五十、敕書十道禮遣之。<SEP>布占泰在太祖征乌拉事件中率兵迎战，与太祖军队相持河岸。<SEP>原文载太祖曾以三女嫁给布占泰。",
+      "file_path": "0018_p0264.txt<SEP>0018_p0266.txt<SEP>0018_p0273.txt<SEP>0018_p0275.txt"
+    },
+    {
+      "source": "太祖",
+      "target": "布揚古",
+      "keywords": "HAS_SPOUSE,PARTICIPATES_IN,参与,配偶为",
+      "description": "原文记载葉赫貝勒布揚古願以妹歸太祖，太祖許焉。<SEP>太祖亲自以金卮赐酒给布扬古，后下令缢杀布扬古。",
+      "file_path": "0018_p0266.txt<SEP>0018_p0282.txt"
+    },
+    {
+      "source": "盛京",
+      "target": "盛京通志",
+      "keywords": "DESCRIBES,RECORDED_IN,记载于,记述对象",
+      "description": "《盛京通志》为记载盛京事迹的志书。<SEP>原文称盛京通志以盛京为主，吉林及黑龙江特从附载。",
+      "file_path": "0018_p0021.txt<SEP>0018_p0027.txt"
+    },
+    {
+      "source": "盛京",
+      "target": "盛京将军",
+      "keywords": "AFFILIATED_WITH,LOCATED_IN,位于,组织隶属",
+      "description": "盛京将军为盛京地区官员，受谕严查朝鲜逃人越境。<SEP>原文记载盛京一省届期著该将军奏请候旨简派巡视人员。<SEP>原文载字寄盛京将军等，令其照常齎送虎子、毋庸进献熊豹。",
+      "file_path": "0018_p0088.txt<SEP>0018_p0101.txt<SEP>0018_p0126.txt"
+    },
+    {
+      "source": "盛京",
+      "target": "珠爾山閒荒地封禁案",
+      "keywords": "CUSTOM_PRACTICED_IN,OCCURS_AT,习俗适用地域,发生地点",
+      "description": "封禁案涉及珠尔山闲荒地，原文未明言盛京，但珠尔山属盛京将军辖区，关系不直接，不输出。<SEP>封禁案涉及盛京将军辖区，但原文未明确事件发生地点。",
+      "file_path": "0018_p0165.txt"
+    },
+    {
+      "source": "盛京",
+      "target": "鱒鯉魚",
+      "keywords": "DISTRIBUTED_IN,PRODUCES,出产,分布于",
+      "description": "原文明确记载盛京出产肥美之鱼，鱒鱧尤奇，可充庖备赐并售于市肆。<SEP>原文称盛京之鱼肥美甲天下而鱒鱧尤奇，说明鱒鯉鱼产于盛京。",
+      "file_path": "0018_p0253.txt"
+    },
+    {
+      "source": "金史",
+      "target": "吉林通志卷九",
+      "keywords": "CITES,RECORDED_IN,引用,记载于",
+      "description": "原文在記述中標注金史世紀為出處。<SEP>《吉林通志》卷九引述《金史》內容。<SEP>原文于吉林通志卷九文中标注“金史”，表示引据金史。<SEP>原文標注金史等為吉林通志卷九所述內容的出處。<SEP>吉林通志卷九在记述金代上京史事时标注引用金史。",
+      "file_path": "0018_p0349.txt<SEP>0018_p0352.txt<SEP>0018_p0357.txt<SEP>0018_p0361.txt<SEP>0018_p0369.txt"
+    },
+    {
+      "source": "挹婁",
+      "target": "夫餘",
+      "keywords": "AFFILIATED_WITH,DISTRIBUTED_IN,分布于,组织隶属",
+      "description": "原文载挹娄自汉以来臣属夫餘。<SEP>《后汉书·东夷传》载挹娄在夫余东北千余里。",
+      "file_path": "0018_p0298.txt<SEP>0018_p0402.txt"
+    },
+    {
+      "source": "挹婁",
+      "target": "甯古塔",
+      "keywords": "DISTRIBUTED_IN,LOCATED_IN,位于,分布于",
+      "description": "原文载挹婁即今之甯古塔。<SEP>原文推断挹娄国境自在宁古塔地无疑。<SEP>原文谓挹娄为甯古塔之地。",
+      "file_path": "0018_p0401.txt<SEP>0018_p0402.txt<SEP>0018_p0417.txt"
+    },
+    {
+      "source": "挹婁",
+      "target": "吉林通志卷十",
+      "keywords": "DESCRIBES,RECORDED_IN,记载于,记述对象",
+      "description": "关于挹娄国境及肃慎关系的记述记载于吉林通志卷十。<SEP>吉林通志卷十所收考订文字引晉書记述挹婁疆域四至。",
+      "file_path": "0018_p0402.txt<SEP>0018_p0406.txt"
+    },
+    {
+      "source": "夫餘",
+      "target": "元菟",
+      "keywords": "ADMINISTRATIVELY_WITHIN,DISTRIBUTED_IN,分布于,行政隶属",
+      "description": "原文記載夫餘本屬元菟，即夫餘在行政上隸屬於元菟郡。<SEP>晉書四夷傳记载夫餘在元菟北千里。",
+      "file_path": "0018_p0297.txt<SEP>0018_p0405.txt"
+    },
+    {
+      "source": "夫餘",
+      "target": "尉仇台",
+      "keywords": "HAS_ETHNIC_AFFILIATION,LOCATED_IN,位于,族群归属",
+      "description": "原文载尉仇台为夫餘王，属夫餘族群。<SEP>原文称尉仇台为夫餘王，居于夫餘。",
+      "file_path": "0018_p0298.txt<SEP>0018_p0401.txt"
+    },
+    {
+      "source": "夫餘",
+      "target": "高句驪",
+      "keywords": "ADMINISTRATIVELY_WITHIN,DISTRIBUTED_IN,ETHNIC_ORIGIN_CLAIM,分布于,族群源出,行政隶属",
+      "description": "原文引隋史云扶餘出於高句驪國王子東明之後，为文献所记族源观点。<SEP>原文载诸家皆云扶餘國在高句驪北，高句骊与夫餘南北相接。<SEP>原文考订夫餘在元菟北千里，南與高句驪接。<SEP>原文引史云高句骊出于夫余。<SEP>後漢書東夷傳记载高句驪本出於夫餘，此为文献所载族源说法。<SEP>後漢書東夷傳记载高句驪北与夫餘接。",
+      "file_path": "0018_p0401.txt<SEP>0018_p0402.txt<SEP>0018_p0405.txt"
+    },
+    {
+      "source": "渤海",
+      "target": "賀正",
+      "keywords": "CUSTOM_PRACTICED_IN,PARTICIPATES_IN,习俗适用地域,参与",
+      "description": "原文所记贺正之举由渤海、黑水靺鞨遣使实行。<SEP>原文记渤海多次遣使贺正。",
+      "file_path": "0018_p0314.txt"
+    },
+    {
+      "source": "渤海",
+      "target": "朝貢",
+      "keywords": "PARTICIPATES_IN,PRACTICES_CUSTOM,参与,实行习俗",
+      "description": "原文记渤海遣使来朝、朝贡。<SEP>原文多次记载渤海遣使朝贡的惯行。",
+      "file_path": "0018_p0314.txt<SEP>0018_p0316.txt"
+    },
+    {
+      "source": "渤海",
+      "target": "元義",
+      "keywords": "HAS_ETHNIC_AFFILIATION,PARTICIPATES_IN,参与,族群归属",
+      "description": "原文記族弟元義被立為王，參與渤海王位更迭。<SEP>原文記元義為渤海王族成員，屬渤海一族。",
+      "file_path": "0018_p0315.txt"
+    },
+    {
+      "source": "渤海",
+      "target": "華璵",
+      "keywords": "HOLDS_OFFICE,PARTICIPATES_IN,参与,担任职官",
+      "description": "原文記華璵被推立為渤海王，屬王位更迭之事。<SEP>原文记载华璵为渤海王，复还上京。",
+      "file_path": "0018_p0315.txt<SEP>0018_p0415.txt"
+    },
+    {
+      "source": "渤海",
+      "target": "上京",
+      "keywords": "ADMINISTRATIVELY_WITHIN,DISTRIBUTED_IN,LOCATED_IN,位于,分布于,行政隶属",
+      "description": "原文载唐开元后其地为渤海之上京等。<SEP>文中称渤海虽五京并建，而王都所在为上京。<SEP>原文记载渤海据有上京之地。",
+      "file_path": "0018_p0413.txt<SEP>0018_p0418.txt<SEP>0018_p0421.txt"
+    },
+    {
+      "source": "渤海",
+      "target": "遼史",
+      "keywords": "CITES,RECORDED_IN,引用,记载于",
+      "description": "原文稱遼史謂遼時東京州縣皆渤海之舊，而原文認為其實未盡然，屬文獻評述。<SEP>原文据遼史所载渤海五京方位进行考订，并谓遼史之误可知。",
+      "file_path": "0018_p0416.txt<SEP>0018_p0427.txt"
+    },
+    {
+      "source": "渤海",
+      "target": "黑水",
+      "keywords": "ETHNIC_ORIGIN_CLAIM,PARTICIPATES_IN,参与,族群源出",
+      "description": "原文记载渤海能服黑水。<SEP>原文称渤海强盛时黑水皆役属之，即渤海曾役属黑水部，属文献观点。",
+      "file_path": "0018_p0421.txt<SEP>0018_p0433.txt"
+    },
+    {
+      "source": "打牲乌拉",
+      "target": "东珠",
+      "keywords": "LOCATED_IN,PRODUCES,位于,出产",
+      "description": "打牲乌拉产东珠，原文载采珠河停采东珠事宜。<SEP>东珠产于打牲乌拉采珠河。",
+      "file_path": "0018_p0099.txt"
+    },
+    {
+      "source": "黑龙江",
+      "target": "萨布素",
+      "keywords": "DISTRIBUTED_IN,LOCATED_IN,位于,分布于",
+      "description": "原文称萨布素等自彼驻兵之所顺流而来，与黑龙江松花江交汇处水路相关，表明萨布素驻兵所在与黑龙江流域相关。<SEP>原文载萨布素所居悬隔，属黑龙江方面军事将领。",
+      "file_path": "0018_p0069.txt<SEP>0018_p0072.txt"
+    },
+    {
+      "source": "粟末",
+      "target": "靺鞨",
+      "keywords": "ETHNIC_ORIGIN_CLAIM,HAS_ETHNIC_AFFILIATION,族群归属,族群源出",
+      "description": "原文称粟末为靺鞨七部之一，唐初有粟末靺鞨。<SEP>原文称靺鞨七部至唐初五部无闻，唯粟末、黑水独盛，粟末为靺鞨部之一。",
+      "file_path": "0018_p0411.txt<SEP>0018_p0437.txt"
+    },
+    {
+      "source": "旗丁",
+      "target": "双城堡",
+      "keywords": "DISTRIBUTED_IN,PARTICIPATES_IN,分布于,参与",
+      "description": "原文记载盛京闲散旗丁视双城堡为乐土，纷纷呈请愿往耕种。<SEP>原文载双城堡本地旗丁三千户，每户亦酌添给地八晌三亩三分余。<SEP>原文记载贫苦无资的旗丁暂往双城堡就食。",
+      "file_path": "0018_p0121.txt<SEP>0018_p0149.txt<SEP>0018_p0171.txt"
+    },
+    {
+      "source": "風俗",
+      "target": "風俗略綴於篇",
+      "keywords": "DESCRIBES,RECORDED_IN,记载于,记述对象",
+      "description": "风俗略缀于篇的记述载有风俗篇附著赫哲费雅喀之俗的内容。<SEP>原文记述仿荆楚岁时记、岳阳风土记之例略缀风俗于篇。",
+      "file_path": "0018_p0032.txt"
+    },
+    {
+      "source": "太祖高皇帝",
+      "target": "叶赫旧墟",
+      "keywords": "LOCATED_IN,PARTICIPATES_IN,位于,参与",
+      "description": "原文“望叶赫旧墟”及“奋迹于此”，表明叶赫旧墟为太祖高皇帝起兵之地。<SEP>原文记载太祖高皇帝以十三戎甲奋迹于叶赫旧墟，复讐服众，遂成王业。",
+      "file_path": "0018_p0230.txt"
+    },
+    {
+      "source": "靺鞨",
+      "target": "黑水部",
+      "keywords": "ETHNIC_ORIGIN_CLAIM,HAS_COMPONENT_ACTIVITY,包含环节,族群源出",
+      "description": "隋书靺鞨传载靺鞨七种，其六曰黑水部。<SEP>原文称靺鞨七部至唐初唯粟末、黑水独盛，黑水为靺鞨部之一。",
+      "file_path": "0018_p0408.txt<SEP>0018_p0437.txt"
+    },
+    {
+      "source": "扶餘",
+      "target": "高麗",
+      "keywords": "DISTRIBUTED_IN,ETHNIC_ORIGIN_CLAIM,分布于,族群源出",
+      "description": "《旧唐书·东夷传》称高丽出自扶余之别种，属文献所载族源观点。<SEP>原文载后汉时高丽疆域北接扶余。",
+      "file_path": "0018_p0412.txt<SEP>0018_p0413.txt"
+    },
+    {
+      "source": "薛仁貴",
+      "target": "南蘇",
+      "keywords": "OCCURS_AT,PARTICIPATES_IN,参与,发生地点",
+      "description": "原文载薛仁贵等拔南苏、木底、苍岩三城。<SEP>薛仁贵拔南苏、木底、苍岩三城，南苏为其攻拔之城。",
+      "file_path": "0018_p0306.txt<SEP>0018_p0412.txt"
+    },
+    {
+      "source": "薛仁貴",
+      "target": "扶餘城",
+      "keywords": "OCCURS_AT,PARTICIPATES_IN,参与,发生地点",
+      "description": "原文载薛仁贵率三千人攻扶余城，与高丽战大破之，遂拔扶余城。<SEP>总章元年薛仁贵破高丽于金山后遂拔扶余城。",
+      "file_path": "0018_p0306.txt<SEP>0018_p0412.txt"
+    },
+    {
+      "source": "京旗",
+      "target": "移驻京旗",
+      "keywords": "CONCERNS_GROUP,PARTICIPATES_IN,参与,记载涉及人群",
+      "description": "京旗人员参与移驻双城堡事件，新旧共三十一戸。<SEP>原文记载京旗已经移驻双城堡者皆乐业安居。<SEP>原文记载移驻京旗事宜涉及京旗的安置与生计。",
+      "file_path": "0018_p0128.txt<SEP>0018_p0152.txt<SEP>0018_p0163.txt"
+    },
+    {
+      "source": "阿勒楚喀",
+      "target": "拉林",
+      "keywords": "ADMINISTRATIVELY_WITHIN,LOCATED_IN,位于,行政隶属",
+      "description": "原文将拉林与阿勒楚喀并称，同指垦田种地盖房的地方。<SEP>原文将拉林与阿勒楚喀并列为八旗屯田种地之处。<SEP>原文记载阿勒楚喀副都统兼辖拉林。",
+      "file_path": "0018_p0078.txt<SEP>0018_p0081.txt<SEP>0018_p0090.txt"
+    },
+    {
+      "source": "阿勒楚喀",
+      "target": "砍伐木植",
+      "keywords": "CUSTOM_PRACTICED_IN,PARTICIPATES_IN,习俗适用地域,参与",
+      "description": "原文记载阿勒楚喀额兵差务繁多又兼年年派砍木植。<SEP>原文记载阿勒楚喀额兵轮年分砍木植一半。",
+      "file_path": "0018_p0138.txt"
+    },
+    {
+      "source": "甯古塔",
+      "target": "副都统",
+      "keywords": "HOLDS_OFFICE,LOCATED_IN,位于,担任职官",
+      "description": "原文载甯古塔为专城驻守之地，由副都统全制其地。<SEP>原文记载顺治十年於甯古塔设副都统与昂邦章京同镇守。",
+      "file_path": "0018_p0040.txt<SEP>0018_p0294.txt"
+    },
+    {
+      "source": "甯古塔",
+      "target": "巴海",
+      "keywords": "AFFILIATED_WITH,DISTRIBUTED_IN,LOCATED_IN,位于,分布于,组织隶属",
+      "description": "原文称甯古塔将军巴海，表明巴海隶属于甯古塔将军之职守。<SEP>原文在谕甯古塔将军殷图时提及巴海暴戾贪污不恤士卒，巴海事迹与甯古塔相关。<SEP>原文記巴海招伊兄弟塞亨、布克沙等之現居甯古塔者。",
+      "file_path": "0018_p0066.txt<SEP>0018_p0069.txt<SEP>0018_p0288.txt"
+    },
+    {
+      "source": "甯古塔",
+      "target": "诺穆三",
+      "keywords": "DISTRIBUTED_IN,HAS_NATIVE_PLACE,分布于,籍贯为",
+      "description": "原文记载诺穆三原住宁古塔，久已安居乐业并置有产业。<SEP>原文明确记载诺穆三祖居甯古塔。",
+      "file_path": "0018_p0096.txt<SEP>0018_p0097.txt"
+    },
+    {
+      "source": "甯古塔",
+      "target": "武巴海",
+      "keywords": "HAS_NATIVE_PLACE,LOCATED_IN,位于,籍贯为",
+      "description": "原文记吉思哈、武巴海还至甯古塔，表明其到达甯古塔。<SEP>原文称武巴海为甯古塔会同守将，并率甯古塔兵追缉逃人。",
+      "file_path": "0018_p0287.txt<SEP>0018_p0290.txt"
+    },
+    {
+      "source": "将军",
+      "target": "富俊",
+      "keywords": "AFFILIATED_WITH,HOLDS_OFFICE,担任职官,组织隶属",
+      "description": "原文称富俊为将军，奏报吉林宗室及双城堡开垦事宜。<SEP>原文称富俊为将军，担任该职官。<SEP>原文载著富俊等再行停止三年探珠，与将军等所进珠颗不堪用事相关联。<SEP>原文明确记载富俊为道光元年吉林将军。",
+      "file_path": "0018_p0115.txt<SEP>0018_p0124.txt<SEP>0018_p0144.txt<SEP>0018_p0175.txt"
+    },
+    {
+      "source": "将军",
+      "target": "双城堡",
+      "keywords": "AFFILIATED_WITH,PARTICIPATES_IN,参与,组织隶属",
+      "description": "将军于秋成后核实办理双城堡屯务。<SEP>原文命将军严行禁止屯丁私过双城堡西北沿江一带樵采。",
+      "file_path": "0018_p0128.txt<SEP>0018_p0135.txt"
+    },
+    {
+      "source": "葉赫",
+      "target": "葉赫國",
+      "keywords": "AFFILIATED_WITH,ETHNIC_ORIGIN_CLAIM,族群源出,组织隶属",
+      "description": "文獻所記葉赫國為葉赫貝勒所領，其人民稱葉赫人民。<SEP>叶赫所属各城俱降，其官员军民被迁徙，叶赫国为叶赫之政权。",
+      "file_path": "0018_p0279.txt<SEP>0018_p0282.txt"
+    },
+    {
+      "source": "布占泰",
+      "target": "乌拉",
+      "keywords": "AFFILIATED_WITH,HAS_ETHNIC_AFFILIATION,族群归属,组织隶属",
+      "description": "布占泰自称乌拉贝勒满泰之弟，属乌拉部。<SEP>原文载布占泰为乌拉贝勒，满泰之弟，布延卒后经布罕、满泰传至布占泰而国亡。",
+      "file_path": "0018_p0264.txt<SEP>0018_p0275.txt"
+    },
+    {
+      "source": "貝勒",
+      "target": "納林布祿",
+      "keywords": "HOLDS_OFFICE,担任职官,擔任職官",
+      "description": "原文稱葉赫貝勒納林布祿，納林布祿擔任貝勒之職。<SEP>原文記載納林布祿繼其父為貝勒。",
+      "file_path": "0018_p0260.txt<SEP>0018_p0283.txt"
+    },
+    {
+      "source": "貝勒",
+      "target": "錦台什",
+      "keywords": "HOLDS_OFFICE,担任职官,擔任職官",
+      "description": "原文稱錦台什為葉赫貝勒。<SEP>原文記載錦台什嗣為貝勒。",
+      "file_path": "0018_p0279.txt<SEP>0018_p0283.txt"
+    },
+    {
+      "source": "貝勒",
+      "target": "布揚古",
+      "keywords": "HOLDS_OFFICE,担任职官,擔任職官",
+      "description": "原文稱布揚古為葉赫貝勒。<SEP>原文記載布揚古嗣為貝勒。",
+      "file_path": "0018_p0279.txt<SEP>0018_p0283.txt"
+    },
+    {
+      "source": "流徙甯古塔烏喇人犯",
+      "target": "諭大學士等流徙甯古塔烏喇人犯",
+      "keywords": "CONCERNS_GROUP,DESCRIBES,记载涉及人群,记述对象",
+      "description": "该条记述描述流徙甯古塔、烏喇人犯的苦状及改发遼陽諸處安置之议。<SEP>该条记述涉及流徙甯古塔、烏喇人犯这一人群。",
+      "file_path": "0018_p0066.txt"
+    },
+    {
+      "source": "乌拉锡特库",
+      "target": "八家猎户",
+      "keywords": "AFFILIATED_WITH,DISTRIBUTED_IN,分布于,组织隶属",
+      "description": "原文记载乌拉锡特库所属八家猎户停猎一年令其输挽，表明八家猎户分布于乌拉锡特库。<SEP>原文称乌拉锡特库所属八家猎户，表明八家猎户隶属乌拉锡特库。",
+      "file_path": "0018_p0069.txt"
+    },
+    {
+      "source": "宋",
+      "target": "女直",
+      "keywords": "DISTRIBUTED_IN,PARTICIPATES_IN,分布于,参与",
+      "description": "原文记十一年八月女直国遣使贡名马于宋。<SEP>女直多次遣使向宋贡方物、名马及貂皮，与宋存在朝贡往来。<SEP>原文载十一月癸酉女直贡于宋。",
+      "file_path": "0018_p0328.txt<SEP>0018_p0329.txt<SEP>0018_p0334.txt"
+    },
+    {
+      "source": "上諭",
+      "target": "軍機大臣",
+      "keywords": "DESCRIBES,RECORDED_IN,记载于,记述对象",
+      "description": "上谕是发给军机大臣的。<SEP>原文以上谕形式向军机大臣等发布有关缉捕盗犯和巡查事宜的指示。<SEP>上谕谕议政王军机大臣等，命其查办玉明等奏报之剿贼事宜。",
+      "file_path": "0018_p0132.txt<SEP>0018_p0162.txt<SEP>0018_p0177.txt"
+    },
+    {
+      "source": "上諭",
+      "target": "吉林通志卷五",
+      "keywords": "INVOLVES_WORK,RECORDED_IN,涉及作品,记载于",
+      "description": "上谕内容记载于吉林通志卷五。<SEP>吉林通志卷五收录了相关上谕内容。",
+      "file_path": "0018_p0200.txt<SEP>0018_p0219.txt"
+    },
+    {
+      "source": "拉林",
+      "target": "砍伐木植",
+      "keywords": "CUSTOM_PRACTICED_IN,PARTICIPATES_IN,习俗适用地域,参与",
+      "description": "原文记载拉林额兵差务繁多又兼年年派砍木植。<SEP>原文记载拉林额兵轮年分砍木植一半。",
+      "file_path": "0018_p0138.txt"
+    },
+    {
+      "source": "军机大臣",
+      "target": "上谕",
+      "keywords": "AFFILIATED_WITH,DESCRIBES,RECORDED_IN,组织隶属,记载于,记述对象",
+      "description": "原文为上谕军机大臣等，内容涉及伯麟等会议开垦伯都讷屯田。<SEP>原文记载上谕军机大臣等处理流民事务，军机大臣为谕令的接收者。<SEP>原文载上谕军机大臣等本日据富俊参奏围场事宜，谕令安派干员周查驱逐贼匪。<SEP>原文多次记载上谕军机大臣等，谕旨下达给军机大臣。<SEP>原文载上谕军机大臣等户部奏遵拨吉林冬围经费银两请饬河南巡抚迅速筹解一摺。",
+      "file_path": "0018_p0123.txt<SEP>0018_p0142.txt<SEP>0018_p0144.txt<SEP>0018_p0192.txt<SEP>0018_p0194.txt"
+    },
+    {
+      "source": "上谕",
+      "target": "富俊",
+      "keywords": "DESCRIBES,RECORDED_IN,记载于,记述对象",
+      "description": "原文记载是日上谕内阁，述及富俊办理吉林屯田及交部议叙之事。<SEP>原文记载富俊遵旨出示告示，其奏报内容见於上谕。<SEP>原文载上谕令富俊安派干员赴围场周查贼匪，并著富俊等再行停止探珠三年。<SEP>原文上谕军机大臣等载有富俊奏请酌拟条例以裕生计而重武备一折之事。<SEP>原文所引上谕记述富俊此前奏请酌改逃旗条例之事。",
+      "file_path": "0018_p0121.txt<SEP>0018_p0142.txt<SEP>0018_p0144.txt<SEP>0018_p0150.txt<SEP>0018_p0153.txt"
+    },
+    {
+      "source": "上谕",
+      "target": "议政王军机大臣",
+      "keywords": "CREATES_WORK,RECORDED_IN,编撰或创作,记载于",
+      "description": "原文所载上谕系谕令议政王军机大臣等的内容。<SEP>原文为上谕议政王军机大臣等，该谕旨由议政王军机大臣等奉行。",
+      "file_path": "0018_p0178.txt<SEP>0018_p0180.txt"
+    },
+    {
+      "source": "上谕",
+      "target": "吉林通志卷四",
+      "keywords": "CITES,RECORDED_IN,引用,记载于",
+      "description": "原文出自吉林通志卷四，其中引载该上谕文字。<SEP>原文所载上谕及六月庚寅等纪事，见于《吉林通志》卷四。",
+      "file_path": "0018_p0178.txt<SEP>0018_p0188.txt"
+    },
+    {
+      "source": "屯田",
+      "target": "双城堡",
+      "keywords": "CUSTOM_PRACTICED_IN,FOLLOWS_INSTITUTION,习俗适用地域,遵循制度",
+      "description": "原文称双城堡屯田尚未竣工，主张俟双城堡办竣获有成效再议开垦。<SEP>原文明确记载吉林双城堡开垦屯田、移驻京旗的屯田事务均在双城堡地方办理。",
+      "file_path": "0018_p0126.txt<SEP>0018_p0127.txt"
+    },
+    {
+      "source": "鸭绿江",
+      "target": "马訾水",
+      "keywords": "ADMINISTRATIVELY_WITHIN,LOCATED_IN,位于,行政隶属",
+      "description": "原文按汉志考订马訾水即今鸭绿江。<SEP>原文考证马訾水即今鸭绿江，以水道方位推证。",
+      "file_path": "0018_p0398.txt<SEP>0018_p0399.txt"
+    },
+    {
+      "source": "协领",
+      "target": "双城堡",
+      "keywords": "AFFILIATED_WITH,HOLDS_OFFICE,LOCATED_IN,位于,担任职官,组织隶属",
+      "description": "双城堡设协领处，协领负责讯办屯丁户婚钱债及争讼等事。<SEP>原文记载双城堡额设协领等员办理一切事宜，并奉命酌拨帮种。<SEP>双城堡协领负责每季周查拆毁官房等事并报告。<SEP>原文记载双城堡协领管理屯田，协领驻于双城堡。",
+      "file_path": "0018_p0120.txt<SEP>0018_p0133.txt<SEP>0018_p0157.txt<SEP>0018_p0159.txt"
+    },
+    {
+      "source": "流民",
+      "target": "蒙古人",
+      "keywords": "CONCERNS_GROUP,DISTRIBUTED_IN,分布于,记载涉及人群",
+      "description": "原文记载流民与蒙古人等一同纳租居住，涉及两类人群的关系。<SEP>原文记载流民按顷与蒙古人等纳租，反映流民与蒙古人之间的租佃关系。",
+      "file_path": "0018_p0131.txt<SEP>0018_p0132.txt"
+    },
+    {
+      "source": "总管",
+      "target": "采捕东珠赏项制度",
+      "keywords": "APPLIES_DURING,FOLLOWS_INSTITUTION,适用时期,遵循制度",
+      "description": "该制度适用于总管、翼长、骁骑校、领催等采珠职官。<SEP>总管等按得珠多少及总数核算受赏罚。",
+      "file_path": "0018_p0107.txt"
+    },
+    {
+      "source": "双城堡",
+      "target": "双城堡屯田",
+      "keywords": "CUSTOM_PRACTICED_IN,OCCURS_AT,习俗适用地域,发生地点",
+      "description": "原文明确双城堡屯田位于双城堡。<SEP>原文记载京旗户口前往双城堡屯田。",
+      "file_path": "0018_p0124.txt<SEP>0018_p0138.txt"
+    },
+    {
+      "source": "长白山",
+      "target": "大清",
+      "keywords": "LOCATED_IN,PARTICIPATES_IN,位于,参与",
+      "description": "原文称长白山为大清发祥之地，位于汉元菟郡境。<SEP>原文称长白山为\"大清发祥之地\"，属清朝发祥相关表述。",
+      "file_path": "0018_p0398.txt<SEP>0018_p0399.txt"
+    },
+    {
+      "source": "正身旗丁",
+      "target": "雜項壯丁",
+      "keywords": "",
+      "description": "原文记载杂项壮丁等与正身旗人不同，其私藏鸟枪应与民人一律禁止。",
+      "file_path": "0018_p0146.txt"
+    },
+    {
+      "source": "吉林旗人",
+      "target": "逃旗条例",
+      "keywords": "CONCERNS_GROUP,FOLLOWS_INSTITUTION,记载涉及人群,遵循制度",
+      "description": "原文载吉林所属旗人初次逃走仍照旧例被获者鞭一百，一年以内自行投回者免罪等，表明其遵循该条例。<SEP>原文所载逃旗条例针对吉林所属旗人，规定其初次逃走及二次逃走的处罚。",
+      "file_path": "0018_p0153.txt"
+    },
+    {
+      "source": "防禦",
+      "target": "伊勒杭阿",
+      "keywords": "HOLDS_OFFICE,担任职官,擔任職官",
+      "description": "原文記載伊勒杭阿為防禦，請旨革職審訊。<SEP>原文称伊勒杭阿为署佐领防御。",
+      "file_path": "0018_p0203.txt<SEP>0018_p0204.txt"
+    },
+    {
+      "source": "景涫",
+      "target": "上諭軍機大臣等景涫麟瑞奏請開荒濟用一摺據稱查得",
+      "keywords": "DESCRIBES,RECORDED_IN,记载于,记述对象",
+      "description": "景涫与麟瑞共同奏请开荒济用，该奏折内容见于该条文献记载。<SEP>该条文献记载记述景涫与麟瑞奏请开荒济用一事。",
+      "file_path": "0018_p0172.txt"
+    },
+    {
+      "source": "麟瑞",
+      "target": "上諭軍機大臣等景涫麟瑞奏請開荒濟用一摺據稱查得",
+      "keywords": "DESCRIBES,RECORDED_IN,记载于,记述对象",
+      "description": "麟瑞与景涫共同奏请开荒济用，其名见于该条文献记载。<SEP>该条文献记载记述麟瑞与景涫奏请开荒济用一事。",
+      "file_path": "0018_p0172.txt"
+    },
+    {
+      "source": "景纶",
+      "target": "围场二十一处于咸丰十一年",
+      "keywords": "CREATES_WORK,DESCRIBES,编撰或创作,记述对象",
+      "description": "文献记载围场二十一处于咸丰十一年记述景纶的奏称。<SEP>原文记载景纶于咸丰十一年奏称尚有围场二十一处。",
+      "file_path": "0018_p0192.txt"
+    },
+    {
+      "source": "巴克喜",
+      "target": "常明",
+      "keywords": "AFFILIATED_WITH,HAS_SPOUSE,组织隶属,配偶为",
+      "description": "原文疑巴克喜与常明、明禄等伙开钱铺，应究其伙开实据。<SEP>原文称常明明禄与巴克喜为至戚并分掌银库户司关防，关系密切。",
+      "file_path": "0018_p0180.txt<SEP>0018_p0184.txt"
+    },
+    {
+      "source": "巴克喜",
+      "target": "明禄",
+      "keywords": "AFFILIATED_WITH,HAS_SPOUSE,组织隶属,配偶为",
+      "description": "原文疑巴克喜与常明、明禄等伙开钱铺，应究其伙开实据。<SEP>原文称常明明禄与巴克喜为至戚并分掌银库户司关防，关系密切。",
+      "file_path": "0018_p0180.txt<SEP>0018_p0184.txt"
+    },
+    {
+      "source": "李濱",
+      "target": "部議處李濱孫詠奎曲遐年劉起等應得罪名",
+      "keywords": "DESCRIBES,RECORDED_IN,记载于,记述对象",
+      "description": "李滨被列入兵部议处罪名的上谕记载中。<SEP>该条记述的对象包括李滨。",
+      "file_path": "0018_p0200.txt"
+    },
+    {
+      "source": "孫詠奎",
+      "target": "部議處李濱孫詠奎曲遐年劉起等應得罪名",
+      "keywords": "DESCRIBES,RECORDED_IN,记载于,记述对象",
+      "description": "孙咏奎被列入兵部议处罪名的上谕记载中。<SEP>该条记述的对象包括孙咏奎。",
+      "file_path": "0018_p0200.txt"
+    },
+    {
+      "source": "曲遐年",
+      "target": "部議處李濱孫詠奎曲遐年劉起等應得罪名",
+      "keywords": "DESCRIBES,RECORDED_IN,记载于,记述对象",
+      "description": "曲遐年被列入兵部议处罪名的上谕记载中。<SEP>该条记述的对象包括曲遐年。",
+      "file_path": "0018_p0200.txt"
+    },
+    {
+      "source": "劉起",
+      "target": "部議處李濱孫詠奎曲遐年劉起等應得罪名",
+      "keywords": "DESCRIBES,RECORDED_IN,记载于,记述对象",
+      "description": "刘起被列入兵部议处罪名的上谕记载中。<SEP>该条记述的对象包括刘起。",
+      "file_path": "0018_p0200.txt"
+    },
+    {
+      "source": "趙維藩",
+      "target": "趙健邦",
+      "keywords": "AFFILIATED_WITH,HAS_ETHNIC_AFFILIATION,HAS_NATIVE_PLACE,HAS_PARENT,HAS_SPOUSE",
+      "description": "原文明确记载赵维藩即赵健邦，二者为同一人物的不同称谓。",
+      "file_path": "0018_p0219.txt"
+    },
+    {
+      "source": "禮部",
+      "target": "出迎招降瓦爾喀部人",
+      "keywords": "OCCURS_AT,PARTICIPATES_IN,参与,发生地点",
+      "description": "原文记命礼部诸臣出迎招降之瓦尔喀部人，迎宴活动由礼部承办。<SEP>原文记命礼部诸臣出迎招降而来的瓦尔喀部人并大宴之。",
+      "file_path": "0018_p0287.txt"
+    },
+    {
+      "source": "長城",
+      "target": "高麗",
+      "keywords": "CREATES_WORK,LOCATED_IN,位于,编撰或创作",
+      "description": "原文记载高丽令东部大人盖苏文监筑长城。<SEP>贞观五年高丽筑长城，东北自扶余城西南至海，千有余里。",
+      "file_path": "0018_p0304.txt<SEP>0018_p0412.txt"
+    },
+    {
+      "source": "叶赫",
+      "target": "纳林布禄",
+      "keywords": "HAS_ETHNIC_AFFILIATION,HOLDS_OFFICE,担任职官,族群归属",
+      "description": "原文称纳林布禄为叶赫贝勒，属叶赫。<SEP>原文记载叶赫贝勒纳林布禄，即纳林布禄属叶赫部。<SEP>原文记载纳林布禄为叶赫贝勒。",
+      "file_path": "0018_p0263.txt<SEP>0018_p0269.txt"
+    },
+    {
+      "source": "叶赫",
+      "target": "锦台什",
+      "keywords": "HAS_ETHNIC_AFFILIATION,HOLDS_OFFICE,担任职官,族群归属",
+      "description": "原文称锦台什为叶赫贝勒，属叶赫部。<SEP>原文记载锦台什为叶赫贝勒纳林布禄之弟。",
+      "file_path": "0018_p0264.txt<SEP>0018_p0269.txt"
+    },
+    {
+      "source": "海东青",
+      "target": "海东青擒天鹅搏兔",
+      "keywords": "PARTICIPATES_IN,USES_OBJECT,使用物品,参与",
+      "description": "原文记述海东青身小而健、飞极高，能擒天鹅、搏兔，构成所载的捕猎习性。<SEP>原文所述捕猎活动中，海东青作为施动主体擒天鹅、搏兔。",
+      "file_path": "0018_p0253.txt"
+    },
+    {
+      "source": "拜音达哩",
+      "target": "辉发国",
+      "keywords": "AFFILIATED_WITH,HAS_ETHNIC_AFFILIATION,HOLDS_OFFICE,担任职官,族群归属,组织隶属",
+      "description": "原文记载辉发贝勒拜音达哩，即拜音达哩属辉发部。<SEP>原文记载拜音达哩为辉发贝勒。<SEP>拜音达哩为辉发部首领，征辉发之战中其父子被诛。",
+      "file_path": "0018_p0269.txt<SEP>0018_p0270.txt"
+    },
+    {
+      "source": "布揚古",
+      "target": "西城",
+      "keywords": "LOCATED_IN,位于,位於",
+      "description": "布揚古居西城。<SEP>原文記載布揚古分居西城。",
+      "file_path": "0018_p0279.txt<SEP>0018_p0283.txt"
+    },
+    {
+      "source": "斋赛",
+      "target": "蒙古喀尔喀",
+      "keywords": "HAS_ETHNIC_AFFILIATION,HOLDS_OFFICE,担任职官,族群归属",
+      "description": "原文记载蒙古喀尔喀贝勒斋赛，即斋赛属蒙古喀尔喀部。<SEP>原文记载斋赛为蒙古喀尔喀贝勒。",
+      "file_path": "0018_p0269.txt"
+    },
+    {
+      "source": "蘇爾棟安",
+      "target": "輝發地",
+      "keywords": "OCCURS_AT,PARTICIPATES_IN,參與,發生地點",
+      "description": "原文記載守將蘇爾棟安在輝發地擊敗明遊擊兵。<SEP>原文記載擊敗明兵于輝發地。",
+      "file_path": "0018_p0283.txt"
+    },
+    {
+      "source": "契丹",
+      "target": "突厥",
+      "keywords": "AFFILIATED_WITH,PARTICIPATES_IN,参与,组织隶属",
+      "description": "原文载契丹及奚尽降突厥。<SEP>原文载契丹与突厥连岁寇边，致使册立使命不达。<SEP>原文稱契丹及奚盡降突厥。<SEP>原文记载契丹在楷固败还后依附突厥。",
+      "file_path": "0018_p0306.txt<SEP>0018_p0307.txt<SEP>0018_p0414.txt<SEP>0018_p0415.txt"
+    },
+    {
+      "source": "契丹",
+      "target": "奚",
+      "keywords": "ETHNIC_ORIGIN_CLAIM,PARTICIPATES_IN,参与,族群源出",
+      "description": "原文记太祖初兴併吞八部，继而用师併吞奚国，契丹参与併吞奚国之事。<SEP>原文记奚与契丹为唇齿国，记述二者互为唇齿的关系。",
+      "file_path": "0018_p0323.txt"
+    },
+    {
+      "source": "黑水靺鞨",
+      "target": "黑水府",
+      "keywords": "AFFILIATED_WITH,LOCATED_IN,位于,组织隶属",
+      "description": "黑水府置于黑水靺鞨最大部落。<SEP>原文载唐以黑水靺鞨最大部落为黑水府，以其首领为都督，诸部刺史隶属。",
+      "file_path": "0018_p0309.txt<SEP>0018_p0435.txt"
+    },
+    {
+      "source": "黑水靺鞨",
+      "target": "獻鷹",
+      "keywords": "CUSTOM_PRACTICED_IN,PARTICIPATES_IN,习俗适用地域,参与",
+      "description": "原文记九载正月黑水靺鞨遣使贺正、献鹰。<SEP>原文所记献鹰之举由黑水靺鞨遣使实行。",
+      "file_path": "0018_p0314.txt"
+    },
+    {
+      "source": "高麗",
+      "target": "大祚榮",
+      "keywords": "ETHNIC_ORIGIN_CLAIM,HAS_ETHNIC_AFFILIATION,族群归属,族群源出",
+      "description": "原文载大祚荣本高丽别种，属文献所记族源观点。<SEP>原文引《旧唐书》称大祚荣本高丽别种，高丽灭后徙居营州。",
+      "file_path": "0018_p0306.txt<SEP>0018_p0413.txt"
+    },
+    {
+      "source": "渤海靺鞨",
+      "target": "渤海靺鞨遣使獻貂鼠皮乾文魚",
+      "keywords": "CONCERNS_GROUP,DESCRIBES,记载涉及人群,记述对象",
+      "description": "原文记载二十六年闰八月渤海靺鞨遣使献貂鼠皮一千张、乾文鱼百口。<SEP>该条文献记载所述对象为渤海靺鞨遣使献物之事。",
+      "file_path": "0018_p0312.txt"
+    },
+    {
+      "source": "大祚榮",
+      "target": "營州",
+      "keywords": "DISTRIBUTED_IN,HAS_NATIVE_PLACE,分布于,籍贯为",
+      "description": "原文载高丽灭后大祚荣率家属徙居营州。",
+      "file_path": "0018_p0306.txt<SEP>0018_p0413.txt"
+    },
+    {
+      "source": "薛泰",
+      "target": "黑水軍",
+      "keywords": "CREATES_WORK,PARTICIPATES_IN,参与,编撰或创作",
+      "description": "薛泰奏请于黑水靺鞨内置黑水军，即倡导设置该军。<SEP>原文引《舊唐書·北狄傳》载薛泰请于黑水靺鞨内置黑水军。",
+      "file_path": "0018_p0309.txt<SEP>0018_p0435.txt"
+    },
+    {
+      "source": "欽茂",
+      "target": "上京",
+      "keywords": "HAS_NATIVE_PLACE,LOCATED_IN,位于,籍贯为",
+      "description": "原文记天宝末钦茂徙上京，直旧国三百里忽汗河之东。<SEP>原文记载钦茂于天宝中徙都上京。",
+      "file_path": "0018_p0314.txt<SEP>0018_p0415.txt"
+    },
+    {
+      "source": "女直",
+      "target": "續資治通鑑",
+      "keywords": "DESCRIBES,RECORDED_IN,记载于,记述对象",
+      "description": "续资治通鉴记十一年八月女直国遣使贡名马于宋。<SEP>續資治通鑑记载十三年秋八月癸巳女直遣使贡名马于宋。",
+      "file_path": "0018_p0328.txt<SEP>0018_p0329.txt"
+    },
+    {
+      "source": "女直",
+      "target": "铁骊",
+      "keywords": "DISTRIBUTED_IN,HAS_COMPONENT_ACTIVITY,分布于,包含环节",
+      "description": "原文载三年春正月丁酉女直铁骊遣使来贡，二者并列来贡。<SEP>原文记载十二月铁骊叛入女直，表明铁骊归附女直。",
+      "file_path": "0018_p0334.txt<SEP>0018_p0345.txt"
+    },
+    {
+      "source": "渤海王大諲譔",
+      "target": "大誠諤",
+      "keywords": "AFFILIATED_WITH,PARTICIPATES_IN,参与,组织隶属",
+      "description": "原文称大诚谔为渤海王大諲譔之相，隶属于其政权。<SEP>原文记载渤海王大諲譔差其相大诚谔朝贡。",
+      "file_path": "0018_p0320.txt"
+    },
+    {
+      "source": "渤海王大諲譔",
+      "target": "大光贊",
+      "keywords": "HAS_PARENT,PARTICIPATES_IN,参与,父母为",
+      "description": "原文记载渤海王大諲譔差王子大光赞奉表并进方物。<SEP>原文称大光赞为渤海王大諲譔之子。",
+      "file_path": "0018_p0320.txt"
+    },
+    {
+      "source": "渤海王大諲譔",
+      "target": "大元讓",
+      "keywords": "HAS_PARENT,PARTICIPATES_IN,参与,父母为",
+      "description": "原文记载渤海王大諲譔遣侄元让贡方物。<SEP>原文称大元让为渤海王大諲譔之侄。",
+      "file_path": "0018_p0320.txt"
+    },
+    {
+      "source": "建州",
+      "target": "童倉",
+      "keywords": "HOLDS_OFFICE,LOCATED_IN,位于,担任职官",
+      "description": "原文记载建州长童倉避居朝鲜界后复还建州。<SEP>原文称童倉为建州长。",
+      "file_path": "0018_p0387.txt"
+    },
+    {
+      "source": "建州",
+      "target": "朝廷用兵征建州敕璪助兵进剿事",
+      "keywords": "HAS_APPLICABLE_PLACE,OCCURS_AT,发生地点,记载适用地域",
+      "description": "该条记述载用兵征讨及渡江攻讨的建州地区。<SEP>该条记述载朝廷用兵征讨建州。",
+      "file_path": "0018_p0388.txt"
+    },
+    {
+      "source": "續文獻通考",
+      "target": "吉林通志卷九",
+      "keywords": "CITES,EXCERPTED_IN,引用,摘录见于",
+      "description": "吉林通志卷九在记述元代史事时标注续文献通考为出处。<SEP>原文以\"續文獻\"\"通考\"标注出处，并出现\"吉林通志卷九\"，表明续文献通考文字被摘录于吉林通志卷九。",
+      "file_path": "0018_p0381.txt<SEP>0018_p0382.txt"
+    },
+    {
+      "source": "成化元年",
+      "target": "三卫头目朶罗千东合海西兵入塞事",
+      "keywords": "HAS_APPLICABLE_TIME,OCCURS_DURING,发生时间,记载适用时间",
+      "description": "该条记述明确发生于成化元年。<SEP>该条记述明确系于成化元年。",
+      "file_path": "0018_p0388.txt"
+    },
+    {
+      "source": "朶罗千东",
+      "target": "三卫头目朶罗千东合海西兵入塞事",
+      "keywords": "DESCRIBES,PARTICIPATES_IN,参与,记述对象",
+      "description": "原文载三卫头目朶罗千东合海西兵入塞，该事发生于成化元年。<SEP>该条记述称三卫头目朶罗千东合海西兵入塞。",
+      "file_path": "0018_p0388.txt"
+    },
+    {
+      "source": "康纯",
+      "target": "朝廷用兵征建州敕璪助兵进剿事",
+      "keywords": "DESCRIBES,PARTICIPATES_IN,参与,记述对象",
+      "description": "原文载康纯奉遣统众万余渡鸭绿、泼瀦二江攻讨，为朝廷用兵征建州之一环。<SEP>该条记述载康纯奉遣统众万余渡鸭绿、泼瀦二江攻讨。",
+      "file_path": "0018_p0388.txt"
+    },
+    {
+      "source": "北沃沮",
+      "target": "吉林通志卷十沃沮考证条",
+      "keywords": "CONCERNS_GROUP,DESCRIBES,记载涉及人群,记述对象",
+      "description": "该条记述北沃沮一名置沟娄、距南沃沮八百余里及其与挹娄接等内容。<SEP>该条考证涉及北沃沮这一古代族群及其与周边族群的关系。",
+      "file_path": "0018_p0404.txt"
+    }
+  ],
+  "structure_errors": []
+}

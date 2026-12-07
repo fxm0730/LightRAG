@@ -1,0 +1,9 @@
+{
+  "schema": "NER04_COMPLETE_V1",
+  "artifact": "alg_10_3_ner02_ner03_ner04_error_analysis_v1_0.json",
+  "artifact_type": "json",
+  "size_bytes": 740180,
+  "sha256": "eb65964a3596156436b5517d1dd63f00f85513c306482c1484dcdeea8752bb56",
+  "complete": true,
+  "metadata": {}
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "file_a": "0018_p0020.txt",
+    "file_b": "jilin_body-020.txt",
+    "lines_a": 4,
+    "lines_b": 3,
+    "added_lines": 2,
+    "removed_lines": 3,
+    "identical": false
+  },
+  {
+    "file_a": "0018_p0021.txt",
+    "file_b": "jilin_body-021.txt",
+    "lines_a": 22,
+    "lines_b": 21,
+    "added_lines": 0,
+    "removed_lines": 1,
+    "identical": false
+  },
+  {
+    "file_a": "0018_p0022.txt",
+    "file_b": "jilin_body-022.txt",
+    "lines_a": 21,
+    "lines_b": 23,
+    "added_lines": 4,
+    "removed_lines": 2,
+    "identical": false
+  }
+]

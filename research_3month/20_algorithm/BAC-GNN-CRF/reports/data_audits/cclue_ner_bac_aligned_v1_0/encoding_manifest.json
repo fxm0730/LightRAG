@@ -1,0 +1,99 @@
+{
+  "task": "ALG-06.3.3.1",
+  "created_at": "2026-12-04T04:03:30.251363+00:00",
+  "model_id": "Jihuai/bert-ancient-chinese",
+  "model_revision": "1eb4c2023b541119a81c39be9151ca292f836492",
+  "model_path": "/mnt/d/bac_model_downloads/bert-ancient-chinese-safetensors",
+  "model_conversion_manifest_sha256": "45ee4fa801fcc3de04077fe5217b390fc9918cf9601e2bf7748d5dccffc5a9d8",
+  "source_path": "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_bert_aligned_v1_0",
+  "source_sha256": {
+    "train": "90029cc155c8c9cf89b7b3b7fabaea612c6ac209a3208f20ff2e92512e051b4e",
+    "dev": "2a67e47f57de4bb4c60e262bc6d48ce3bd463402da1e0948b046de315f8c093c"
+  },
+  "output_path": "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_bac_aligned_v1_0",
+  "label_to_id": {
+    "O": 0,
+    "B-BOO": 1,
+    "B-JOB": 2,
+    "B-LOC": 3,
+    "B-ORG": 4,
+    "B-PER": 5,
+    "B-WAR": 6,
+    "I-BOO": 7,
+    "I-JOB": 8,
+    "I-LOC": 9,
+    "I-ORG": 10,
+    "I-PER": 11,
+    "I-WAR": 12
+  },
+  "statistics": {
+    "train": {
+      "samples": 1521,
+      "original_tokens": 131042,
+      "bert_unknown_tokens": 2802,
+      "bac_unknown_tokens": 293,
+      "forced_unk_tokens": 8,
+      "max_encoded_length": 130,
+      "alignment_errors": 0,
+      "label_distribution": {
+        "O": 100013,
+        "B-PER": 9331,
+        "I-PER": 7789,
+        "B-ORG": 1510,
+        "I-ORG": 402,
+        "B-LOC": 3025,
+        "I-LOC": 2565,
+        "B-JOB": 1788,
+        "I-JOB": 4366,
+        "B-WAR": 4,
+        "I-WAR": 11,
+        "B-BOO": 76,
+        "I-BOO": 162
+      },
+      "source_groups": 27
+    },
+    "dev": {
+      "samples": 189,
+      "original_tokens": 15820,
+      "bert_unknown_tokens": 401,
+      "bac_unknown_tokens": 23,
+      "forced_unk_tokens": 1,
+      "max_encoded_length": 130,
+      "alignment_errors": 0,
+      "label_distribution": {
+        "O": 12086,
+        "B-PER": 1038,
+        "I-PER": 1134,
+        "B-JOB": 143,
+        "I-JOB": 428,
+        "B-ORG": 402,
+        "B-LOC": 254,
+        "I-ORG": 65,
+        "I-LOC": 195,
+        "B-BOO": 27,
+        "I-BOO": 44,
+        "B-WAR": 1,
+        "I-WAR": 3
+      },
+      "source_groups": 4
+    }
+  },
+  "files": [
+    {
+      "filename": "train.jsonl",
+      "bytes": 7479276,
+      "sha256": "0ff049b9fc46711a57b33b784947f6de9f39579ccf7af73ffd46e6bb3094a169"
+    },
+    {
+      "filename": "dev.jsonl",
+      "bytes": 904187,
+      "sha256": "c4e76b6182021ca5855d74ac55d65186cf40b59e4cbc3878526cd171864617e9"
+    }
+  ],
+  "truncation_used": false,
+  "source_files_protected": true,
+  "train_dev_group_overlap": 0,
+  "validation": "PASS",
+  "training_performed": false,
+  "test_set_used": false
+}

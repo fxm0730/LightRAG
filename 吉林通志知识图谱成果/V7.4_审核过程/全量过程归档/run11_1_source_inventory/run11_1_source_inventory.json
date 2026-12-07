@@ -1,0 +1,641 @@
+{
+  "版本": "V7.4-run11.1",
+  "第一批已审核关系数量": 14,
+  "第一批已审核行号": [
+    "1938",
+    "1943",
+    "1955",
+    "1956",
+    "1957",
+    "2305",
+    "2307",
+    "2466",
+    "4438",
+    "5176",
+    "5178",
+    "5185",
+    "5195",
+    "5196"
+  ],
+  "原始关系总表候选数量": 30,
+  "候选文件": [
+    {
+      "文件路径": "github_release_jilin/data/tables/jilin_v73_relations_baseline_fixed.csv",
+      "记录数量": 7649,
+      "字段数量": 11,
+      "字段": [
+        "起点ID",
+        "起点名称",
+        "终点ID",
+        "终点名称",
+        "weight",
+        "description",
+        "keywords",
+        "source_id",
+        "file_path",
+        "created_at",
+        "truncate"
+      ],
+      "文件大小": 1702724
+    },
+    {
+      "文件路径": "results/final_delivery/multilabel_semantic_audit.csv",
+      "记录数量": 87,
+      "字段数量": 22,
+      "字段": [
+        "起点ID",
+        "起点名称",
+        "终点ID",
+        "终点名称",
+        "weight",
+        "description",
+        "keywords",
+        "source_id",
+        "file_path",
+        "created_at",
+        "truncate",
+        "V74_原始标签数量",
+        "V74_原始标签列表",
+        "V74_审核状态",
+        "V74_修订意见",
+        "原始英文关系编码",
+        "建议中文显示名称",
+        "初步问题类别",
+        "审核优先级",
+        "审核建议",
+        "V7.4处理决定",
+        "是否允许自动修订"
+      ],
+      "文件大小": 66029
+    },
+    {
+      "文件路径": "results/final_delivery/relation_direction_audit.csv",
+      "记录数量": 25,
+      "字段数量": 9,
+      "字段": [
+        "起点名称",
+        "终点名称",
+        "原始关系编码",
+        "描述",
+        "source_id",
+        "file_path",
+        "审核类别",
+        "审核建议",
+        "结论"
+      ],
+      "文件大小": 13842
+    },
+    {
+      "文件路径": "results/final_delivery/relation_manual_review.csv",
+      "记录数量": 87,
+      "字段数量": 12,
+      "字段": [
+        "起点ID",
+        "起点名称",
+        "终点ID",
+        "终点名称",
+        "keywords",
+        "description",
+        "source_id",
+        "file_path",
+        "初步问题类别",
+        "审核优先级",
+        "审核建议",
+        "V7.4处理决定"
+      ],
+      "文件大小": 54534
+    },
+    {
+      "文件路径": "results/final_delivery/v74_multilabel_review.csv",
+      "记录数量": 87,
+      "字段数量": 15,
+      "字段": [
+        "起点ID",
+        "起点名称",
+        "终点ID",
+        "终点名称",
+        "weight",
+        "description",
+        "keywords",
+        "source_id",
+        "file_path",
+        "created_at",
+        "truncate",
+        "V74_原始标签数量",
+        "V74_原始标签列表",
+        "V74_审核状态",
+        "V74_修订意见"
+      ],
+      "文件大小": 45829
+    },
+    {
+      "文件路径": "results/final_delivery/v74_relation_audit_samples.csv",
+      "记录数量": 348,
+      "字段数量": 6,
+      "字段": [
+        "关系类型",
+        "起点名称",
+        "终点名称",
+        "description",
+        "source_id",
+        "file_path"
+      ],
+      "文件大小": 66766
+    },
+    {
+      "文件路径": "results/final_delivery/reports/jilin_v6_all_relation_details.csv",
+      "记录数量": 7650,
+      "字段数量": 7,
+      "字段": [
+        "source",
+        "target",
+        "keywords",
+        "description",
+        "weight",
+        "file_path",
+        "source_id"
+      ],
+      "文件大小": 1408116
+    },
+    {
+      "文件路径": "results/final_delivery/reports/jilin_v6_ambiguous_relation_labels.csv",
+      "记录数量": 130,
+      "字段数量": 6,
+      "字段": [
+        "source",
+        "target",
+        "english",
+        "chinese",
+        "description",
+        "file_path"
+      ],
+      "文件大小": 41330
+    },
+    {
+      "文件路径": "results/final_delivery/reports/jilin_v6_isolated_entities.csv",
+      "记录数量": 1219,
+      "字段数量": 8,
+      "字段": [
+        "created_at",
+        "description",
+        "entity_id",
+        "entity_type",
+        "file_path",
+        "source_id",
+        "truncate",
+        "名称"
+      ],
+      "文件大小": 199305
+    },
+    {
+      "文件路径": "results/final_delivery/reports/jilin_v6_normalized_relation_details.csv",
+      "记录数量": 7650,
+      "字段数量": 6,
+      "字段": [
+        "source",
+        "target",
+        "english_type",
+        "chinese_type",
+        "description",
+        "file_path"
+      ],
+      "文件大小": 1080463
+    },
+    {
+      "文件路径": "results/final_delivery/reports/jilin_v6_relation_conflict_examples.csv",
+      "记录数量": 6790,
+      "字段数量": 7,
+      "字段": [
+        "source",
+        "target",
+        "english",
+        "chinese",
+        "description",
+        "file_path",
+        "source_id"
+      ],
+      "文件大小": 1206387
+    },
+    {
+      "文件路径": "results/final_delivery/v7_3/jilin_v73_relations_baseline.csv",
+      "记录数量": 7649,
+      "字段数量": 11,
+      "字段": [
+        "起点ID",
+        "起点名称",
+        "终点ID",
+        "终点名称",
+        "weight",
+        "description",
+        "keywords",
+        "source_id",
+        "file_path",
+        "created_at",
+        "truncate"
+      ],
+      "文件大小": 1514962
+    },
+    {
+      "文件路径": "results/final_delivery/v7_3/jilin_v73_relations_baseline_fixed.csv",
+      "记录数量": 7649,
+      "字段数量": 11,
+      "字段": [
+        "起点ID",
+        "起点名称",
+        "终点ID",
+        "终点名称",
+        "weight",
+        "description",
+        "keywords",
+        "source_id",
+        "file_path",
+        "created_at",
+        "truncate"
+      ],
+      "文件大小": 1702724
+    },
+    {
+      "文件路径": "results/final_delivery/v7_4/jilin_v74_priority_review.csv",
+      "记录数量": 40,
+      "字段数量": 14,
+      "字段": [
+        "关系类型",
+        "起点名称",
+        "终点名称",
+        "description",
+        "source_id",
+        "file_path",
+        "中文关系名称",
+        "语义审核",
+        "方向审核",
+        "修订后起点",
+        "修订后终点",
+        "最终关系名称",
+        "审核意见",
+        "审核状态"
+      ],
+      "文件大小": 13561
+    },
+    {
+      "文件路径": "results/final_delivery/v7_4/jilin_v74_relations_chinese_labels.csv",
+      "记录数量": 7649,
+      "字段数量": 12,
+      "字段": [
+        "起点ID",
+        "起点名称",
+        "终点ID",
+        "终点名称",
+        "weight",
+        "description",
+        "keywords",
+        "source_id",
+        "file_path",
+        "created_at",
+        "truncate",
+        "relation_label_zh"
+      ],
+      "文件大小": 1799264
+    },
+    {
+      "文件路径": "results/final_delivery/v7_4/jilin_v74_semantic_direction_review.csv",
+      "记录数量": 348,
+      "字段数量": 14,
+      "字段": [
+        "关系类型",
+        "起点名称",
+        "终点名称",
+        "description",
+        "source_id",
+        "file_path",
+        "中文关系名称",
+        "语义审核",
+        "方向审核",
+        "修订后起点",
+        "修订后终点",
+        "最终关系名称",
+        "审核意见",
+        "审核状态"
+      ],
+      "文件大小": 79324
+    },
+    {
+      "文件路径": "results/final_delivery/v7_4/人物关系图_节点.csv",
+      "记录数量": 1553,
+      "字段数量": 6,
+      "字段": [
+        "Id",
+        "Label",
+        "entity_type",
+        "description",
+        "source_id",
+        "file_path"
+      ],
+      "文件大小": 316355
+    },
+    {
+      "文件路径": "results/final_delivery/v7_4/人物关系图_边.csv",
+      "记录数量": 344,
+      "字段数量": 7,
+      "字段": [
+        "Source",
+        "Target",
+        "Label",
+        "Weight",
+        "description",
+        "source_id",
+        "file_path"
+      ],
+      "文件大小": 54680
+    },
+    {
+      "文件路径": "results/final_delivery/v7_4/schema_quality_audit_20261128_run01/jilin_v74_duplicate_relations_review.csv",
+      "记录数量": 0,
+      "字段数量": 12,
+      "字段": [
+        "起点ID",
+        "起点名称",
+        "终点ID",
+        "终点名称",
+        "weight",
+        "description",
+        "keywords",
+        "source_id",
+        "file_path",
+        "created_at",
+        "truncate",
+        "relation_label_zh"
+      ],
+      "文件大小": 133
+    },
+    {
+      "文件路径": "results/final_delivery/v7_4/schema_quality_audit_20261128_run01/jilin_v74_entities_normalized_candidate.csv",
+      "记录数量": 6957,
+      "字段数量": 11,
+      "字段": [
+        "实体ID",
+        "entity_id",
+        "entity_type",
+        "description",
+        "source_id",
+        "file_path",
+        "created_at",
+        "truncate",
+        "entity_type_original",
+        "entity_type_normalized",
+        "normalization_status"
+      ],
+      "文件大小": 1932402
+    },
+    {
+      "文件路径": "results/final_delivery/v7_4/schema_quality_audit_20261128_run01/jilin_v74_entity_type_review.csv",
+      "记录数量": 60,
+      "字段数量": 11,
+      "字段": [
+        "实体ID",
+        "entity_id",
+        "entity_type",
+        "description",
+        "source_id",
+        "file_path",
+        "created_at",
+        "truncate",
+        "entity_type_original",
+        "entity_type_normalized",
+        "normalization_status"
+      ],
+      "文件大小": 11899
+    },
+    {
+      "文件路径": "results/final_delivery/v7_4/schema_quality_audit_20261128_run01/jilin_v74_isolated_entities_review.csv",
+      "记录数量": 1219,
+      "字段数量": 11,
+      "字段": [
+        "实体ID",
+        "entity_id",
+        "entity_type",
+        "description",
+        "source_id",
+        "file_path",
+        "created_at",
+        "truncate",
+        "entity_type_original",
+        "entity_type_normalized",
+        "normalization_status"
+      ],
+      "文件大小": 234218
+    },
+    {
+      "文件路径": "results/final_delivery/v7_4/schema_quality_audit_20261128_run01/jilin_v74_relation_structural_violations.csv",
+      "记录数量": 0,
+      "字段数量": 14,
+      "字段": [
+        "起点ID",
+        "起点名称",
+        "终点ID",
+        "终点名称",
+        "weight",
+        "description",
+        "keywords",
+        "source_id",
+        "file_path",
+        "created_at",
+        "truncate",
+        "relation_label_zh",
+        "问题类型",
+        "是否重复关系"
+      ],
+      "文件大小": 165
+    },
+    {
+      "文件路径": "results/final_delivery/v7_4/schema_quality_audit_20261128_run03/relation_endpoint_review_samples.csv",
+      "记录数量": 374,
+      "字段数量": 12,
+      "字段": [
+        "起点ID",
+        "起点名称",
+        "起点类型",
+        "关系标签",
+        "候选Schema标识",
+        "终点ID",
+        "终点名称",
+        "终点类型",
+        "description",
+        "source_id",
+        "file_path",
+        "检查结果"
+      ],
+      "文件大小": 114829
+    },
+    {
+      "文件路径": "results/final_delivery/v7_4/schema_quality_audit_20261128_run04/jilin_entity_type_normalization_review.csv",
+      "记录数量": 6957,
+      "字段数量": 10,
+      "字段": [
+        "实体ID",
+        "entity_id",
+        "entity_type",
+        "description",
+        "source_id",
+        "file_path",
+        "候选规范类型",
+        "审核要求",
+        "最终审核状态",
+        "审核意见"
+      ],
+      "文件大小": 1945774
+    },
+    {
+      "文件路径": "results/final_delivery/v7_4/schema_quality_audit_20261128_run04/jilin_multilabel_relation_manual_review.csv",
+      "记录数量": 123,
+      "字段数量": 15,
+      "字段": [
+        "原始行号",
+        "起点ID",
+        "起点名称",
+        "终点ID",
+        "终点名称",
+        "原始keywords",
+        "标签数量",
+        "关系标签拆分候选",
+        "description",
+        "source_id",
+        "file_path",
+        "是否需要拆分",
+        "审核后的关系",
+        "审核依据",
+        "最终审核状态"
+      ],
+      "文件大小": 65230
+    },
+    {
+      "文件路径": "results/final_delivery/v7_4/schema_quality_audit_20261128_run06/第一批四组关系_原文证据审核表.csv",
+      "记录数量": 4,
+      "字段数量": 19,
+      "字段": [
+        "原始行号",
+        "起点ID",
+        "起点名称",
+        "终点ID",
+        "终点名称",
+        "原始keywords",
+        "原始description",
+        "source_id",
+        "file_path",
+        "truncate",
+        "核验页面",
+        "本页初步判断",
+        "处理建议",
+        "最终关系类型",
+        "方向审核",
+        "原文证据审核",
+        "Schema审核",
+        "最终处理状态",
+        "审核依据"
+      ],
+      "文件大小": 1653
+    },
+    {
+      "文件路径": "results/final_delivery/v7_4/schema_quality_audit_20261128_run07/第一批四组关系_语义审核结论候选.csv",
+      "记录数量": 4,
+      "字段数量": 24,
+      "字段": [
+        "原始行号",
+        "起点ID",
+        "起点名称",
+        "终点ID",
+        "终点名称",
+        "原始keywords",
+        "原始description",
+        "source_id",
+        "file_path",
+        "truncate",
+        "核验页面",
+        "本页初步判断",
+        "处理建议",
+        "最终关系类型",
+        "方向审核",
+        "原文证据审核",
+        "Schema审核",
+        "最终处理状态",
+        "审核依据",
+        "本页语义审核结论",
+        "原文审核依据",
+        "后续核验任务",
+        "最终审核状态",
+        "是否修改原始关系"
+      ],
+      "文件大小": 2578
+    },
+    {
+      "文件路径": "results/final_delivery/v7_4/schema_quality_audit_20261128_run08/第一批四组关系_跨页面证据审核表.csv",
+      "记录数量": 4,
+      "字段数量": 31,
+      "字段": [
+        "原始行号",
+        "起点ID",
+        "起点名称",
+        "终点ID",
+        "终点名称",
+        "原始keywords",
+        "原始description",
+        "source_id",
+        "file_path",
+        "truncate",
+        "核验页面",
+        "本页初步判断",
+        "处理建议",
+        "最终关系类型",
+        "方向审核",
+        "原文证据审核",
+        "Schema审核",
+        "最终处理状态",
+        "审核依据",
+        "本页语义审核结论",
+        "原文审核依据",
+        "后续核验任务",
+        "最终审核状态",
+        "是否修改原始关系",
+        "跨页证据页面",
+        "跨页证据内容",
+        "证据支持的关系层级",
+        "建议建模",
+        "本轮审核决定",
+        "原始关系是否修改",
+        "是否批准自动删除"
+      ],
+      "文件大小": 3953
+    },
+    {
+      "文件路径": "results/final_delivery/v7_4/schema_quality_audit_20261128_run09/第一批四组关系_最终审核候选表.csv",
+      "记录数量": 4,
+      "字段数量": 21,
+      "字段": [
+        "原始行号",
+        "起点ID",
+        "起点名称",
+        "起点实体类型",
+        "终点ID",
+        "终点名称",
+        "终点实体类型",
+        "原始关系",
+        "原始description",
+        "source_id",
+        "file_path",
+        "语义判断",
+        "实体类型判断",
+        "证据判断",
+        "建议关系结构",
+        "是否需要事件实体",
+        "候选处理",
+        "审核依据",
+        "最终审核状态",
+        "是否批准修改原始关系",
+        "是否批准删除原始关系"
+      ],
+      "文件大小": 2547
+    }
+  ],
+  "原始数据修改": false,
+  "审核关系批准修改": 0,
+  "状态": "等待确认原始关系总表"
+}

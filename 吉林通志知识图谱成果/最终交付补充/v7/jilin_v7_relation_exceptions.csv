@@ -1,0 +1,10 @@
+﻿实体起点,实体终点,英文关系标签,中文关系标签,标签数量,结构分类,关系描述,来源文件,来源片段,人工审查,处理建议
+吉林通志,上諭,CITES；INVOLVES_WORK；RECORDED_IN,引用；涉及作品；記載於；记载于,7,标签数量不匹配,吉林通志卷一一收录了相关上谕。<SEP>原文所载上谕文字见于吉林通志卷二。<SEP>吉林通志卷三引用了上谕内容。<SEP>原文标注吉林通志卷二之下引述上谕内容。<SEP>上谕内容记载于吉林通志卷四。<SEP>原文兩道上諭內容記載於吉林通志卷五。<SEP>該上諭內容記載於吉林通志卷五。,0018_p0112.txt<SEP>0018_p0126.txt<SEP>0018_p0132.txt<SEP>0018_p0137.txt<SEP>0018_p0181.txt<SEP>0018_p0203.txt<SEP>0018_p0207.txt,jilin_tongzhi_0018_p0112-chunk-000<SEP>jilin_tongzhi_0018_p0126-chunk-000<SEP>jilin_tongzhi_0018_p0132-chunk-000<SEP>jilin_tongzhi_0018_p0137-chunk-000<SEP>jilin_tongzhi_0018_p0181-chunk-000<SEP>jilin_tongzhi_0018_p0203-chunk-000<SEP>jilin_tongzhi_0018_p0207-chunk-000,,
+吉林通志,東珠,RECORDED_IN,記載於；记载于,3,标签数量不匹配,吉林通志卷六記載了東珠的產地、採集與用途。<SEP>原文在吉林通志卷七記載境內所產東珠等珍異之物。,0018_p0250.txt<SEP>0018_p0260.txt,jilin_tongzhi_0018_p0250-chunk-000<SEP>jilin_tongzhi_0018_p0260-chunk-000,,
+貝勒,納林布祿,HOLDS_OFFICE,担任职官；擔任職官,3,标签数量不匹配,原文稱葉赫貝勒納林布祿，納林布祿擔任貝勒之職。<SEP>原文記載納林布祿繼其父為貝勒。,0018_p0260.txt<SEP>0018_p0283.txt,jilin_tongzhi_0018_p0260-chunk-000<SEP>jilin_tongzhi_0018_p0283-chunk-000,,
+貝勒,錦台什,HOLDS_OFFICE,担任职官；擔任職官,3,标签数量不匹配,原文稱錦台什為葉赫貝勒。<SEP>原文記載錦台什嗣為貝勒。,0018_p0279.txt<SEP>0018_p0283.txt,jilin_tongzhi_0018_p0279-chunk-000<SEP>jilin_tongzhi_0018_p0283-chunk-000,,
+貝勒,布揚古,HOLDS_OFFICE,担任职官；擔任職官,3,标签数量不匹配,原文稱布揚古為葉赫貝勒。<SEP>原文記載布揚古嗣為貝勒。,0018_p0279.txt<SEP>0018_p0283.txt,jilin_tongzhi_0018_p0279-chunk-000<SEP>jilin_tongzhi_0018_p0283-chunk-000,,
+正身旗丁,雜項壯丁,,,0,标签缺失,原文记载杂项壮丁等与正身旗人不同，其私藏鸟枪应与民人一律禁止。,0018_p0146.txt,jilin_tongzhi_0018_p0146-chunk-000,,
+防禦,伊勒杭阿,HOLDS_OFFICE,担任职官；擔任職官,3,标签数量不匹配,原文記載伊勒杭阿為防禦，請旨革職審訊。<SEP>原文称伊勒杭阿为署佐领防御。,0018_p0203.txt<SEP>0018_p0204.txt,jilin_tongzhi_0018_p0203-chunk-000<SEP>jilin_tongzhi_0018_p0204-chunk-000,,
+趙維藩,趙健邦,AFFILIATED_WITH；HAS_ETHNIC_AFFILIATION；HAS_NATIVE_PLACE；HAS_PARENT；HAS_SPOUSE,,5,标签缺失,原文明确记载赵维藩即赵健邦，二者为同一人物的不同称谓。,0018_p0219.txt,jilin_tongzhi_0018_p0219-chunk-000,,
+布揚古,西城,LOCATED_IN,位于；位於,3,标签数量不匹配,布揚古居西城。<SEP>原文記載布揚古分居西城。,0018_p0279.txt<SEP>0018_p0283.txt,jilin_tongzhi_0018_p0279-chunk-000<SEP>jilin_tongzhi_0018_p0283-chunk-000,,

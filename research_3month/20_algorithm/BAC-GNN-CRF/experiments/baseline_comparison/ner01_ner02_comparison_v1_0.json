@@ -1,0 +1,251 @@
+{
+  "task": "ALG-06.5.9",
+  "status": "PASS",
+  "created_at": "2026-12-04T12:40:36.957319+08:00",
+  "dataset": "C-CLUE",
+  "evaluation_split": "dev",
+  "seed": 20261203,
+  "train_samples": 1521,
+  "dev_samples": 189,
+  "dev_gold_entities": 1865,
+  "test_set_used": false,
+  "results": {
+    "NER-01": {
+      "model": "BERT-CRF",
+      "execution_status": "COMPLETED",
+      "completed_epochs": 7,
+      "global_step": 1337,
+      "best_epoch": 4,
+      "early_stopped": true,
+      "precision": 0.8036253776435045,
+      "recall": 0.8557640750670241,
+      "micro_f1": 0.8288756167229291,
+      "macro_f1": 0.6415595470076415,
+      "weighted_f1": 0.8280998447022616,
+      "dev_loss": 0.18693786601803244,
+      "invalid_bio_transitions": 0,
+      "gold_entity_support": {
+        "PER": 1038,
+        "JOB": 143,
+        "ORG": 402,
+        "LOC": 254,
+        "BOO": 27,
+        "WAR": 1
+      },
+      "classification_report": {
+        "BOO": {
+          "precision": 0.7368421052631579,
+          "recall": 0.5185185185185185,
+          "f1-score": 0.6086956521739131,
+          "support": 27
+        },
+        "JOB": {
+          "precision": 0.875,
+          "recall": 0.7832167832167832,
+          "f1-score": 0.8265682656826567,
+          "support": 143
+        },
+        "LOC": {
+          "precision": 0.748062015503876,
+          "recall": 0.7598425196850394,
+          "f1-score": 0.75390625,
+          "support": 254
+        },
+        "ORG": {
+          "precision": 0.7387580299785867,
+          "recall": 0.8582089552238806,
+          "f1-score": 0.7940161104718068,
+          "support": 402
+        },
+        "PER": {
+          "precision": 0.8366247755834829,
+          "recall": 0.8978805394990366,
+          "f1-score": 0.866171003717472,
+          "support": 1038
+        },
+        "WAR": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 1
+        },
+        "micro avg": {
+          "precision": 0.8036253776435045,
+          "recall": 0.8557640750670241,
+          "f1-score": 0.8288756167229291,
+          "support": 1865
+        },
+        "macro avg": {
+          "precision": 0.6558811543881838,
+          "recall": 0.6362778860238764,
+          "f1-score": 0.6415595470076415,
+          "support": 1865
+        },
+        "weighted avg": {
+          "precision": 0.8045172835855962,
+          "recall": 0.8557640750670241,
+          "f1-score": 0.8280998447022616,
+          "support": 1865
+        }
+      },
+      "peak_gpu_memory_mb": 1970.51,
+      "total_epoch_elapsed_seconds": 740.01,
+      "best_checkpoint": "/home/fangx/bac_gnn_crf_research/experiments/NER_01_bert_crf_v1_1/epoch_04.pt",
+      "best_checkpoint_sha256": "024cba777724713a2cd9714e6ec1386f857a517015ef84699af2d1c8b41d25e0",
+      "source_report": "/home/fangx/bac_gnn_crf_research/experiments/NER_01_bert_crf_v1_1/final_summary.json",
+      "source_report_sha256": "5fc2d0d7a51d7f6f8c0c29a184d2d5de2410f97dafed59916bee47a1e2aca7b5",
+      "test_set_used": false
+    },
+    "NER-02": {
+      "model": "BAC-CRF",
+      "execution_status": "COMPLETED",
+      "completed_epochs": 7,
+      "global_step": 1337,
+      "best_epoch": 4,
+      "early_stopped": true,
+      "precision": 0.8560490045941807,
+      "recall": 0.8991957104557641,
+      "micro_f1": 0.8770920502092049,
+      "macro_f1": 0.6877991420444282,
+      "weighted_f1": 0.876980000385045,
+      "dev_loss": 0.14020755926968928,
+      "invalid_bio_transitions": 0,
+      "gold_entity_support": {
+        "PER": 1038,
+        "JOB": 143,
+        "ORG": 402,
+        "LOC": 254,
+        "BOO": 27,
+        "WAR": 1
+      },
+      "classification_report": {
+        "BOO": {
+          "precision": 0.782608695652174,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.72,
+          "support": 27
+        },
+        "JOB": {
+          "precision": 0.8692307692307693,
+          "recall": 0.7902097902097902,
+          "f1-score": 0.8278388278388279,
+          "support": 143
+        },
+        "LOC": {
+          "precision": 0.8387096774193549,
+          "recall": 0.8188976377952756,
+          "f1-score": 0.8286852589641434,
+          "support": 254
+        },
+        "ORG": {
+          "precision": 0.7634854771784232,
+          "recall": 0.9154228855721394,
+          "f1-score": 0.832579185520362,
+          "support": 402
+        },
+        "PER": {
+          "precision": 0.9014869888475836,
+          "recall": 0.9344894026974951,
+          "f1-score": 0.9176915799432356,
+          "support": 1038
+        },
+        "WAR": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 1
+        },
+        "micro avg": {
+          "precision": 0.8560490045941807,
+          "recall": 0.8991957104557641,
+          "f1-score": 0.8770920502092049,
+          "support": 1865
+        },
+        "macro avg": {
+          "precision": 0.6925869347213842,
+          "recall": 0.6876143971568944,
+          "f1-score": 0.6877991420444282,
+          "support": 1865
+        },
+        "weighted avg": {
+          "precision": 0.858513323912409,
+          "recall": 0.8991957104557641,
+          "f1-score": 0.876980000385045,
+          "support": 1865
+        }
+      },
+      "peak_gpu_memory_mb": 2216.45,
+      "total_epoch_elapsed_seconds": 804.78,
+      "best_checkpoint": "/home/fangx/bac_gnn_crf_research/experiments/NER_02_bac_crf_v1_0/epoch_04.pt",
+      "best_checkpoint_sha256": "2b3c0dcdb1d3e22044bdc208c688591c3ed54c4aea9f9f3526a53da4c65ca1fa",
+      "source_report": "/home/fangx/bac_gnn_crf_research/experiments/NER_02_bac_crf_v1_0/final_summary.json",
+      "source_report_sha256": "d30f87bbd7676e58dd0b764b07d234fd14da4df8312f99fadc69133ad6f0399a",
+      "test_set_used": false
+    }
+  },
+  "delta_percentage_points": {
+    "precision": 5.242362695067615,
+    "recall": 4.343163538873995,
+    "micro_f1": 4.82164334862758,
+    "macro_f1": 4.623959503678665,
+    "weighted_f1": 4.888015568278337
+  },
+  "relative_micro_f1_improvement_percent": 5.817089140214549,
+  "entity_comparison": {
+    "PER": {
+      "support": 1038,
+      "bert_crf_f1": 0.866171003717472,
+      "bac_crf_f1": 0.9176915799432356,
+      "delta_percentage_points": 5.152057622576356
+    },
+    "LOC": {
+      "support": 254,
+      "bert_crf_f1": 0.75390625,
+      "bac_crf_f1": 0.8286852589641434,
+      "delta_percentage_points": 7.477900896414336
+    },
+    "ORG": {
+      "support": 402,
+      "bert_crf_f1": 0.7940161104718068,
+      "bac_crf_f1": 0.832579185520362,
+      "delta_percentage_points": 3.8563075048555273
+    },
+    "JOB": {
+      "support": 143,
+      "bert_crf_f1": 0.8265682656826567,
+      "bac_crf_f1": 0.8278388278388279,
+      "delta_percentage_points": 0.12705621561711622
+    },
+    "BOO": {
+      "support": 27,
+      "bert_crf_f1": 0.6086956521739131,
+      "bac_crf_f1": 0.72,
+      "delta_percentage_points": 11.130434782608688
+    },
+    "WAR": {
+      "support": 1,
+      "bert_crf_f1": 0.0,
+      "bac_crf_f1": 0.0,
+      "delta_percentage_points": 0.0
+    }
+  },
+  "checkpoint_archive": {
+    "source": "/home/fangx/bac_gnn_crf_research/experiments/NER_01_bert_crf_v1_1/pending_epoch_01.pt",
+    "destination": "/home/fangx/bac_gnn_crf_research/experiments/checkpoint_archive/NER_01_bert_crf_v1_1/pending_epoch_01.pt",
+    "sha256": "5213fbb392ec134ca1f6ae2609b02928758308dc418e3f789e7d725722f7ab97",
+    "size_bytes": 1222877210,
+    "original_status": "TRAINED_PENDING_EVALUATION",
+    "formal_status": "RECOVERED_EVALUATED",
+    "state_equivalence": "PASS",
+    "equivalence_basis": "ALG-06.5.8专项验收",
+    "deleted": false
+  },
+  "limitations": [
+    "Single random seed",
+    "Development set results only",
+    "Independent test evaluation not performed",
+    "WAR has only one development entity",
+    "Encoder and tokenizer differences are not isolated",
+    "GNN contribution has not yet been evaluated"
+  ]
+}

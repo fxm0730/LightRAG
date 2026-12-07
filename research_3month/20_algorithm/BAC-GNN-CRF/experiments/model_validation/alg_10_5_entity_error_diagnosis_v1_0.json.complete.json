@@ -1,0 +1,9 @@
+{
+  "schema": "NER04_COMPLETE_V1",
+  "artifact": "alg_10_5_entity_error_diagnosis_v1_0.json",
+  "artifact_type": "json",
+  "size_bytes": 34043,
+  "sha256": "1341a0b70b597aab6f0fa4e7f43d320222e6407aab29c8183602f782047ae77e",
+  "complete": true,
+  "metadata": {}
+}

@@ -1,0 +1,7 @@
+{
+  "candidate_pairs": 58,
+  "unique_one_to_one_pairs": 14,
+  "conflicts": 22,
+  "review_file": "results/final_delivery/reports/jilin_v6_relation_mapping_review.csv",
+  "conflict_file": "results/final_delivery/reports/jilin_v6_relation_mapping_conflicts.csv"
+}

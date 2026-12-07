@@ -1,0 +1,54 @@
+{
+  "task": "ALG-07.5.1",
+  "version": "1.0",
+  "cpu_tests_passed": 14,
+  "gpu_tests_passed": 14,
+  "real_graph_smoke_test": "PASS",
+  "real_samples": [
+    "CCLUE-NER-00856",
+    "CCLUE-NER-00013"
+  ],
+  "bac_feature_shape": [
+    2,
+    126,
+    768
+  ],
+  "gat_feature_shape": [
+    2,
+    126,
+    128
+  ],
+  "gat_parameters": 280320,
+  "smoke_test_loss": 0.007560438010841608,
+  "gradient_absolute_sum": 12.217054298933363,
+  "peak_gpu_memory_mb": 462.65,
+  "bac_dim": 768,
+  "external_word_dim": 200,
+  "graph_dim": 128,
+  "gat_layers": 2,
+  "attention_heads": 4,
+  "lexical_mode": "contextual",
+  "external_word_interface_tested": true,
+  "real_external_embeddings_integrated": false,
+  "real_chapter_nodes_enabled": false,
+  "encoder_model": "Jihuai/bert-ancient-chinese",
+  "encoder_revision": "1eb4c2023b541119a81c39be9151ca292f836492",
+  "module_sha256": "862df2df17037e959495d7cdee4cfdc6136faedc894e39e33b20f5e4f300a95c",
+  "torch_version": "2.5.1+cu121",
+  "pyg_version": "2.6.1",
+  "protected_input_sha256": {
+    "datasets/derived/cclue_sentence_graph_experimental_v1_0/train_graphs.jsonl": "4b9d883bd55ce0bebf5a066f1452c6a1476fd10213aee7dfd65c83f0cd113c01",
+    "datasets/derived/cclue_sentence_graph_experimental_v1_0/graph_build_summary.json": "057b5d803ae06acae714493ae37897cb305f11dc2ec6f46c2ddd92da2ddc51e0",
+    "datasets/derived/cclue_ner_bac_aligned_v1_0/train.jsonl": "0ff049b9fc46711a57b33b784947f6de9f39579ccf7af73ffd46e6bb3094a169",
+    "src/bac_gnn_batch_v1_0.py": "c1be5328d256ec453144be3f7e16f4c53e48d56a624f83d3ddc4a6bceff6d243",
+    "src/bac_gnn_graph_v1_0.py": "32c332e18c3e4c71c6231fff2b2743b26765577010f410203c58c6b815b92ffc",
+    "src/bac_gnn_lexicon_v1_0.py": "d1bd803cbf9db911b9031d57741f82b5b3948329744f73f9d4ad3ef17b74b38d",
+    "src/bac_crf_model.py": "77bac2f048348dbf9dc5eeb830f80171eb7844da7b0a4527966f7414285f3039",
+    "src/bert_crf_baseline.py": "04a4cfdc292d0b53df57c4596b62ac173e681ec914739a8fb82f2c38db0882dc"
+  },
+  "optimizer_updates": 0,
+  "training_performed": false,
+  "dev_set_used": false,
+  "test_set_used": false,
+  "validation": "PASS"
+}

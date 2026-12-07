@@ -1,0 +1,32 @@
+{
+  "任务": "V74-VAL-04",
+  "执行终端": 1,
+  "候选审核数量": 10,
+  "OCR摘录匹配数量": 10,
+  "候选审核结论分布": {
+    "待修订": 4,
+    "待补充核验": 3,
+    "待确认": 2,
+    "待拆分审核": 1
+  },
+  "下一批样本数量": 10,
+  "下一批缺失文件次数": 0,
+  "人工审核完成数量": 0,
+  "批准修改数量": 0,
+  "正式知识图谱修改": false,
+  "原始人工复核表修改": false,
+  "输入文件SHA256": {
+    "results/audit_v74_military/run11_5_6_4_2_semantic_review/V74_100条样本人工复核表.csv": "82fec8a3bac0a8ca5425663c7cd7be6e386191ddecfb3cad49d05dcdfcb642a8",
+    "/mnt/d/xiangmu/东北民族古代方志知识图谱/1.项目资料/吉林通志/OCR自动化处理/text/0018_p0101.txt": "56105f65937afc9b08f4f9cce0326ebdc7d9103aa756b600e023930990362b27",
+    "/mnt/d/xiangmu/东北民族古代方志知识图谱/1.项目资料/吉林通志/OCR自动化处理/text/0018_p0363.txt": "7d8de1d38aeb09f6eb1938cd1650cffcbcf244b2c00035e5a74e5eb50980d728",
+    "/mnt/d/xiangmu/东北民族古代方志知识图谱/1.项目资料/吉林通志/OCR自动化处理/text/0018_p0356.txt": "3d6365fd19607fc4616023c99f52931f6045ee475e3ec58df76c72aebd443e8a",
+    "/mnt/d/xiangmu/东北民族古代方志知识图谱/1.项目资料/吉林通志/OCR自动化处理/text/0018_p0108.txt": "324b73f7451e4232d3b0949219faafca7f76b32b55210587ee47880909ba5af3",
+    "/mnt/d/xiangmu/东北民族古代方志知识图谱/1.项目资料/吉林通志/OCR自动化处理/text/0018_p0234.txt": "5bc4b9eda5456b57b87a1eb3f99093dbd12d8cbe248ebe8a99f8c71d3449c9a3",
+    "/mnt/d/xiangmu/东北民族古代方志知识图谱/1.项目资料/吉林通志/OCR自动化处理/text/0018_p0142.txt": "71c6ad708624db5b7c823afc25a9e4feed84ace8715e357f1672149f9e4cbc04",
+    "/mnt/d/xiangmu/东北民族古代方志知识图谱/1.项目资料/吉林通志/OCR自动化处理/text/0018_p0040.txt": "872e9152870eec89ac4d209d2b67d7d60ba764308f8c006b3fe44bcc1e1b4f20",
+    "/mnt/d/xiangmu/东北民族古代方志知识图谱/1.项目资料/吉林通志/OCR自动化处理/text/0018_p0195.txt": "d626831a26e6c3f2b6a21817d7284b6d599ca6cac8fe16e381fd56e785ebde23",
+    "/mnt/d/xiangmu/东北民族古代方志知识图谱/1.项目资料/吉林通志/OCR自动化处理/text/0018_p0409.txt": "04625a843b31b4fe4aac613774e35f5f0c2053cfb8aad6bde9d9c6d89346f919",
+    "/mnt/d/xiangmu/东北民族古代方志知识图谱/1.项目资料/吉林通志/OCR自动化处理/text/0018_p0206.txt": "8c74b889d559a914f881589e67c20333becdb69fd14727ff1c9caf4dde650259"
+  },
+  "状态": "候选审核意见待人工确认"
+}

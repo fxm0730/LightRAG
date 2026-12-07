@@ -1,0 +1,354 @@
+[
+  {
+    "english_type": "ADMINISTRATIVELY_WITHIN",
+    "chinese_variants": [
+      {
+        "name": "行政隶属",
+        "count": 236
+      },
+      {
+        "name": "行政隸屬",
+        "count": 11
+      }
+    ],
+    "total_count": 247,
+    "canonical_chinese": null,
+    "review_status": "待语义确认"
+  },
+  {
+    "english_type": "AFFILIATED_WITH",
+    "chinese_variants": [
+      {
+        "name": "组织隶属",
+        "count": 392
+      },
+      {
+        "name": "組織隸屬",
+        "count": 10
+      }
+    ],
+    "total_count": 402,
+    "canonical_chinese": null,
+    "review_status": "待语义确认"
+  },
+  {
+    "english_type": "APPLIES_DURING",
+    "chinese_variants": [
+      {
+        "name": "适用时期",
+        "count": 120
+      },
+      {
+        "name": "適用時期",
+        "count": 4
+      }
+    ],
+    "total_count": 124,
+    "canonical_chinese": null,
+    "review_status": "待语义确认"
+  },
+  {
+    "english_type": "ASSOCIATED_WITH_CALENDAR",
+    "chinese_variants": [
+      {
+        "name": "关联节令",
+        "count": 18
+      },
+      {
+        "name": "關聯節令",
+        "count": 1
+      }
+    ],
+    "total_count": 19,
+    "canonical_chinese": null,
+    "review_status": "待语义确认"
+  },
+  {
+    "english_type": "CONCERNS_GROUP",
+    "chinese_variants": [
+      {
+        "name": "记载涉及人群",
+        "count": 72
+      },
+      {
+        "name": "記載涉及人群",
+        "count": 4
+      }
+    ],
+    "total_count": 76,
+    "canonical_chinese": null,
+    "review_status": "待语义确认"
+  },
+  {
+    "english_type": "CREATES_WORK",
+    "chinese_variants": [
+      {
+        "name": "编撰或创作",
+        "count": 74
+      },
+      {
+        "name": "編撰或創作",
+        "count": 1
+      }
+    ],
+    "total_count": 75,
+    "canonical_chinese": null,
+    "review_status": "待语义确认"
+  },
+  {
+    "english_type": "CUSTOM_PRACTICED_IN",
+    "chinese_variants": [
+      {
+        "name": "习俗适用地域",
+        "count": 89
+      },
+      {
+        "name": "習俗適用地域",
+        "count": 2
+      }
+    ],
+    "total_count": 91,
+    "canonical_chinese": null,
+    "review_status": "待语义确认"
+  },
+  {
+    "english_type": "DESCRIBES",
+    "chinese_variants": [
+      {
+        "name": "记述对象",
+        "count": 448
+      },
+      {
+        "name": "記述對象",
+        "count": 7
+      }
+    ],
+    "total_count": 455,
+    "canonical_chinese": null,
+    "review_status": "待语义确认"
+  },
+  {
+    "english_type": "DISTRIBUTED_IN",
+    "chinese_variants": [
+      {
+        "name": "分布于",
+        "count": 394
+      },
+      {
+        "name": "分布於",
+        "count": 1
+      }
+    ],
+    "total_count": 395,
+    "canonical_chinese": null,
+    "review_status": "待语义确认"
+  },
+  {
+    "english_type": "FROM_DOCUMENT",
+    "chinese_variants": [
+      {
+        "name": "出自文献",
+        "count": 152
+      },
+      {
+        "name": "出自文獻",
+        "count": 3
+      }
+    ],
+    "total_count": 155,
+    "canonical_chinese": null,
+    "review_status": "待语义确认"
+  },
+  {
+    "english_type": "HAS_APPLICABLE_TIME",
+    "chinese_variants": [
+      {
+        "name": "记载适用时间",
+        "count": 75
+      },
+      {
+        "name": "記載適用時間",
+        "count": 2
+      }
+    ],
+    "total_count": 77,
+    "canonical_chinese": null,
+    "review_status": "待语义确认"
+  },
+  {
+    "english_type": "HAS_COMPONENT_ACTIVITY",
+    "chinese_variants": [
+      {
+        "name": "包含环节",
+        "count": 80
+      },
+      {
+        "name": "包含環節",
+        "count": 1
+      }
+    ],
+    "total_count": 81,
+    "canonical_chinese": null,
+    "review_status": "待语义确认"
+  },
+  {
+    "english_type": "HAS_ETHNIC_AFFILIATION",
+    "chinese_variants": [
+      {
+        "name": "族群归属",
+        "count": 125
+      },
+      {
+        "name": "族群歸屬",
+        "count": 1
+      }
+    ],
+    "total_count": 126,
+    "canonical_chinese": null,
+    "review_status": "待语义确认"
+  },
+  {
+    "english_type": "HAS_NATIVE_PLACE",
+    "chinese_variants": [
+      {
+        "name": "籍贯为",
+        "count": 19
+      },
+      {
+        "name": "籍貫為",
+        "count": 3
+      }
+    ],
+    "total_count": 22,
+    "canonical_chinese": null,
+    "review_status": "待语义确认"
+  },
+  {
+    "english_type": "HAS_PARENT",
+    "chinese_variants": [
+      {
+        "name": "父母为",
+        "count": 86
+      },
+      {
+        "name": "父母為",
+        "count": 9
+      }
+    ],
+    "total_count": 95,
+    "canonical_chinese": null,
+    "review_status": "待语义确认"
+  },
+  {
+    "english_type": "HOLDS_OFFICE",
+    "chinese_variants": [
+      {
+        "name": "担任职官",
+        "count": 566
+      },
+      {
+        "name": "擔任職官",
+        "count": 38
+      }
+    ],
+    "total_count": 604,
+    "canonical_chinese": null,
+    "review_status": "待语义确认"
+  },
+  {
+    "english_type": "LOCATED_IN",
+    "chinese_variants": [
+      {
+        "name": "位于",
+        "count": 656
+      },
+      {
+        "name": "位於",
+        "count": 10
+      }
+    ],
+    "total_count": 666,
+    "canonical_chinese": null,
+    "review_status": "待语义确认"
+  },
+  {
+    "english_type": "OCCURS_AT",
+    "chinese_variants": [
+      {
+        "name": "发生地点",
+        "count": 384
+      },
+      {
+        "name": "發生地點",
+        "count": 7
+      }
+    ],
+    "total_count": 391,
+    "canonical_chinese": null,
+    "review_status": "待语义确认"
+  },
+  {
+    "english_type": "OCCURS_DURING",
+    "chinese_variants": [
+      {
+        "name": "发生时间",
+        "count": 444
+      },
+      {
+        "name": "發生時間",
+        "count": 20
+      }
+    ],
+    "total_count": 464,
+    "canonical_chinese": null,
+    "review_status": "待语义确认"
+  },
+  {
+    "english_type": "PARTICIPATES_IN",
+    "chinese_variants": [
+      {
+        "name": "参与",
+        "count": 1310
+      },
+      {
+        "name": "參與",
+        "count": 42
+      }
+    ],
+    "total_count": 1352,
+    "canonical_chinese": null,
+    "review_status": "待语义确认"
+  },
+  {
+    "english_type": "PRODUCES",
+    "chinese_variants": [
+      {
+        "name": "出产",
+        "count": 38
+      },
+      {
+        "name": "出產",
+        "count": 2
+      }
+    ],
+    "total_count": 40,
+    "canonical_chinese": null,
+    "review_status": "待语义确认"
+  },
+  {
+    "english_type": "RECORDED_IN",
+    "chinese_variants": [
+      {
+        "name": "记载于",
+        "count": 681
+      },
+      {
+        "name": "記載於",
+        "count": 21
+      }
+    ],
+    "total_count": 702,
+    "canonical_chinese": null,
+    "review_status": "待语义确认"
+  }
+]

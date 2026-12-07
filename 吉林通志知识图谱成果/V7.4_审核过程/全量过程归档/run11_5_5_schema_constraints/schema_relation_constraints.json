@@ -1,0 +1,810 @@
+{
+  "version": "V7.4-run11.5.5-draft",
+  "status": "pending_semantic_review",
+  "source_schema": "/mnt/d/xiangmu/东北民族古代方志知识图谱/5.Schema设计/古代方志文献知识图谱_Schema.xlsx",
+  "source_sha256": "d46922eb92088852aa7ce0d9e1525a60f23fc15d99ed2901d0ea0e058e2a0f38",
+  "entity_types": {
+    "人物": "Person",
+    "族群": "EthnicGroup",
+    "社会群体": "SocialGroup",
+    "组织机构": "Organization",
+    "地点": "Place",
+    "时间": "TimeEntity",
+    "节令": "CalendarFestival",
+    "历史事件": "HistoricalEvent",
+    "文化习俗": "CulturalPractice",
+    "制度": "InstitutionalSystem",
+    "职官": "OfficialPosition",
+    "信仰对象": "BeliefEntity",
+    "物质对象": "PhysicalThing",
+    "文献与作品": "Document",
+    "文献记载": "TextualRecord"
+  },
+  "relation_count": 35,
+  "relations": {
+    "HAS_ETHNIC_AFFILIATION": {
+      "relation_name_zh": "族群归属",
+      "schema_direction": "人物／社会群体 → 族群",
+      "definition": "文献明确记述的族属。",
+      "allowed_type_pairs": [
+        [
+          "人物",
+          "族群"
+        ],
+        [
+          "社会群体",
+          "族群"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "AFFILIATED_WITH": {
+      "relation_name_zh": "组织隶属",
+      "schema_direction": "人物／组织机构 → 组织机构",
+      "definition": "成员归属或上下级组织关系。",
+      "allowed_type_pairs": [
+        [
+          "人物",
+          "组织机构"
+        ],
+        [
+          "组织机构",
+          "组织机构"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "HOLDS_OFFICE": {
+      "relation_name_zh": "担任职官",
+      "schema_direction": "人物 → 制度与职官",
+      "definition": "人物担任某项官职。",
+      "allowed_type_pairs": [
+        [
+          "人物",
+          "制度"
+        ],
+        [
+          "人物",
+          "职官"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "HAS_NATIVE_PLACE": {
+      "relation_name_zh": "籍贯为",
+      "schema_direction": "人物 → 地点",
+      "definition": "人物的籍贯，不与出生地、居住地混同。",
+      "allowed_type_pairs": [
+        [
+          "人物",
+          "地点"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "HAS_PARENT": {
+      "relation_name_zh": "父母为",
+      "schema_direction": "人物 → 人物",
+      "definition": "子女指向父亲或母亲，具体身份随关系保存。",
+      "allowed_type_pairs": [
+        [
+          "人物",
+          "人物"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "HAS_SPOUSE": {
+      "relation_name_zh": "配偶为",
+      "schema_direction": "人物 → 人物",
+      "definition": "文献明确记述的婚姻关系。",
+      "allowed_type_pairs": [
+        [
+          "人物",
+          "人物"
+        ]
+      ],
+      "symmetric": true,
+      "requires_source_verification": true
+    },
+    "DISTRIBUTED_IN": {
+      "relation_name_zh": "分布于",
+      "schema_direction": "族群／社会群体 → 地点",
+      "definition": "某一时期的居住或分布地域。",
+      "allowed_type_pairs": [
+        [
+          "族群",
+          "地点"
+        ],
+        [
+          "社会群体",
+          "地点"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "ADMINISTRATIVELY_WITHIN": {
+      "relation_name_zh": "行政隶属",
+      "schema_direction": "地点 → 地点",
+      "definition": "历史行政区之间的隶属关系。",
+      "allowed_type_pairs": [
+        [
+          "地点",
+          "地点"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "LOCATED_IN": {
+      "relation_name_zh": "位于",
+      "schema_direction": "地点／组织机构／物质对象 → 地点",
+      "definition": "地理位置或所在地点。",
+      "allowed_type_pairs": [
+        [
+          "地点",
+          "地点"
+        ],
+        [
+          "物质对象",
+          "地点"
+        ],
+        [
+          "组织机构",
+          "地点"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "PARTICIPATES_IN": {
+      "relation_name_zh": "参与",
+      "schema_direction": "人物／族群／社会群体／组织机构 → 历史事件／文化习俗",
+      "definition": "实际参加某事件或文化实践。",
+      "allowed_type_pairs": [
+        [
+          "人物",
+          "历史事件"
+        ],
+        [
+          "人物",
+          "文化习俗"
+        ],
+        [
+          "族群",
+          "历史事件"
+        ],
+        [
+          "族群",
+          "文化习俗"
+        ],
+        [
+          "社会群体",
+          "历史事件"
+        ],
+        [
+          "社会群体",
+          "文化习俗"
+        ],
+        [
+          "组织机构",
+          "历史事件"
+        ],
+        [
+          "组织机构",
+          "文化习俗"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "OCCURS_AT": {
+      "relation_name_zh": "发生地点",
+      "schema_direction": "历史事件 → 地点",
+      "definition": "具体事件的发生地。",
+      "allowed_type_pairs": [
+        [
+          "历史事件",
+          "地点"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "OCCURS_DURING": {
+      "relation_name_zh": "发生时间",
+      "schema_direction": "历史事件 → 时间与节令",
+      "definition": "具体事件的发生时间。",
+      "allowed_type_pairs": [
+        [
+          "历史事件",
+          "时间"
+        ],
+        [
+          "历史事件",
+          "节令"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "PRACTICES_CUSTOM": {
+      "relation_name_zh": "实行习俗",
+      "schema_direction": "族群／社会群体／组织机构 → 文化习俗",
+      "definition": "文献记述某主体实行某种习俗。",
+      "allowed_type_pairs": [
+        [
+          "族群",
+          "文化习俗"
+        ],
+        [
+          "社会群体",
+          "文化习俗"
+        ],
+        [
+          "组织机构",
+          "文化习俗"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "CUSTOM_PRACTICED_IN": {
+      "relation_name_zh": "习俗适用地域",
+      "schema_direction": "文化习俗 → 地点",
+      "definition": "有正文依据的习俗流行或实行地域。",
+      "allowed_type_pairs": [
+        [
+          "文化习俗",
+          "地点"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "ASSOCIATED_WITH_CALENDAR": {
+      "relation_name_zh": "关联节令",
+      "schema_direction": "文化习俗 → 时间与节令",
+      "definition": "习俗与节日、日期或季节的联系。",
+      "allowed_type_pairs": [
+        [
+          "文化习俗",
+          "时间"
+        ],
+        [
+          "文化习俗",
+          "节令"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "APPLIES_DURING": {
+      "relation_name_zh": "适用时期",
+      "schema_direction": "文化习俗／制度与职官 → 时间与节令",
+      "definition": "某种做法、制度或官职所适用的历史时期。",
+      "allowed_type_pairs": [
+        [
+          "制度",
+          "时间"
+        ],
+        [
+          "制度",
+          "节令"
+        ],
+        [
+          "文化习俗",
+          "时间"
+        ],
+        [
+          "文化习俗",
+          "节令"
+        ],
+        [
+          "职官",
+          "时间"
+        ],
+        [
+          "职官",
+          "节令"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "FOLLOWS_INSTITUTION": {
+      "relation_name_zh": "遵循制度",
+      "schema_direction": "人物／社会群体／组织机构／文化习俗 → 制度与职官",
+      "definition": "明确遵循某种制度或规范。",
+      "allowed_type_pairs": [
+        [
+          "人物",
+          "制度"
+        ],
+        [
+          "人物",
+          "职官"
+        ],
+        [
+          "文化习俗",
+          "制度"
+        ],
+        [
+          "文化习俗",
+          "职官"
+        ],
+        [
+          "社会群体",
+          "制度"
+        ],
+        [
+          "社会群体",
+          "职官"
+        ],
+        [
+          "组织机构",
+          "制度"
+        ],
+        [
+          "组织机构",
+          "职官"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "USES_OBJECT": {
+      "relation_name_zh": "使用物品",
+      "schema_direction": "文化习俗／历史事件 → 物质对象",
+      "definition": "活动中实际使用的物品，保留用途等限定。",
+      "allowed_type_pairs": [
+        [
+          "历史事件",
+          "物质对象"
+        ],
+        [
+          "文化习俗",
+          "物质对象"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "WORSHIPS": {
+      "relation_name_zh": "祭祀对象",
+      "schema_direction": "文化习俗 → 信仰对象／人物／社会群体",
+      "definition": "活动祭祀或祈请的对象，祖先不自动归为神灵。",
+      "allowed_type_pairs": [
+        [
+          "文化习俗",
+          "人物"
+        ],
+        [
+          "文化习俗",
+          "信仰对象"
+        ],
+        [
+          "文化习俗",
+          "社会群体"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "INVOLVES_WORK": {
+      "relation_name_zh": "涉及作品",
+      "schema_direction": "文化习俗 → 文献与作品",
+      "definition": "活动中唱诵、讲述、引用或使用的作品。",
+      "allowed_type_pairs": [
+        [
+          "文化习俗",
+          "文献与作品"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "PRODUCES": {
+      "relation_name_zh": "出产",
+      "schema_direction": "地点 → 物质对象",
+      "definition": "文献明确记述的地方物产。",
+      "allowed_type_pairs": [
+        [
+          "地点",
+          "物质对象"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "MADE_OF": {
+      "relation_name_zh": "由材料制成",
+      "schema_direction": "物质对象 → 物质对象",
+      "definition": "器物与其制作材料之间的关系。",
+      "allowed_type_pairs": [
+        [
+          "物质对象",
+          "物质对象"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "HAS_COMPONENT_ACTIVITY": {
+      "relation_name_zh": "包含环节",
+      "schema_direction": "文化习俗 → 文化习俗；历史事件 → 历史事件",
+      "definition": "活动或事件的组成关系，不表示实体类型的子类关系。",
+      "allowed_type_pairs": [
+        [
+          "历史事件",
+          "历史事件"
+        ],
+        [
+          "文化习俗",
+          "文化习俗"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "ETHNIC_ORIGIN_CLAIM": {
+      "relation_name_zh": "族群源出",
+      "schema_direction": "族群 → 族群／社会群体／地点",
+      "definition": "文献提出的族群源流说法，保留其记述性质与出处。",
+      "allowed_type_pairs": [
+        [
+          "族群",
+          "地点"
+        ],
+        [
+          "族群",
+          "族群"
+        ],
+        [
+          "族群",
+          "社会群体"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "CREATES_WORK": {
+      "relation_name_zh": "编撰或创作",
+      "schema_direction": "人物／组织机构 → 文献与作品",
+      "definition": "编纂、撰写或创作关系，具体职责随关系保存。",
+      "allowed_type_pairs": [
+        [
+          "人物",
+          "文献与作品"
+        ],
+        [
+          "组织机构",
+          "文献与作品"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "CITES": {
+      "relation_name_zh": "引用",
+      "schema_direction": "文献与作品 → 文献与作品",
+      "definition": "一部文献明确引用另一文献或作品。",
+      "allowed_type_pairs": [
+        [
+          "文献与作品",
+          "文献与作品"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "EXCERPTED_IN": {
+      "relation_name_zh": "摘录见于",
+      "schema_direction": "文献与作品 → 文献与作品",
+      "definition": "原文献的部分内容被收入另一文献或汇编。",
+      "allowed_type_pairs": [
+        [
+          "文献与作品",
+          "文献与作品"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "EDITION_OF": {
+      "relation_name_zh": "版本属于",
+      "schema_direction": "文献与作品 → 文献与作品",
+      "definition": "具体版本指向其所属作品，须有书目依据。",
+      "allowed_type_pairs": [
+        [
+          "文献与作品",
+          "文献与作品"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "RECORDED_IN": {
+      "relation_name_zh": "记载于",
+      "schema_direction": "被记述的实体 → 文献与作品",
+      "definition": "表示文献记述了该对象，不直接证明相关说法成立。",
+      "allowed_type_pairs": [
+        [
+          "人物",
+          "文献与作品"
+        ],
+        [
+          "信仰对象",
+          "文献与作品"
+        ],
+        [
+          "制度",
+          "文献与作品"
+        ],
+        [
+          "历史事件",
+          "文献与作品"
+        ],
+        [
+          "地点",
+          "文献与作品"
+        ],
+        [
+          "文化习俗",
+          "文献与作品"
+        ],
+        [
+          "文献与作品",
+          "文献与作品"
+        ],
+        [
+          "文献记载",
+          "文献与作品"
+        ],
+        [
+          "族群",
+          "文献与作品"
+        ],
+        [
+          "时间",
+          "文献与作品"
+        ],
+        [
+          "物质对象",
+          "文献与作品"
+        ],
+        [
+          "社会群体",
+          "文献与作品"
+        ],
+        [
+          "组织机构",
+          "文献与作品"
+        ],
+        [
+          "职官",
+          "文献与作品"
+        ],
+        [
+          "节令",
+          "文献与作品"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "FROM_DOCUMENT": {
+      "relation_name_zh": "出自文献",
+      "schema_direction": "文献记载 → 文献与作品",
+      "definition": "指明该条记载的直接来源及版本。",
+      "allowed_type_pairs": [
+        [
+          "文献记载",
+          "文献与作品"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "DESCRIBES": {
+      "relation_name_zh": "记述对象",
+      "schema_direction": "文献记载 → 所述实体",
+      "definition": "指明该条记载具体描述的对象。",
+      "allowed_type_pairs": [
+        [
+          "文献记载",
+          "人物"
+        ],
+        [
+          "文献记载",
+          "信仰对象"
+        ],
+        [
+          "文献记载",
+          "制度"
+        ],
+        [
+          "文献记载",
+          "历史事件"
+        ],
+        [
+          "文献记载",
+          "地点"
+        ],
+        [
+          "文献记载",
+          "文化习俗"
+        ],
+        [
+          "文献记载",
+          "文献与作品"
+        ],
+        [
+          "文献记载",
+          "文献记载"
+        ],
+        [
+          "文献记载",
+          "族群"
+        ],
+        [
+          "文献记载",
+          "时间"
+        ],
+        [
+          "文献记载",
+          "物质对象"
+        ],
+        [
+          "文献记载",
+          "社会群体"
+        ],
+        [
+          "文献记载",
+          "组织机构"
+        ],
+        [
+          "文献记载",
+          "职官"
+        ],
+        [
+          "文献记载",
+          "节令"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "HAS_SOURCE_REGION": {
+      "relation_name_zh": "来源地域",
+      "schema_direction": "文献记载 → 地点",
+      "definition": "文献题名或编排提供的来源地域背景。",
+      "allowed_type_pairs": [
+        [
+          "文献记载",
+          "地点"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "HAS_APPLICABLE_PLACE": {
+      "relation_name_zh": "记载适用地域",
+      "schema_direction": "文献记载 → 地点",
+      "definition": "原文明确支持的适用地域，与来源地域分开。",
+      "allowed_type_pairs": [
+        [
+          "文献记载",
+          "地点"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "HAS_APPLICABLE_TIME": {
+      "relation_name_zh": "记载适用时间",
+      "schema_direction": "文献记载 → 时间与节令",
+      "definition": "该条内容适用或描述的时间，不以版本年份代替。",
+      "allowed_type_pairs": [
+        [
+          "文献记载",
+          "时间"
+        ],
+        [
+          "文献记载",
+          "节令"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    },
+    "CONCERNS_GROUP": {
+      "relation_name_zh": "记载涉及人群",
+      "schema_direction": "文献记载 → 族群／社会群体",
+      "definition": "限定该条描述所针对的人群，不自动表示实际参与。",
+      "allowed_type_pairs": [
+        [
+          "文献记载",
+          "族群"
+        ],
+        [
+          "文献记载",
+          "社会群体"
+        ]
+      ],
+      "symmetric": false,
+      "requires_source_verification": true
+    }
+  },
+  "differences_from_old_rules": [
+    {
+      "relation_code": "FOLLOWS_INSTITUTION",
+      "added_pairs": [
+        [
+          "人物",
+          "职官"
+        ],
+        [
+          "文化习俗",
+          "职官"
+        ],
+        [
+          "社会群体",
+          "职官"
+        ],
+        [
+          "组织机构",
+          "职官"
+        ]
+      ],
+      "removed_pairs": []
+    },
+    {
+      "relation_code": "HAS_COMPONENT_ACTIVITY",
+      "added_pairs": [],
+      "removed_pairs": [
+        [
+          "历史事件",
+          "文化习俗"
+        ],
+        [
+          "文化习俗",
+          "历史事件"
+        ]
+      ]
+    },
+    {
+      "relation_code": "HOLDS_OFFICE",
+      "added_pairs": [
+        [
+          "人物",
+          "制度"
+        ]
+      ],
+      "removed_pairs": []
+    }
+  ],
+  "undefined_relation_codes": [
+    "APPLIES_TO",
+    "DIFFERENT_FROM"
+  ],
+  "unit_tests": {
+    "total": 15,
+    "passed": 15
+  },
+  "constraints": [
+    "无向边的端点排列不代表语义方向",
+    "类型匹配仅表示结构兼容",
+    "不得自动确认历史事实",
+    "不得自动反转或删除原始关系",
+    "多关系代码须分别核验",
+    "必须保留原文证据",
+    "争议内容须保留主张性质"
+  ]
+}

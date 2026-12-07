@@ -1,0 +1,38 @@
+{
+  "task": "ALG-07.2.4",
+  "execution_status": "COMPLETED",
+  "chapter_knowledge_validation": "PENDING",
+  "sample_count": 1710,
+  "train_samples": 1521,
+  "dev_samples": 189,
+  "policy_statistics": {
+    "PENDING_SOURCE_VERIFICATION": 1575,
+    "CROSS_CHAPTER_DISABLED": 3,
+    "RISK_GROUP_PENDING_VERIFICATION": 132
+  },
+  "chapter_nodes_enabled": 0,
+  "quarantine_source_lines": [
+    146,
+    1441
+  ],
+  "cross_chapter_samples": {
+    "CCLUE-NER-01542": {
+      "source_line": 1542,
+      "character_offset": 35,
+      "source_group": "CHAPTER-0027"
+    },
+    "CCLUE-NER-01605": {
+      "source_line": 1605,
+      "character_offset": 67,
+      "source_group": "CHAPTER-0029"
+    },
+    "CCLUE-NER-01659": {
+      "source_line": 1659,
+      "character_offset": 65,
+      "source_group": "CHAPTER-0030"
+    }
+  },
+  "protected_files_verified": true,
+  "test_set_used": false,
+  "policy_sha256": "cab47eb99f1fc762013d0d37db0a7ce1153b2b9f42242d4e8d08c761a574ec93"
+}

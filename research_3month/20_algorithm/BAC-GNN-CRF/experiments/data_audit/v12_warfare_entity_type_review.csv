@@ -1,0 +1,8 @@
+﻿实体名称,原始实体类型,候选Schema类型,候选历史角色,来源数量,来源定位,相关三元组,政治实体身份核验,是否纳入V1.2,审核依据
+中山,ORG,PoliticalEntity,原文列举的候选攻击方,2,test_data.json:287;train_data.json:1774,中山—作战—秦;秦—作战—中山,待人工确认,待定,
+宋,ORG,PoliticalEntity,原文列举的候选攻击方,2,dev_data.json:51;train_data.json:980,宋—作战—秦;秦—作战—宋,待人工确认,待定,
+秦,ORG,PoliticalEntity,候选被攻击方,12,dev_data.json:191;dev_data.json:51;dev_data.json:717;dev_data.json:732;dev_data.json:761;test_data.json:287;train_data.json:1055;train_data.json:1465;train_data.json:1522;train_data.json:1774;train_data.json:2568;train_data.json:980,中山—作战—秦;宋—作战—秦;秦—作战—中山;秦—作战—宋;秦—作战—赵;秦—作战—韩;秦—作战—魏;秦—作战—齐;赵—作战—秦;韩—作战—秦;魏—作战—秦;齐—作战—秦,待人工确认,待定,
+赵,ORG,PoliticalEntity,原文列举的候选攻击方,2,dev_data.json:732;train_data.json:2568,秦—作战—赵;赵—作战—秦,待人工确认,待定,
+韩,ORG,PoliticalEntity,原文列举的候选攻击方,2,dev_data.json:191;train_data.json:1465,秦—作战—韩;韩—作战—秦,待人工确认,待定,
+魏,ORG,PoliticalEntity,原文列举的候选攻击方,2,train_data.json:1055;train_data.json:1522,秦—作战—魏;魏—作战—秦,待人工确认,待定,
+齐,ORG,PoliticalEntity,原文列举的候选攻击方,2,dev_data.json:717;dev_data.json:761,秦—作战—齐;齐—作战—秦,待人工确认,待定,

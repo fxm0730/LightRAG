@@ -1,0 +1,29 @@
+{
+  "project": "吉林通志 OCR 页面重复检查",
+  "check_time": "2026-11-25T20:53:55.192112",
+  "total_txt_files": 413,
+  "candidate_pairs": 3,
+  "candidates": [
+    {
+      "page_number": 20,
+      "file_a": "0018_p0020.txt",
+      "file_b": "jilin_body-020.txt",
+      "sequence_similarity": 0.4848,
+      "content_similarity": 0.7222
+    },
+    {
+      "page_number": 21,
+      "file_a": "0018_p0021.txt",
+      "file_b": "jilin_body-021.txt",
+      "sequence_similarity": 0.9983,
+      "content_similarity": 0.9892
+    },
+    {
+      "page_number": 22,
+      "file_a": "0018_p0022.txt",
+      "file_b": "jilin_body-022.txt",
+      "sequence_similarity": 0.996,
+      "content_similarity": 0.981
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+﻿候选事件编号,候选事件名称,关联原始行号,引用关系数量,引用是否全部属于第一批,不属于第一批的行号,地点待核验,时间待核验,事件对象待核验,审核状态
+E01,武巴海等派遣噶尔珠奏报事件,1957、2466,2,True,,False,False,False,待人工核验
+E02,吉思哈、武巴海还至甯古塔事件,1955、1956,2,True,,False,False,True,待人工核验
+E03A,蒙阿圖征瓦爾喀事件,2305,1,True,,True,False,False,待人工核验
+E03B,武巴海、荆古尔岱征瓦爾喀事件,2307,1,True,,True,True,False,待人工核验
+E04,興京逃人追缉及入告事件,4438,1,True,,False,True,False,待人工核验
+E05,葉赫地行猎事件,5176,1,True,,False,False,True,待人工核验
+E06,征烏扎拉部及师还事件,5178、5185,2,True,,False,False,False,待人工核验
+E07,索瑣科来朝事件,5195,1,True,,True,False,True,待人工核验
+E08,迎接归降人口事件,5196,1,True,,True,False,False,待人工核验
+E09,蒙阿圖遣人奏报事件,1938,1,True,,False,True,False,待人工核验

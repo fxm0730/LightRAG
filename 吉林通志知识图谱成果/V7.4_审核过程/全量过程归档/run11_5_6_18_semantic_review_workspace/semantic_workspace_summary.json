@@ -1,0 +1,22 @@
+{
+  "任务编号": "run11.5.6.18",
+  "样本数量": 90,
+  "候选证据记录数量": 156,
+  "候选证据覆盖样本": 90,
+  "候选证据覆盖率": 1.0,
+  "新增OCR辅助意见样本": 14,
+  "审核优先级统计": {
+    "P1_重点审核": 60,
+    "P3_常规核验": 25,
+    "P2_补充证据": 5
+  },
+  "独立人工终审完成": 0,
+  "批准修改数量": 0,
+  "正式知识图谱修改": false,
+  "正式Schema修改": false,
+  "输入文件SHA256": {
+    "results/audit_v74_military/run11_5_6_15_remaining90_review/V74_剩余90条完整候选审核表.csv": "a10a1b208d9c14de7bca737eafe9697f08445f97b8c425b5a428c593bd497996",
+    "results/audit_v74_military/run11_5_6_16_batch_evidence_location/V74_剩余90条候选证据定位表.csv": "feb3a2eb4448ba6047b3195a36d0f4d2187dad2f16718b411a9aa4467d127699",
+    "results/audit_v74_military/run11_5_6_17_variant_evidence_recovery/V74_14条样本补充候选证据表.csv": "11dadf1dba807a73d2243e86250c5724f12785b8c39fa5b7f90bb4ff3fd53455"
+  }
+}

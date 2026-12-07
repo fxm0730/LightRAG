@@ -1,0 +1,159 @@
+{
+  "experiment_id": "NER-05",
+  "variant": "TENCENT_LIGHT_EXTERNAL_200D_ADAPTIVE_GATE",
+  "completed_epochs": 10,
+  "global_step": 1910,
+  "best_epoch": 7,
+  "best_dev": {
+    "loss": 0.20317158994421494,
+    "precision": 0.8603674540682414,
+    "recall": 0.8788203753351207,
+    "f1": 0.8694960212201591,
+    "samples": 189,
+    "tokens": 15820
+  },
+  "best_checkpoint": "/mnt/f/bac_gnn_crf_research/experiments/NER_05_matched_seed_20261204_v1_0/epoch_07.pt",
+  "history": [
+    {
+      "epoch": 1,
+      "global_step": 191,
+      "train_loss": 0.4651655805196432,
+      "dev": {
+        "loss": 0.1590577965891919,
+        "precision": 0.8677926616191031,
+        "recall": 0.7989276139410187,
+        "f1": 0.8319374651032942,
+        "samples": 189,
+        "tokens": 15820
+      },
+      "peak_gpu_memory_mb": 2235.27
+    },
+    {
+      "epoch": 2,
+      "global_step": 382,
+      "train_loss": 0.14316378037157135,
+      "dev": {
+        "loss": 0.1385551809511052,
+        "precision": 0.8663745892661555,
+        "recall": 0.8482573726541555,
+        "f1": 0.8572202655107016,
+        "samples": 189,
+        "tokens": 15820
+      },
+      "peak_gpu_memory_mb": 2235.27
+    },
+    {
+      "epoch": 3,
+      "global_step": 573,
+      "train_loss": 0.09231498848184803,
+      "dev": {
+        "loss": 0.15271309467995664,
+        "precision": 0.8604401502952228,
+        "recall": 0.8595174262734584,
+        "f1": 0.8599785407725321,
+        "samples": 189,
+        "tokens": 15820
+      },
+      "peak_gpu_memory_mb": 2235.27
+    },
+    {
+      "epoch": 4,
+      "global_step": 764,
+      "train_loss": 0.06171421067787594,
+      "dev": {
+        "loss": 0.1487801852027324,
+        "precision": 0.8429079816980173,
+        "recall": 0.8890080428954423,
+        "f1": 0.8653444676409185,
+        "samples": 189,
+        "tokens": 15820
+      },
+      "peak_gpu_memory_mb": 2235.26
+    },
+    {
+      "epoch": 5,
+      "global_step": 955,
+      "train_loss": 0.040669097490706865,
+      "dev": {
+        "loss": 0.16336873147339948,
+        "precision": 0.8562401263823065,
+        "recall": 0.8718498659517426,
+        "f1": 0.8639744952178534,
+        "samples": 189,
+        "tokens": 15820
+      },
+      "peak_gpu_memory_mb": 2235.27
+    },
+    {
+      "epoch": 6,
+      "global_step": 1146,
+      "train_loss": 0.02551316082860155,
+      "dev": {
+        "loss": 0.1870104021730676,
+        "precision": 0.8430262480699948,
+        "recall": 0.87828418230563,
+        "f1": 0.8602941176470588,
+        "samples": 189,
+        "tokens": 15820
+      },
+      "peak_gpu_memory_mb": 2235.27
+    },
+    {
+      "epoch": 7,
+      "global_step": 1337,
+      "train_loss": 0.0167718303544465,
+      "dev": {
+        "loss": 0.20317158994421494,
+        "precision": 0.8603674540682414,
+        "recall": 0.8788203753351207,
+        "f1": 0.8694960212201591,
+        "samples": 189,
+        "tokens": 15820
+      },
+      "peak_gpu_memory_mb": 2235.27
+    },
+    {
+      "epoch": 8,
+      "global_step": 1528,
+      "train_loss": 0.01051155436537661,
+      "dev": {
+        "loss": 0.24062635093814352,
+        "precision": 0.8457583547557841,
+        "recall": 0.8820375335120644,
+        "f1": 0.863517060367454,
+        "samples": 189,
+        "tokens": 15820
+      },
+      "peak_gpu_memory_mb": 2235.27
+    },
+    {
+      "epoch": 9,
+      "global_step": 1719,
+      "train_loss": 0.007323718403648059,
+      "dev": {
+        "loss": 0.25092050941795224,
+        "precision": 0.8465092402464066,
+        "recall": 0.8841823056300268,
+        "f1": 0.8649357461316549,
+        "samples": 189,
+        "tokens": 15820
+      },
+      "peak_gpu_memory_mb": 2235.27
+    },
+    {
+      "epoch": 10,
+      "global_step": 1910,
+      "train_loss": 0.005990760862449836,
+      "dev": {
+        "loss": 0.2594155071658823,
+        "precision": 0.8502066115702479,
+        "recall": 0.882573726541555,
+        "f1": 0.8660878716127335,
+        "samples": 189,
+        "tokens": 15820
+      },
+      "peak_gpu_memory_mb": 2235.27
+    }
+  ],
+  "test_set_used": false
+}

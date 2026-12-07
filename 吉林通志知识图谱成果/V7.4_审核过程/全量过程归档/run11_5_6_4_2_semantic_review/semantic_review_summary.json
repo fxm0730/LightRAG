@@ -1,0 +1,65 @@
+{
+  "version": "V7.4-run11.5.6.4.2.1",
+  "status": "pending_independent_manual_review",
+  "sample_count": 100,
+  "candidate_review_count": 100,
+  "independent_manual_review_count": 0,
+  "approved_modification_count": 0,
+  "candidate_label_counts": {
+    "存在实质问题": 58,
+    "证据支持": 31,
+    "需要补充": 5,
+    "证据不足": 2,
+    "待进一步核验": 4
+  },
+  "batch_counts": {
+    "第1批": {
+      "存在实质问题": 10,
+      "证据支持": 7,
+      "需要补充": 2,
+      "证据不足": 1
+    },
+    "第2批": {
+      "存在实质问题": 12,
+      "证据支持": 4,
+      "待进一步核验": 2,
+      "需要补充": 1,
+      "证据不足": 1
+    },
+    "第3批": {
+      "待进一步核验": 1,
+      "存在实质问题": 15,
+      "证据支持": 4
+    },
+    "第4批": {
+      "存在实质问题": 10,
+      "证据支持": 9,
+      "待进一步核验": 1
+    },
+    "第5批": {
+      "存在实质问题": 11,
+      "需要补充": 2,
+      "证据支持": 7
+    }
+  },
+  "schema_entity_count": 15,
+  "schema_relation_count": 35,
+  "historical_source_overlap_count": 2,
+  "input_sha256": {
+    "results/audit_v74_military/run11_5_6_4_1_source_evidence/V74_独立样本原文证据辅助审核表.csv": "25c16314e0f4459a699348431e0f902483def18000e141137c931061f1bc6909",
+    "/mnt/d/xiangmu/东北民族古代方志知识图谱/5.Schema设计/古代方志文献知识图谱_Schema.xlsx": "d46922eb92088852aa7ce0d9e1525a60f23fc15d99ed2901d0ea0e058e2a0f38"
+  },
+  "output_sha256": {
+    "V74_100条样本候选语义审核表.csv": "77de6c3e8b1ebffa30993833a3a3c306165da9958f766fd3077830aa5ed07b90",
+    "V74_100条样本人工复核表.csv": "82fec8a3bac0a8ca5425663c7cd7be6e386191ddecfb3cad49d05dcdfcb642a8"
+  },
+  "limitations": [
+    "AI候选标签不是独立人工真值",
+    "本步骤仅汇总此前候选审核记录",
+    "尚未逐条验收精确证据摘录",
+    "尚未完成原始扫描页核验",
+    "无向图端点排列不能证明语义方向",
+    "候选统计不能外推为全量图谱错误率",
+    "未计算正式实验指标"
+  ]
+}

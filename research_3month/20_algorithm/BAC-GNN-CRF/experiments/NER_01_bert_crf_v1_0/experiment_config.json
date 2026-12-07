@@ -1,0 +1,38 @@
+{
+  "config": {
+    "experiment_id": "NER-01",
+    "model": "BERT-CRF",
+    "seed": 20261203,
+    "epochs": 10,
+    "batch_size": 2,
+    "gradient_accumulation_steps": 4,
+    "encoder_lr": 2e-05,
+    "head_lr": 0.001,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "dropout": 0.1,
+    "max_grad_norm": 1.0,
+    "early_stopping_patience": 3,
+    "train_samples": 1521,
+    "dev_samples": 189,
+    "selection_metric": "dev_entity_micro_f1",
+    "initialization": "/mnt/d/bac_model_downloads/bert-base-chinese",
+    "test_set_used": false
+  },
+  "protected_sha256": {
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_bert_aligned_v1_0/train.jsonl": "90029cc155c8c9cf89b7b3b7fabaea612c6ac209a3208f20ff2e92512e051b4e",
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_bert_aligned_v1_0/dev.jsonl": "2a67e47f57de4bb4c60e262bc6d48ce3bd463402da1e0948b046de315f8c093c",
+    "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_bert_aligned_v1_0/label_mapping.json": "f76653f9a8bdbc756f8474ad7b557b75ba73fa001da8e77c81ca190ae0ebcc89",
+    "/mnt/d/bac_model_downloads/bert-base-chinese/model.safetensors": "3404a1ffd8da507042e8161013ba2a4fc49858b4e3f8fbf5ce5724f94883aec3",
+    "/mnt/d/bac_model_downloads/bert-base-chinese/config.json": "88af762cfb15fa9ce183c84dcbfdc9d635196ba635dfe81f265fdd21d67f4c4c",
+    "/home/fangx/bac_gnn_crf_research/src/bert_crf_baseline.py": "04a4cfdc292d0b53df57c4596b62ac173e681ec914739a8fb82f2c38db0882dc",
+    "/home/fangx/bac_gnn_crf_research/src/ner_training_utils.py": "96876302a4feb0bd282e2f634b68d3a7412a551a9d400522c626965c6d557357",
+    "/home/fangx/bac_gnn_crf_research/checkpoints/ALG_05_3_6_bert_crf.pt": "9ac282fee782bdf301a779733a1de8fc3b0c35a7496ad7b1c87c084c81b3ac6f",
+    "/home/fangx/bac_gnn_crf_research/experiments/train_ner01_bert_crf.py": "d418b575ff34ffec765421dc2441e4114ebeacf5c389fa980823a4296759b1f3"
+  },
+  "torch_version": "2.5.1+cu121",
+  "cuda_version": "12.1",
+  "updates_per_epoch": 191,
+  "total_planned_updates": 1910,
+  "data_status": "chapter_group_development_baseline"
+}

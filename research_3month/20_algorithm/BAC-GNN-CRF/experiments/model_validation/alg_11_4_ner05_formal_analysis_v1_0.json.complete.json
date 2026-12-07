@@ -1,0 +1,9 @@
+{
+  "schema": "NER04_COMPLETE_V1",
+  "artifact": "alg_11_4_ner05_formal_analysis_v1_0.json",
+  "artifact_type": "json",
+  "size_bytes": 358420,
+  "sha256": "36f59e3838d267e396b19cbcabff0d234b1afe16ead3ffadc8f74a69da81bf69",
+  "complete": true,
+  "metadata": {}
+}

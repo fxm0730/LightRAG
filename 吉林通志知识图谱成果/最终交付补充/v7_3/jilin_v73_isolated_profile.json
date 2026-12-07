@@ -1,0 +1,716 @@
+{
+  "total": 1219,
+  "description_empty": 0,
+  "type_distribution": {
+    "时间": 374,
+    "地点": 265,
+    "人物": 185,
+    "文献与作品": 91,
+    "职官": 80,
+    "物质对象": 53,
+    "族群": 45,
+    "制度": 34,
+    "组织机构": 27,
+    "社会群体": 23,
+    "历史事件": 7,
+    "職官": 6,
+    "時間": 6,
+    "文化习俗": 5,
+    "地點": 5,
+    "信仰对象": 3,
+    "其他": 3,
+    "物質對象": 2,
+    "文献记载": 2,
+    "文化習俗": 1,
+    "社會群體": 1,
+    "文獻與作品": 1
+  },
+  "source_distribution": {
+    "0018_p0382.txt": 25,
+    "0018_p0391.txt": 18,
+    "0018_p0331.txt": 17,
+    "0018_p0292.txt": 16,
+    "0018_p0284.txt": 15,
+    "0018_p0321.txt": 15,
+    "0018_p0240.txt": 14,
+    "0018_p0392.txt": 14,
+    "0018_p0304.txt": 13,
+    "0018_p0367.txt": 13,
+    "0018_p0403.txt": 12,
+    "0018_p0329.txt": 11,
+    "0018_p0348.txt": 11,
+    "0018_p0372.txt": 11,
+    "0018_p0068.txt": 10,
+    "0018_p0290.txt": 10,
+    "0018_p0374.txt": 10,
+    "0018_p0043.txt": 9,
+    "0018_p0228.txt": 9,
+    "0018_p0415.txt": 9,
+    "0018_p0179.txt": 8,
+    "0018_p0293.txt": 8,
+    "0018_p0296.txt": 8,
+    "0018_p0299.txt": 8,
+    "0018_p0356.txt": 8,
+    "0018_p0366.txt": 8,
+    "0018_p0371.txt": 8,
+    "0018_p0378.txt": 8,
+    "0018_p0402.txt": 8,
+    "0018_p0188.txt": 7
+  },
+  "examples": {
+    "文献与作品": [
+      {
+        "entity": "河圖",
+        "description": "原文所举古代图籍，与括地并列。",
+        "source": "0018_p0017.txt"
+      },
+      {
+        "entity": "括地",
+        "description": "原文所举古代地理图籍。",
+        "source": "0018_p0017.txt"
+      },
+      {
+        "entity": "遁甲開山",
+        "description": "原文所举古代术数开山之书。",
+        "source": "0018_p0017.txt"
+      },
+      {
+        "entity": "周官職方之紀",
+        "description": "原文所举周官所载职方之纪。",
+        "source": "0018_p0017.txt"
+      },
+      {
+        "entity": "十道之志",
+        "description": "原文所称唐代十道之志，仅闻其名。",
+        "source": "0018_p0017.txt"
+      },
+      {
+        "entity": "紀載",
+        "description": "原文所述一方之纪载，指地方性的记述文献，吉林自来未有专书。",
+        "source": "0018_p0018.txt"
+      },
+      {
+        "entity": "舊聞",
+        "description": "原文所述欲与此邦人士网罗的旧闻，指旧有的传闻记述。",
+        "source": "0018_p0018.txt"
+      },
+      {
+        "entity": "桑經酈注",
+        "description": "原文提及的桑钦《水经》与郦道元注，作为体例参照。<SEP>原文提及的撰述体例，即桑钦《水经》与郦道元注，作为水道纪述的范例。<SEP>原文称欲仿其规制，兼采方言译语以考订山川记载。",
+        "source": "0018_p0022.txt<SEP>0018_p0031.txt<SEP>jilin_body-022.txt"
+      }
+    ],
+    "时间": [
+      {
+        "entity": "乾隆四十四年",
+        "description": "原文明确记载的年份，为《钦定盛京通志》成书及吉林建置相关记载所系之年。",
+        "source": "0018_p0018.txt"
+      },
+      {
+        "entity": "乾隆四十八年",
+        "description": "原文记载敕撰盛京通志的年份。<SEP>原文明确出现的年号纪年，为赐吉林将军庆桂的年份。",
+        "source": "0018_p0027.txt<SEP>0018_p0255.txt"
+      },
+      {
+        "entity": "乾隆四十二年",
+        "description": "原文记载敕撰满洲源流考的年份。",
+        "source": "0018_p0027.txt"
+      },
+      {
+        "entity": "七年十一月",
+        "description": "原文明确记载的纪年月份，为任命大臣征瓦尔喀部的时间。",
+        "source": "0018_p0061.txt"
+      },
+      {
+        "entity": "天聰五年",
+        "description": "原文以旁注形式出现的纪年，指天聪五年。",
+        "source": "0018_p0062.txt"
+      },
+      {
+        "entity": "年七月",
+        "description": "原文所载太宗宴赏羌图礼等人并赐鞍马段布的时间。",
+        "source": "0018_p0062.txt"
+      },
+      {
+        "entity": "十月至正月",
+        "description": "原文记载的严寒时段，期间停止遣送罪人。",
+        "source": "0018_p0064.txt"
+      },
+      {
+        "entity": "六月",
+        "description": "原文记载的停遣罪人之月。",
+        "source": "0018_p0064.txt"
+      }
+    ],
+    "历史事件": [
+      {
+        "entity": "征伐",
+        "description": "原文所述征伐之伟烈，为帝王武功事迹。",
+        "source": "0018_p0018.txt"
+      },
+      {
+        "entity": "留京當差事件",
+        "description": "那彦成奏请挑选吉林索伦兵留京当差，被上谕斥为非是。",
+        "source": "0018_p0112.txt"
+      },
+      {
+        "entity": "流匪窜入山场啸聚分兵剿办",
+        "description": "景纶奏报流匪窜入山场啸聚，分兵剿办的事件。",
+        "source": "0018_p0176.txt"
+      },
+      {
+        "entity": "贾沈送夫余人还复旧国",
+        "description": "夫余王依罗求援后，何龕遣督邮贾沈以兵送之，慕容廆于路邀击，贾沈与之交战。",
+        "source": "0018_p0299.txt"
+      },
+      {
+        "entity": "内附",
+        "description": "原文记乌哲图乞内附之事。",
+        "source": "0018_p0332.txt"
+      },
+      {
+        "entity": "實圖美伐達薩塔通恩之戰",
+        "description": "原文载实图美伐达萨塔，乘们图珲兵未集而攻之，实图美军来会迎击通恩，大败之。",
+        "source": "0018_p0353.txt"
+      },
+      {
+        "entity": "合丹兵",
+        "description": "原文标注于元史之下的军事事件名称。",
+        "source": "0018_p0381.txt"
+      }
+    ],
+    "人物": [
+      {
+        "entity": "酇侯",
+        "description": "原文以“酇侯”指称的历史人物，作者仰慕其收书能知隘塞之事。",
+        "source": "0018_p0019.txt"
+      },
+      {
+        "entity": "戴震",
+        "description": "原文引用其论地志沿革之说的学者。",
+        "source": "0018_p0029.txt"
+      },
+      {
+        "entity": "薛仁贵",
+        "description": "唐代人物，原文与李靖等并举，谓其以征讨至吉林所隶之地。",
+        "source": "0018_p0037.txt"
+      },
+      {
+        "entity": "范蠡",
+        "description": "原文以吴人祀范蠡为有识所嗤的事例引用，非吉林人物。",
+        "source": "0018_p0037.txt"
+      },
+      {
+        "entity": "荆其壽",
+        "description": "原文列名，前有「簿」「品頂戴」字样，为参与修志的職官。",
+        "source": "0018_p0043.txt"
+      },
+      {
+        "entity": "朱爾楷",
+        "description": "原文列名，身份标注为舉人、廩生、貢生一类，参与修志。",
+        "source": "0018_p0043.txt"
+      },
+      {
+        "entity": "蔣觀炘",
+        "description": "原文列名，参与修志的士人。",
+        "source": "0018_p0043.txt"
+      },
+      {
+        "entity": "田曾或",
+        "description": "原文列名，身份标注为增生，参与修志。",
+        "source": "0018_p0043.txt"
+      }
+    ],
+    "职官": [
+      {
+        "entity": "治戎",
+        "description": "原文“臣治戎是職”所述author所任的军事职守。",
+        "source": "0018_p0019.txt"
+      },
+      {
+        "entity": "翰林院编修",
+        "description": "原文所见官职，席淦、许叶芬均具翰林院编修身份。",
+        "source": "0018_p0042.txt"
+      },
+      {
+        "entity": "监修",
+        "description": "原文所列修志职务名目，长顺领衔监修。",
+        "source": "0018_p0042.txt"
+      },
+      {
+        "entity": "头品顶戴",
+        "description": "原文所载官衔品级称谓，长顺具有头品顶戴。",
+        "source": "0018_p0042.txt"
+      },
+      {
+        "entity": "花翎",
+        "description": "原文所载冠饰荣衔，讷钦、杨同桂、赵宗翰、文韫、郭锡铭等均带花翎。",
+        "source": "0018_p0042.txt"
+      },
+      {
+        "entity": "蓝翎",
+        "description": "原文所载冠饰荣衔，杜学瀛具蓝翎五品衔。",
+        "source": "0018_p0042.txt"
+      },
+      {
+        "entity": "黑龍江將軍",
+        "description": "原文以“將軍”指稱，與撥什庫以上官員同受諭令，應念兵丁遠居邊境之苦。<SEP>文中提及应行知黑龙江将军共相勉励。",
+        "source": "0018_p0067.txt<SEP>0018_p0076.txt"
+      },
+      {
+        "entity": "乌喇将军",
+        "description": "原文提及的官职，负责议定貂皮事宜。",
+        "source": "0018_p0072.txt"
+      }
+    ],
+    "制度": [
+      {
+        "entity": "郡縣",
+        "description": "原文称今天下郡县皆有志，而吉林独无专书。",
+        "source": "0018_p0021.txt"
+      },
+      {
+        "entity": "山川",
+        "description": "舆地门子目之一，原文将其立为方志子目。",
+        "source": "0018_p0030.txt"
+      },
+      {
+        "entity": "水道",
+        "description": "舆地门子目之一，原文将其立为方志子目。",
+        "source": "0018_p0030.txt"
+      },
+      {
+        "entity": "官莊之制",
+        "description": "原文记载吉林存采地之遗的官庄制度。",
+        "source": "0018_p0032.txt"
+      },
+      {
+        "entity": "井田",
+        "description": "原文以吉林初制地以旗分犹有井田遗意相比附的制度。",
+        "source": "0018_p0032.txt"
+      },
+      {
+        "entity": "祿餉",
+        "description": "原文列出的志书门类之一，记载吉林经费收支。",
+        "source": "0018_p0034.txt"
+      },
+      {
+        "entity": "錢法",
+        "description": "原文列出的志书门类之一，记载吉林货币制度演变。",
+        "source": "0018_p0034.txt"
+      },
+      {
+        "entity": "礦廠",
+        "description": "原文列为志书门类之一，讨论矿产开发。",
+        "source": "0018_p0034.txt"
+      }
+    ],
+    "地点": [
+      {
+        "entity": "幽妀营檀等十六州",
+        "description": "原文称乐史寰宇记列幽妀营檀十六州，以类比详记边远之地之意。",
+        "source": "0018_p0030.txt"
+      },
+      {
+        "entity": "孔子廟",
+        "description": "祭祀孔子的庙宇，后世州县建孔子庙并设学制。",
+        "source": "0018_p0035.txt"
+      },
+      {
+        "entity": "臨輝罕",
+        "description": "原文提及之地名，与古后来者牵连得书相关。",
+        "source": "0018_p0037.txt"
+      },
+      {
+        "entity": "琅邪",
+        "description": "原文引作郡望之例，与陇西并举，说明但标郡望核以限断之义阑入非宜。",
+        "source": "0018_p0037.txt"
+      },
+      {
+        "entity": "隴西",
+        "description": "原文引作郡望之例，与琅邪并举，说明但标郡望核以限断之义阑入非宜。",
+        "source": "0018_p0037.txt"
+      },
+      {
+        "entity": "其所居大城",
+        "description": "乌喇国君主所居之大城，原文主张削其外城而独留此城。",
+        "source": "0018_p0060.txt"
+      },
+      {
+        "entity": "外城",
+        "description": "乌喇国所属之外城，原文主张尽下外城以削其势。",
+        "source": "0018_p0060.txt"
+      },
+      {
+        "entity": "拉發",
+        "description": "原文记载的地点，与甯古塔二处人可分派使用。",
+        "source": "0018_p0061.txt"
+      }
+    ],
+    "文化习俗": [
+      {
+        "entity": "忠義死事",
+        "description": "原文提及附以忠义死事者入焉的记述类别。",
+        "source": "0018_p0038.txt"
+      },
+      {
+        "entity": "武略騎射",
+        "description": "文中所述满洲之武略骑射，为满洲子弟应学习的内容。",
+        "source": "0018_p0076.txt"
+      },
+      {
+        "entity": "讀書",
+        "description": "文中述及满洲子弟虽教以读书亦不可弃置本习。",
+        "source": "0018_p0076.txt"
+      },
+      {
+        "entity": "挑选",
+        "description": "原文所载秉公挑选技艺娴熟、枪箭出众者的做法。",
+        "source": "0018_p0175.txt"
+      },
+      {
+        "entity": "皇神駁蹕",
+        "description": "原文作为题名式语句出现的词语，具体所指不明，与帝王仪仗或巡行相关。",
+        "source": "0018_p0240.txt"
+      }
+    ],
+    "族群": [
+      {
+        "entity": "乌扎拉部",
+        "description": "原文记载的部族，崇德五年庚辰二月丙辰遭多济里、喀珠等往征。",
+        "source": "0018_p0063.txt"
+      },
+      {
+        "entity": "新滿洲",
+        "description": "原文提及的族群，需搬移、探取造房及船隻桅木等項。",
+        "source": "0018_p0067.txt"
+      },
+      {
+        "entity": "舊滿洲",
+        "description": "原文稱在京生長之東三省人員子孫原與舊滿洲無異。",
+        "source": "0018_p0091.txt"
+      },
+      {
+        "entity": "喀爾喀",
+        "description": "原文记载与巴尔虎争界之案相关的族群。",
+        "source": "0018_p0184.txt"
+      },
+      {
+        "entity": "巴爾虎",
+        "description": "原文记载与喀尔喀争界之案相关的族群。",
+        "source": "0018_p0184.txt"
+      },
+      {
+        "entity": "呼倫",
+        "description": "原文中太祖对使者所称的对方族群名称，太祖曰“尔乃呼伦”。",
+        "source": "0018_p0261.txt"
+      },
+      {
+        "entity": "锡伯部",
+        "description": "原文记载的族群，与卦勒察部合兵万人参与联军。",
+        "source": "0018_p0263.txt"
+      },
+      {
+        "entity": "葉赫哈達烏拉輝發",
+        "description": "原文记载葉赫、哈達、烏拉、輝發同遣使來告，願復締前好、重以婚媾，並椎牛刑白馬祀天設誓。",
+        "source": "0018_p0266.txt"
+      }
+    ],
+    "職官": [
+      {
+        "entity": "烏喇將軍",
+        "description": "鎭守烏喇的將軍，奉諭選熟識路徑者導往長白山。",
+        "source": "0018_p0065.txt"
+      },
+      {
+        "entity": "九卿",
+        "description": "奉旨會同詳議的職官群體之一。",
+        "source": "0018_p0065.txt"
+      },
+      {
+        "entity": "詹事",
+        "description": "奉旨會同詳議的職官群體之一。",
+        "source": "0018_p0065.txt"
+      },
+      {
+        "entity": "守將",
+        "description": "蘇爾棟安的職務稱謂。",
+        "source": "0018_p0283.txt"
+      },
+      {
+        "entity": "太師",
+        "description": "原文记载的官职，大延定担任兴辽国太师。<SEP>遼人對節度使的稱呼。",
+        "source": "0018_p0336.txt<SEP>0018_p0349.txt"
+      },
+      {
+        "entity": "都太師",
+        "description": "金人對節度使的稱呼，原文載自此始。",
+        "source": "0018_p0349.txt"
+      }
+    ],
+    "時間": [
+      {
+        "entity": "二十一年壬戌四月",
+        "description": "原文明確記載的年份與月份。",
+        "source": "0018_p0065.txt"
+      },
+      {
+        "entity": "七月二十七日",
+        "description": "日期，上諭發出日期。",
+        "source": "0018_p0203.txt"
+      },
+      {
+        "entity": "三年正月初三日",
+        "description": "日期，上諭發出日期。",
+        "source": "0018_p0203.txt"
+      },
+      {
+        "entity": "戊子年",
+        "description": "李成梁率兵圍攻納林布祿所居東城之年份。",
+        "source": "0018_p0283.txt"
+      },
+      {
+        "entity": "十年三月辛未",
+        "description": "征東海瓦爾喀部諸將攜降附之眾以歸之日期。",
+        "source": "0018_p0283.txt"
+      },
+      {
+        "entity": "遼咸雍八年",
+        "description": "原文明確記載的年號紀年，五國穆延部於此年復叛。",
+        "source": "0018_p0349.txt"
+      }
+    ],
+    "物质对象": [
+      {
+        "entity": "山雞",
+        "description": "原文提及的禽類，烏喇兵丁於冬寒之時尋覓。",
+        "source": "0018_p0067.txt"
+      },
+      {
+        "entity": "田地米糧",
+        "description": "原文提及的農作物，吉林烏喇田地米糧甚爲緊要，農事有誤關繫非細。",
+        "source": "0018_p0067.txt"
+      },
+      {
+        "entity": "裘",
+        "description": "原文提及的皮衣，皇帝称可少御一裘。",
+        "source": "0018_p0072.txt"
+      },
+      {
+        "entity": "汉文",
+        "description": "原文所述自一统以来满洲开始学习的文字。",
+        "source": "0018_p0082.txt"
+      },
+      {
+        "entity": "银两",
+        "description": "原文记载的治装银两、立产银、搜获银两及奬赏银两等财物。",
+        "source": "0018_p0085.txt"
+      },
+      {
+        "entity": "牛具耔種",
+        "description": "原文记载赏给遣往人等的牛具耔種等项生产资料。",
+        "source": "0018_p0085.txt"
+      },
+      {
+        "entity": "官房田地",
+        "description": "原文记载赏给遣往人等立产的官房田地。",
+        "source": "0018_p0085.txt"
+      },
+      {
+        "entity": "彭缎",
+        "description": "原文赏项单内所开列的一种缎匹，共用七十二匹。",
+        "source": "0018_p0108.txt"
+      }
+    ],
+    "组织机构": [
+      {
+        "entity": "內府佐領下屯莊",
+        "description": "原文记载的屯庄组织，粮米充足，以屯丁之力运粮。",
+        "source": "0018_p0068.txt"
+      },
+      {
+        "entity": "京城八旗",
+        "description": "文中提及应通行京城八旗人员知之。",
+        "source": "0018_p0076.txt"
+      },
+      {
+        "entity": "该部",
+        "description": "原文所记奉旨定议永吉州裁改一应事宜的部院机构。<SEP>原文记载双城堡移驻京旗一折当交该部会同各该旗安议具奏。",
+        "source": "0018_p0079.txt<SEP>0018_p0163.txt"
+      },
+      {
+        "entity": "军营",
+        "description": "文献中提及的军事组织，原文称“现在军营正当勦贼之时”。",
+        "source": "0018_p0100.txt"
+      },
+      {
+        "entity": "旗",
+        "description": "原文记载东珠按旗分分析封记，领催等各按旗分造册。",
+        "source": "0018_p0108.txt"
+      },
+      {
+        "entity": "东三省劲旅",
+        "description": "原文记载的军队，难以再行征调。",
+        "source": "0018_p0191.txt"
+      },
+      {
+        "entity": "軍機處",
+        "description": "原文記載辦理記名、遇缺請旨簡放等事務的官署。",
+        "source": "0018_p0207.txt"
+      },
+      {
+        "entity": "衙門",
+        "description": "原文记载奉谕知道办理此案的官署。",
+        "source": "0018_p0220.txt"
+      }
+    ],
+    "社会群体": [
+      {
+        "entity": "舉貢生監",
+        "description": "科举出身或学校生员等有一定功名身份的群体。",
+        "source": "0018_p0077.txt"
+      },
+      {
+        "entity": "民户",
+        "description": "原文记载被勒派累及的无干民户。",
+        "source": "0018_p0095.txt"
+      },
+      {
+        "entity": "廢員",
+        "description": "原文所记获罪遣发之员，富俊请将废员马瑞辰改发吉林专司教读。",
+        "source": "0018_p0126.txt"
+      },
+      {
+        "entity": "西丹",
+        "description": "原文提及的幼弱兵丁群体，常被充数调赴军营。",
+        "source": "0018_p0174.txt"
+      },
+      {
+        "entity": "旗仆",
+        "description": "原文所述蒋琦龄奏请开屯田以抚恤的旗人群体。",
+        "source": "0018_p0175.txt"
+      },
+      {
+        "entity": "承辦各員",
+        "description": "original text refers to承辦各員, the officials tasked with managing and inspecting the reclamation.",
+        "source": "0018_p0179.txt"
+      },
+      {
+        "entity": "各佃",
+        "description": "original text refers to所招各佃人數衆多, the numerous recruited tenants.",
+        "source": "0018_p0179.txt"
+      },
+      {
+        "entity": "兵役人等",
+        "description": "原文作为制造赌具例议处对象的人群。",
+        "source": "0018_p0187.txt"
+      }
+    ],
+    "文化習俗": [
+      {
+        "entity": "清語",
+        "description": "原文要求東三省人員不可因准補綠營而不學習清語。",
+        "source": "0018_p0091.txt"
+      }
+    ],
+    "物質對象": [
+      {
+        "entity": "漢字",
+        "description": "原文以東三省人員不識漢字為由，議其難以辦理綠營事務。",
+        "source": "0018_p0091.txt"
+      },
+      {
+        "entity": "蒙古言語",
+        "description": "原文記歸化城游牧二處巡察需通曉蒙古言語人員。",
+        "source": "0018_p0091.txt"
+      }
+    ],
+    "文献记载": [
+      {
+        "entity": "諾穆三家貲私銀存店",
+        "description": "原文记载福康安等查出诺穆三家赀内各有数千两私银存店，该犯等供称俱系未亏官项以前先行入本。",
+        "source": "0018_p0096.txt"
+      },
+      {
+        "entity": "布延收服附近諸部築城于烏拉河岸洪尼地國號烏拉自稱爲貝勒",
+        "description": "原文记述布延收服附近诸部、于乌拉河岸洪尼地筑城、国号乌拉并自称贝勒。",
+        "source": "0018_p0275.txt"
+      }
+    ],
+    "信仰对象": [
+      {
+        "entity": "天河",
+        "description": "原文释松阿里为星汉，并以“卽天河也”作解释。",
+        "source": "0018_p0235.txt"
+      },
+      {
+        "entity": "神鵲",
+        "description": "原文载国人追范察时，有神鹊止于其首，追者遂止。",
+        "source": "0018_p0259.txt"
+      },
+      {
+        "entity": "鵲",
+        "description": "原文记载鵲棲處，後世俱德鵲，誡勿加害云。",
+        "source": "0018_p0260.txt"
+      }
+    ],
+    "地點": [
+      {
+        "entity": "鵬綠江",
+        "description": "明遊擊兵沿鵬綠江而至輝發地。",
+        "source": "0018_p0283.txt"
+      },
+      {
+        "entity": "襄平",
+        "description": "文中稱府在襄平。",
+        "source": "0018_p0425.txt"
+      },
+      {
+        "entity": "遼陽城",
+        "description": "文中指出認遼陽城為東丹國，又稱葺遼陽故城遷東丹國民實之。",
+        "source": "0018_p0425.txt"
+      },
+      {
+        "entity": "平壤",
+        "description": "文中稱東京本平壤，忽汗州即平壤。",
+        "source": "0018_p0425.txt"
+      },
+      {
+        "entity": "柵城府",
+        "description": "龍原府之別稱。",
+        "source": "0018_p0425.txt"
+      }
+    ],
+    "社會群體": [
+      {
+        "entity": "唐人",
+        "description": "泛指唐朝之人，此處指來朝之渤海使人等，非嚴格群體，原文以『來朝』記之。",
+        "source": "0018_p0315.txt"
+      }
+    ],
+    "文獻與作品": [
+      {
+        "entity": "世紀",
+        "description": "金史的篇目，原文標注其為出處。",
+        "source": "0018_p0349.txt"
+      }
+    ],
+    "其他": [
+      {
+        "entity": "投费",
+        "description": "原文出現投费字樣，上下文不足以確定其具體所指。",
+        "source": "0018_p0356.txt"
+      },
+      {
+        "entity": "尊臭",
+        "description": "原文出現尊臭字樣，上下文不足以確定其具體所指。",
+        "source": "0018_p0356.txt"
+      },
+      {
+        "entity": "流型",
+        "description": "原文出现于“吉林通志卷十一”之下的篇目或分类标题。",
+        "source": "0018_p0439.txt"
+      }
+    ]
+  }
+}

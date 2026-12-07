@@ -1,0 +1,65 @@
+{
+  "task": "ALG-05.3.3",
+  "created_at": "2026-12-03T09:15:28.915053+00:00",
+  "module": "/home/fangx/bac_gnn_crf_research/src/ner_training_utils.py",
+  "source_code_sha256": "96876302a4feb0bd282e2f634b68d3a7412a551a9d400522c626965c6d557357",
+  "previous_training_validation": "PASS",
+  "bio_constraints": "PASS",
+  "constrained_viterbi": "PASS",
+  "viterbi_brute_force_check": "PASS",
+  "padding_handling": "PASS",
+  "entity_metrics": "PASS",
+  "per_class_metrics": "PASS",
+  "gradient_accumulation_tail": "PASS",
+  "tiny_model_training": {
+    "loss": 1.6936127718757181,
+    "tokens": 17,
+    "updates": 3,
+    "update_history": [
+      {
+        "update": 1,
+        "effective_tokens": 7,
+        "gradient_norm": 1.7292166948318481,
+        "learning_rates": [
+          0.001,
+          0.01,
+          0.01
+        ]
+      },
+      {
+        "update": 2,
+        "effective_tokens": 7,
+        "gradient_norm": 1.527696132659912,
+        "learning_rates": [
+          0.0006666666666666666,
+          0.006666666666666666,
+          0.006666666666666666
+        ]
+      },
+      {
+        "update": 3,
+        "effective_tokens": 3,
+        "gradient_norm": 1.8647772073745728,
+        "learning_rates": [
+          0.0003333333333333333,
+          0.003333333333333333,
+          0.003333333333333333
+        ]
+      }
+    ]
+  },
+  "parameter_changes": {
+    "bert.weight": true,
+    "classifier.weight": true,
+    "classifier.bias": true,
+    "crf.start_transitions": true,
+    "crf.end_transitions": true,
+    "crf.transitions": true
+  },
+  "bio_constraint_scope": "decoding_only",
+  "bert_integration_test": false,
+  "formal_training_executed": false,
+  "test_set_evaluation": false,
+  "protected_files_unchanged": true,
+  "technical_validation": "PASS"
+}

@@ -1,0 +1,10 @@
+{
+  "isolated_entities": 1219,
+  "matched_entities": 1219,
+  "unmatched_entities": 0,
+  "match_methods": {
+    "chunk_id精确匹配": 1219
+  },
+  "output": "results/final_delivery/v7_3/jilin_v73_isolated_source_trace.csv",
+  "graph_modified": false
+}

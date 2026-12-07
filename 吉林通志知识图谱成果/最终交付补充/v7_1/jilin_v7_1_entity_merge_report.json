@@ -1,0 +1,18 @@
+{
+  "project": "吉林通志 V7.1",
+  "source": "results/final_delivery/v7/jilin_v7_normalized.graphml",
+  "output": "results/final_delivery/v7_1/jilin_v7_1_normalized.graphml",
+  "canonical_entity": "趙維藩",
+  "alias_entity": "趙健邦",
+  "original_nodes": 6958,
+  "output_nodes": 6957,
+  "original_edges": 7650,
+  "output_edges": 7649,
+  "removed_alias_nodes": 1,
+  "removed_identity_edges": 1,
+  "redirected_edge_endpoints": 0,
+  "self_loops": [],
+  "dangling_edges": [],
+  "alias_node_remaining": false,
+  "original_unchanged": true
+}

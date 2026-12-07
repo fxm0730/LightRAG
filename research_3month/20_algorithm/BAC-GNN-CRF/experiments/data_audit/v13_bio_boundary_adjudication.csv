@@ -1,0 +1,6 @@
+﻿文本行号,起始位置,结束位置,Token数量,候选实体文本,原始标签,候选修正标签,前一Token,前一标签,人工审核结论,是否批准修复,审核依据
+1457,3,4,2,刺史,I-JOB I-JOB,B-JOB I-JOB,州,I-LOC,待确认,否,
+1477,54,57,4,开府长史,I-JOB I-JOB I-JOB I-JOB,B-JOB I-JOB I-JOB I-JOB,州,I-LOC,待确认,否,
+1528,58,59,2,将军,I-JOB I-JOB,B-JOB I-JOB,西,I-LOC,待确认,否,
+1612,81,82,2,长史,I-JOB I-JOB,B-JOB I-JOB,州,I-LOC,待确认,否,
+1704,53,54,2,刺史,I-JOB I-JOB,B-JOB I-JOB,州,I-LOC,待确认,否,

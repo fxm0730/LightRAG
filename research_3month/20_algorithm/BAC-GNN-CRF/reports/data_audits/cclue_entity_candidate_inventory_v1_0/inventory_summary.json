@@ -1,0 +1,41 @@
+{
+  "task": "ALG-07.4.3.7",
+  "version": "1.0",
+  "source": "datasets/derived/cclue_ner_bac_aligned_v1_0/train.jsonl",
+  "source_sha256": "0ff049b9fc46711a57b33b784947f6de9f39579ccf7af73ffd46e6bb3094a169",
+  "training_samples": 1521,
+  "entity_occurrences": 15734,
+  "unique_candidates": 5164,
+  "single_character_candidates": 710,
+  "multi_character_candidates": 4454,
+  "cross_type_ambiguous_surfaces": 187,
+  "multi_source_group_candidates": 1003,
+  "multi_character_frequency_thresholds": {
+    "1": 4454,
+    "2": 1609,
+    "3": 868,
+    "5": 415,
+    "10": 140
+  },
+  "bio_label_counts": {
+    "O": 100013,
+    "B-PER": 9331,
+    "I-PER": 7789,
+    "B-ORG": 1510,
+    "I-ORG": 402,
+    "B-LOC": 3025,
+    "I-LOC": 2565,
+    "B-JOB": 1788,
+    "I-JOB": 4366,
+    "B-WAR": 4,
+    "I-WAR": 11,
+    "B-BOO": 76,
+    "I-BOO": 162
+  },
+  "test_set_used": false,
+  "dev_set_used": false,
+  "dictionary_filtering_applied": false,
+  "dictionary_approval_granted": false,
+  "candidate_sha256": "42f06e063f61649b4ff48b0bfe7f83ae69f414be69b47947c01eb389f018e511",
+  "occurrence_sha256": "621859ba0c070a12c1589cd57a3ac83e5b541e31c23ca39c8636f4b5587cf0be"
+}

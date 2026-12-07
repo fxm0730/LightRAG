@@ -1,0 +1,225 @@
+{
+  "task": "ALG-05.3.6",
+  "created_at": "2026-12-03T10:14:49.934441+00:00",
+  "experiment_type": "real_bert_crf_training_with_checkpoint_persistence",
+  "configuration": {
+    "seed": 20261203,
+    "train_samples": 32,
+    "dev_samples": 16,
+    "batch_size": 2,
+    "accumulation_steps": 4,
+    "epochs": 1,
+    "encoder_lr": 2e-05,
+    "head_lr": 0.001,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "max_grad_norm": 1.0,
+    "dropout": 0.1,
+    "decoding": "BIO_constrained_Viterbi",
+    "test_set_used": false
+  },
+  "model": "BERT-CRF",
+  "model_path": "/mnt/d/bac_model_downloads/bert-base-chinese",
+  "total_parameters": 102277840,
+  "train_sample_count": 32,
+  "dev_sample_count": 16,
+  "train_sample_ids": [
+    "CCLUE-NER-00073",
+    "CCLUE-NER-00092",
+    "CCLUE-NER-00211",
+    "CCLUE-NER-00227",
+    "CCLUE-NER-00331",
+    "CCLUE-NER-00341",
+    "CCLUE-NER-00343",
+    "CCLUE-NER-00483",
+    "CCLUE-NER-00533",
+    "CCLUE-NER-00893",
+    "CCLUE-NER-00897",
+    "CCLUE-NER-00970",
+    "CCLUE-NER-00975",
+    "CCLUE-NER-00977",
+    "CCLUE-NER-01086",
+    "CCLUE-NER-01148",
+    "CCLUE-NER-01149",
+    "CCLUE-NER-01208",
+    "CCLUE-NER-01213",
+    "CCLUE-NER-01245",
+    "CCLUE-NER-01287",
+    "CCLUE-NER-01401",
+    "CCLUE-NER-01417",
+    "CCLUE-NER-01440",
+    "CCLUE-NER-01456",
+    "CCLUE-NER-01484",
+    "CCLUE-NER-01494",
+    "CCLUE-NER-01640",
+    "CCLUE-NER-01656",
+    "CCLUE-NER-01737",
+    "CCLUE-NER-01756",
+    "CCLUE-NER-01899"
+  ],
+  "dev_sample_ids": [
+    "CCLUE-NER-00147",
+    "CCLUE-NER-00156",
+    "CCLUE-NER-00164",
+    "CCLUE-NER-00177",
+    "CCLUE-NER-00283",
+    "CCLUE-NER-00305",
+    "CCLUE-NER-00308",
+    "CCLUE-NER-00311",
+    "CCLUE-NER-00737",
+    "CCLUE-NER-00738",
+    "CCLUE-NER-00746",
+    "CCLUE-NER-00768",
+    "CCLUE-NER-00772",
+    "CCLUE-NER-00774",
+    "CCLUE-NER-00777",
+    "CCLUE-NER-00809"
+  ],
+  "optimizer_updates": 4,
+  "training_loss": 1.9167822274101727,
+  "training_tokens": 2807,
+  "update_history": [
+    {
+      "update": 1,
+      "effective_tokens": 717,
+      "gradient_norm": 14.805150032043457,
+      "learning_rates": [
+        2e-05,
+        2e-05,
+        0.001,
+        0.001
+      ]
+    },
+    {
+      "update": 2,
+      "effective_tokens": 668,
+      "gradient_norm": 13.557937622070312,
+      "learning_rates": [
+        1.5000000000000002e-05,
+        1.5000000000000002e-05,
+        0.00075,
+        0.00075
+      ]
+    },
+    {
+      "update": 3,
+      "effective_tokens": 843,
+      "gradient_norm": 13.872069358825684,
+      "learning_rates": [
+        1e-05,
+        1e-05,
+        0.0005,
+        0.0005
+      ]
+    },
+    {
+      "update": 4,
+      "effective_tokens": 579,
+      "gradient_norm": 10.630672454833984,
+      "learning_rates": [
+        5e-06,
+        5e-06,
+        0.00025,
+        0.00025
+      ]
+    }
+  ],
+  "parameter_changes": {
+    "BERT": {
+      "updated": true,
+      "max_absolute_change": 5.008280277252197e-05
+    },
+    "Linear": {
+      "updated": true,
+      "max_absolute_change": 0.002505149692296982
+    },
+    "CRF": {
+      "updated": true,
+      "max_absolute_change": 0.0025004222989082336
+    }
+  },
+  "validation_metrics": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "invalid_bio_transitions": 0,
+    "gold_entity_support": {
+      "PER": 75,
+      "LOC": 25,
+      "ORG": 23,
+      "BOO": 10,
+      "JOB": 24
+    },
+    "classification_report": {
+      "BOO": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 10
+      },
+      "JOB": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 24
+      },
+      "LOC": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 25
+      },
+      "ORG": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 23
+      },
+      "PER": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 75
+      },
+      "micro avg": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 157
+      },
+      "macro avg": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 157
+      },
+      "weighted avg": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 157
+      }
+    },
+    "loss": 1.2572114910450172
+  },
+  "bio_constrained_decoding": true,
+  "invalid_predicted_bio_transitions": 0,
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "peak_allocated_gpu_mb": 1967.79,
+  "baseline_source_sha256": "04a4cfdc292d0b53df57c4596b62ac173e681ec914739a8fb82f2c38db0882dc",
+  "training_utils_sha256": "96876302a4feb0bd282e2f634b68d3a7412a551a9d400522c626965c6d557357",
+  "pretrained_weight_sha256": "3404a1ffd8da507042e8161013ba2a4fc49858b4e3f8fbf5ce5724f94883aec3",
+  "dataset_manifest_sha256": "18fc368390c6c1b9b4b7e538c8190ebf518f2ab1ccd9f7247a72454f16841cef",
+  "protected_files_unchanged": true,
+  "test_set_used": false,
+  "formal_training_executed": false,
+  "model_weights_saved": true,
+  "checkpoint_path": "/home/fangx/bac_gnn_crf_research/checkpoints/ALG_05_3_6_bert_crf.pt",
+  "checkpoint_sha256": "9ac282fee782bdf301a779733a1de8fc3b0c35a7496ad7b1c87c084c81b3ac6f",
+  "checkpoint_reload_verified": true,
+  "checkpoint_format": "state_dict",
+  "dataset_modified": false,
+  "baseline_source_modified": false,
+  "utility_source_modified": false,
+  "technical_validation": "PASS"
+}

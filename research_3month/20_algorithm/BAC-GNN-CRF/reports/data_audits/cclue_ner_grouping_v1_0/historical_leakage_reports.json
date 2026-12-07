@@ -1,0 +1,62 @@
+[
+  {
+    "path": "/home/fangx/bac_gnn_crf_research/experiments/data_audit/exact_leakage_details.csv",
+    "sha256": "bd680bbadaa6abd98eb5a0c6cfd80573ced0fd850c878952d4014f86b4cd2004",
+    "bytes": 1229,
+    "fields": [
+      "集合",
+      "文件",
+      "原始行号",
+      "主体",
+      "关系",
+      "客体",
+      "原文"
+    ],
+    "record_count": 6,
+    "first_record": {
+      "集合": "dev",
+      "文件": "dev_data.json",
+      "原始行号": "155",
+      "主体": "苏逢吉",
+      "关系": "名",
+      "客体": "逢吉",
+      "原文": "汉高祖入京师，以崧第赐苏逢吉，崧家遭乱，多埋金宝，逢吉悉有之。而崧弟屿、{山义}与逢吉子弟同舍，酒酣，出怨言，以为夺我第"
+    }
+  },
+  {
+    "path": "/home/fangx/bac_gnn_crf_research/experiments/data_audit/pairwise_split_leakage_details.csv",
+    "sha256": "c6db8697996615f47a60f1c18486ccb762e9dc3ecb5ceae2adddfa8f164dd801",
+    "bytes": 676354,
+    "fields": [
+      "集合对",
+      "分类",
+      "共同三元组数量",
+      "主体",
+      "关系",
+      "客体",
+      "集合",
+      "文件",
+      "原始行号",
+      "原文"
+    ],
+    "record_count": 2788,
+    "first_record": {
+      "集合对": "train-dev",
+      "分类": "仅文本重复",
+      "共同三元组数量": "0",
+      "主体": "冥",
+      "关系": "子",
+      "客体": "振",
+      "集合": "train",
+      "文件": "train_data.json",
+      "原始行号": "2098",
+      "原文": "契卒，子昭明立。昭明卒，子相土立。相土卒，子昌若立。昌若卒，子曹圉立。曹圉卒，子冥立。冥卒，子振立。振卒，子微立"
+    }
+  },
+  {
+    "path": "/home/fangx/bac_gnn_crf_research/experiments/data_audit/data_audit_manifest.txt",
+    "sha256": "2de21609f1a5c10df586eeb94367cfd403e6b7e67e82dc03a75857912ff5bf91",
+    "bytes": 1383,
+    "content": "BAC-GNN-GRF论文复现\n数据审计完整性记录\nMon Nov 30 10:31:15 CST 2026\n\n===== 原始数据文件 =====\n059d59c74a1496ee49a92b082ac976dea5a83d86812844d744e95e5e3756c36e  datasets/C-CLUE-main/sequence_labeling_data_guwen/train/token_in.txt\n684ea583abbfcc65ac11fe85c6644b8fdbc817f221dd72430feb0241a14dc474  datasets/C-CLUE-main/sequence_labeling_data_guwen/train/token_label_and_one_prdicate_out.txt\n6f9385c4577d6245d03c51a61d56233159410d98b79d78aa7e2890d0ade18ce0  datasets/C-CLUE-main/sequence_labeling_data_guwen/valid/token_in.txt\nd84873707eff6164b3985bd2329a3a38eec93ecdb5abb0875f93d24ec71d5ade  datasets/C-CLUE-main/sequence_labeling_data_guwen/valid/token_label_and_one_prdicate_out.txt\n0e4249dddb28b77171bf17a12d827585be88ed0b066639f1d81b565adac341f0  datasets/C-CLUE-main/sequence_labeling_data_guwen/test/token_in.txt\nf0fdf26d08f3ccff31b48ef578f3f1abc970c872656d00420324a06ae7c9c6c5  datasets/C-CLUE-main/sequence_labeling_data_guwen/test/token_label_and_one_prdicate_out.txt\n\n===== 审计成果文件 =====\n44ea484b51c3a8159efd898e4369d6a1d5992abc413f6e7b097477df9a8f7e52  experiments/data_audit/original_truncation_simulation.csv\nad0fe6456ca459536c15e48958e4d5634564e99f07cddd4873ac3b9083b6ce17  experiments/data_audit/truncated_entity_audit.csv\n2aea82abbdd051b82f0e0dd9f71821a5f1716c8901ae33c339f9b05d8dcfea0b  experiments/data_audit/check_original_truncation.py\n"
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "version": "V7.4-run11.5.6.4.2.3",
+  "status": "candidate_review_consolidated",
+  "sample_count": 100,
+  "candidate_review_record_count": 100,
+  "changed_candidate_count": 4,
+  "exact_evidence_checked_sample_count": 4,
+  "exact_evidence_quote_count": 12,
+  "remaining_exact_evidence_check_count": 96,
+  "independent_manual_review_count": 0,
+  "approved_modification_count": 0,
+  "candidate_label_counts": {
+    "存在实质问题": 58,
+    "需要补充": 8,
+    "证据支持": 27,
+    "证据不足": 2,
+    "待进一步核验": 5
+  },
+  "source_count_consistent_samples": 100,
+  "input_sha256": {
+    "results/audit_v74_military/run11_5_6_4_2_semantic_review/V74_100条样本候选语义审核表.csv": "77de6c3e8b1ebffa30993833a3a3c306165da9958f766fd3077830aa5ed07b90",
+    "results/audit_v74_military/run11_5_6_4_2_semantic_review/V74_100条样本人工复核表.csv": "82fec8a3bac0a8ca5425663c7cd7be6e386191ddecfb3cad49d05dcdfcb642a8",
+    "/mnt/d/xiangmu/东北民族古代方志知识图谱/5.Schema设计/古代方志文献知识图谱_Schema.xlsx": "d46922eb92088852aa7ce0d9e1525a60f23fc15d99ed2901d0ea0e058e2a0f38"
+  },
+  "output_sha256": {
+    "V74_100条样本候选复核修订表.csv": "7d9416b2dbe67f6cf38712ed65d8c363da0fc80e82d92e048d1d8c1ab8922673",
+    "V74_4条调整记录精确证据表.csv": "e16798b06ef716f479762f95a9ca882b636c07a6642a07f0bdde2a0c792478b7",
+    "V74_100条样本文本来源检查表.csv": "4c0d0f187734249c9a39928ce045d24ae2518e10450a2b1f176b3a32993b310b"
+  },
+  "limitations": [
+    "候选复核记录不是人工真值",
+    "本步骤仅对4条调整记录进行精确摘录匹配",
+    "其余96条尚未完成程序化精确摘录验收",
+    "来源数量一致不代表语义正确",
+    "OCR文本尚未完成扫描页核验",
+    "不得据此自动修改知识图谱",
+    "尚不能计算正式实验指标"
+  ]
+}

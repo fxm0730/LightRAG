@@ -1,0 +1,59 @@
+{
+  "task": "ALG-07.4.4",
+  "version": "1.0",
+  "resource_type": "EXPERIMENTAL_TRAIN_DERIVED_LEXICON",
+  "graph_statistics": {
+    "train": {
+      "graphs": 1521,
+      "character_nodes": 131042,
+      "lexical_nodes": 8564,
+      "total_nodes": 139606,
+      "edges": 38094,
+      "graphs_with_lexical_nodes": 1364,
+      "graphs_without_lexical_nodes": 157,
+      "chapter_nodes": 0,
+      "validated_batches": 191,
+      "max_nodes_per_graph": 164,
+      "max_edges_per_graph": 184,
+      "lexical_graph_coverage": 0.8967784352399737
+    },
+    "dev": {
+      "graphs": 189,
+      "character_nodes": 15820,
+      "lexical_nodes": 1122,
+      "total_nodes": 16942,
+      "edges": 5066,
+      "graphs_with_lexical_nodes": 170,
+      "graphs_without_lexical_nodes": 19,
+      "chapter_nodes": 0,
+      "validated_batches": 24,
+      "max_nodes_per_graph": 152,
+      "max_edges_per_graph": 176,
+      "lexical_graph_coverage": 0.8994708994708994
+    }
+  },
+  "input_sha256": {
+    "datasets/derived/cclue_ner_bac_aligned_v1_0/train.jsonl": "0ff049b9fc46711a57b33b784947f6de9f39579ccf7af73ffd46e6bb3094a169",
+    "datasets/derived/cclue_ner_bac_aligned_v1_0/dev.jsonl": "c4e76b6182021ca5855d74ac55d65186cf40b59e4cbc3878526cd171864617e9",
+    "datasets/derived/cclue_chapter_knowledge_policy_v1_0/chapter_node_policy.jsonl": "cab47eb99f1fc762013d0d37db0a7ce1153b2b9f42242d4e8d08c761a574ec93",
+    "datasets/derived/cclue_entity_lexicon_review_v1_0/lexicon_review_queue.jsonl": "d229e0865cd47cf53119e709ceeaddcdc590b193ce00c710d6036f70cf44a743",
+    "datasets/derived/cclue_entity_lexicon_review_v1_0/review_summary.json": "8e9915a07f7578968140a54bba5116a655ca1dd87d692741019ddae287083d1a",
+    "src/bac_gnn_graph_v1_0.py": "32c332e18c3e4c71c6231fff2b2743b26765577010f410203c58c6b815b92ffc",
+    "src/bac_gnn_lexicon_v1_0.py": "d1bd803cbf9db911b9031d57741f82b5b3948329744f73f9d4ad3ef17b74b38d"
+  },
+  "output_sha256": {
+    "train_graphs.jsonl": "4b9d883bd55ce0bebf5a066f1452c6a1476fd10213aee7dfd65c83f0cd113c01",
+    "dev_graphs.jsonl": "189f1b37f1c86ccedc5770531763f5aba1ba5d3fb786a8b7250ce7b6306c5e2c"
+  },
+  "module_sha256": "c1be5328d256ec453144be3f7e16f4c53e48d56a624f83d3ddc4a6bceff6d243",
+  "synthetic_tests_passed": 8,
+  "train_group_exclusion": true,
+  "dev_lexicon_source": "train_only",
+  "gold_labels_used_as_graph_features": false,
+  "external_word_embeddings_integrated": false,
+  "dictionary_approval_granted": false,
+  "chapter_nodes_enabled": 0,
+  "test_set_used": false,
+  "training_performed": false,
+  "validation": "PASS"
+}

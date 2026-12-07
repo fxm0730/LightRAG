@@ -1,0 +1,532 @@
+{
+  "project": "吉林通志知识图谱",
+  "audit_type": "重复页面实体关系来源审计",
+  "read_only": true,
+  "pages": [
+    {
+      "page_a": "0018_p0020",
+      "page_b": "jilin_body-020",
+      "entity_count_a": 3,
+      "entity_count_b": 0,
+      "common_entity_count": 0,
+      "graph_entity_both_sources": 0,
+      "graph_entity_a_only": 0,
+      "graph_entity_b_only": 0,
+      "graph_entity_unconfirmed": 0,
+      "shared_entity_details": [],
+      "relation_both_sources": 0,
+      "relation_a_only": 2,
+      "relation_b_only": 0,
+      "shared_relation_details": [],
+      "a_only_relation_details": [
+        {
+          "source": "十月初四日",
+          "target": "硃批"
+        },
+        {
+          "source": "硃批",
+          "target": "钦此"
+        }
+      ],
+      "b_only_relation_details": []
+    },
+    {
+      "page_a": "0018_p0021",
+      "page_b": "jilin_body-021",
+      "entity_count_a": 22,
+      "entity_count_b": 21,
+      "common_entity_count": 7,
+      "graph_entity_both_sources": 7,
+      "graph_entity_a_only": 0,
+      "graph_entity_b_only": 0,
+      "graph_entity_unconfirmed": 0,
+      "shared_entity_details": [
+        {
+          "entity": "吉林",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        },
+        {
+          "entity": "吉林通志序",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        },
+        {
+          "entity": "太宗",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        },
+        {
+          "entity": "太祖",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        },
+        {
+          "entity": "甲申",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        },
+        {
+          "entity": "盛京",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        },
+        {
+          "entity": "盛京通志",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        }
+      ],
+      "relation_both_sources": 2,
+      "relation_a_only": 15,
+      "relation_b_only": 24,
+      "shared_relation_details": [
+        {
+          "source": "吉林",
+          "target": "盛京通志"
+        },
+        {
+          "source": "吉林",
+          "target": "吉林通志序"
+        }
+      ],
+      "a_only_relation_details": [
+        {
+          "source": "吉林",
+          "target": "戰蹟輿圖詩"
+        },
+        {
+          "source": "吉林",
+          "target": "順治"
+        },
+        {
+          "source": "吉林",
+          "target": "職方"
+        },
+        {
+          "source": "吉林",
+          "target": "志"
+        },
+        {
+          "source": "太宗",
+          "target": "東三省"
+        },
+        {
+          "source": "高宗純皇帝",
+          "target": "戰蹟輿圖詩"
+        },
+        {
+          "source": "太祖",
+          "target": "東三省"
+        },
+        {
+          "source": "盛京",
+          "target": "戰蹟輿圖詩"
+        },
+        {
+          "source": "盛京",
+          "target": "盛京通志"
+        },
+        {
+          "source": "黑龍江",
+          "target": "戰蹟輿圖詩"
+        },
+        {
+          "source": "蘇完部",
+          "target": "戊子嵗"
+        },
+        {
+          "source": "長白山",
+          "target": "鴨綠江部"
+        },
+        {
+          "source": "鴨綠江部",
+          "target": "辛卯嵗"
+        },
+        {
+          "source": "扈倫四部",
+          "target": "甲申"
+        },
+        {
+          "source": "東海",
+          "target": "甲申"
+        }
+      ],
+      "b_only_relation_details": [
+        {
+          "source": "吉林",
+          "target": "东三省"
+        },
+        {
+          "source": "太宗",
+          "target": "吉林通志序"
+        },
+        {
+          "source": "吉林通志",
+          "target": "吉林通志序"
+        },
+        {
+          "source": "吉林通志序",
+          "target": "高宗纯皇帝"
+        },
+        {
+          "source": "吉林通志序",
+          "target": "太祖"
+        },
+        {
+          "source": "吉林通志序",
+          "target": "东三省"
+        },
+        {
+          "source": "吉林通志序",
+          "target": "苏完部"
+        },
+        {
+          "source": "吉林通志序",
+          "target": "鸭绿江部"
+        },
+        {
+          "source": "吉林通志序",
+          "target": "扈伦四部"
+        },
+        {
+          "source": "吉林通志序",
+          "target": "顺治"
+        },
+        {
+          "source": "吉林通志序",
+          "target": "乾隆"
+        },
+        {
+          "source": "吉林通志序",
+          "target": "盛京通志"
+        },
+        {
+          "source": "吉林通志序",
+          "target": "盛京"
+        },
+        {
+          "source": "吉林通志序",
+          "target": "黑龙江"
+        },
+        {
+          "source": "吉林通志序",
+          "target": "东海"
+        },
+        {
+          "source": "吉林通志序",
+          "target": "甲申"
+        },
+        {
+          "source": "吉林通志序",
+          "target": "戊子岁"
+        },
+        {
+          "source": "吉林通志序",
+          "target": "辛卯岁"
+        },
+        {
+          "source": "吉林通志序",
+          "target": "职方"
+        },
+        {
+          "source": "吉林通志序",
+          "target": "长白山"
+        },
+        {
+          "source": "盛京",
+          "target": "东三省"
+        },
+        {
+          "source": "东三省",
+          "target": "黑龙江"
+        },
+        {
+          "source": "东三省",
+          "target": "长白山"
+        },
+        {
+          "source": "长白山",
+          "target": "鸭绿江部"
+        }
+      ]
+    },
+    {
+      "page_a": "0018_p0022",
+      "page_b": "jilin_body-022",
+      "entity_count_a": 26,
+      "entity_count_b": 27,
+      "common_entity_count": 23,
+      "graph_entity_both_sources": 23,
+      "graph_entity_a_only": 0,
+      "graph_entity_b_only": 0,
+      "graph_entity_unconfirmed": 0,
+      "shared_entity_details": [
+        {
+          "entity": "三江",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        },
+        {
+          "entity": "勿吉",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        },
+        {
+          "entity": "吉林",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        },
+        {
+          "entity": "唐虞",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        },
+        {
+          "entity": "夫餘",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        },
+        {
+          "entity": "女眞",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        },
+        {
+          "entity": "宋瓦",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        },
+        {
+          "entity": "挹婁",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        },
+        {
+          "entity": "明志",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        },
+        {
+          "entity": "桑經酈注",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        },
+        {
+          "entity": "沿革",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        },
+        {
+          "entity": "渤海",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        },
+        {
+          "entity": "熱河志",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        },
+        {
+          "entity": "皇輿西域圖志",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        },
+        {
+          "entity": "禹貢",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        },
+        {
+          "entity": "秦漢",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        },
+        {
+          "entity": "肅愼",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        },
+        {
+          "entity": "蓋馬",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        },
+        {
+          "entity": "遼東",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        },
+        {
+          "entity": "郡縣之制",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        },
+        {
+          "entity": "鄭樵",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        },
+        {
+          "entity": "金史",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        },
+        {
+          "entity": "長白",
+          "vector_has_a": true,
+          "vector_has_b": true,
+          "graph_has_a": true,
+          "graph_has_b": true
+        }
+      ],
+      "relation_both_sources": 4,
+      "relation_a_only": 6,
+      "relation_b_only": 10,
+      "shared_relation_details": [
+        {
+          "source": "吉林",
+          "target": "長白"
+        },
+        {
+          "source": "明志",
+          "target": "蓋馬"
+        },
+        {
+          "source": "長白",
+          "target": "三江"
+        },
+        {
+          "source": "渤海",
+          "target": "郡縣之制"
+        }
+      ],
+      "a_only_relation_details": [
+        {
+          "source": "吉林",
+          "target": "修志"
+        },
+        {
+          "source": "熱河志",
+          "target": "乾隆中"
+        },
+        {
+          "source": "皇輿西域圖志",
+          "target": "乾隆中"
+        },
+        {
+          "source": "鄭樵",
+          "target": "修志"
+        },
+        {
+          "source": "金史",
+          "target": "黑龍"
+        },
+        {
+          "source": "修志",
+          "target": "沿革"
+        }
+      ],
+      "b_only_relation_details": [
+        {
+          "source": "吉林",
+          "target": "唐虞"
+        },
+        {
+          "source": "吉林",
+          "target": "粟末"
+        },
+        {
+          "source": "吉林",
+          "target": "黑水"
+        },
+        {
+          "source": "熱河志",
+          "target": "乾隆"
+        },
+        {
+          "source": "熱河志",
+          "target": "秦漢"
+        },
+        {
+          "source": "皇輿西域圖志",
+          "target": "秦漢"
+        },
+        {
+          "source": "皇輿西域圖志",
+          "target": "乾隆"
+        },
+        {
+          "source": "鄭樵",
+          "target": "禹貢"
+        },
+        {
+          "source": "金史",
+          "target": "宋瓦"
+        },
+        {
+          "source": "遼東",
+          "target": "都尉"
+        }
+      ]
+    }
+  ]
+}

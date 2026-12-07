@@ -1,0 +1,63 @@
+{
+  "task": "ALG-08.1",
+  "experiment_id": "NER-03",
+  "config": {
+    "experiment_id": "NER-03",
+    "variant": "TRAIN_DERIVED_LEXICON_CONTEXTUAL",
+    "seed": 20261203,
+    "epochs": 10,
+    "batch_size": 2,
+    "gradient_accumulation_steps": 4,
+    "encoder_lr": 2e-05,
+    "head_lr": 0.001,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "dropout": 0.1,
+    "max_grad_norm": 1.0,
+    "patience": 3,
+    "graph_dim": 128,
+    "heads": 4,
+    "num_labels": 13,
+    "selection_metric": "dev_entity_micro_f1",
+    "external_embeddings": false,
+    "chapter_nodes": false,
+    "test_set_used": false
+  },
+  "checkpoint_roundtrip": "PASS",
+  "token_weighted_accumulation": "PASS",
+  "optimizer_updates": 2,
+  "optimizer_updates_scope": "disposable_smoke_model",
+  "mixed_batch": {
+    "loss_sum": 475.9529957771301,
+    "tokens": 174,
+    "lexical_nodes": 38,
+    "gradient_norm": 7.500348091125488,
+    "expected_missing_gradients": []
+  },
+  "empty_lexical_batch": {
+    "loss_sum": 53.66699409484863,
+    "tokens": 48,
+    "lexical_nodes": 0,
+    "gradient_norm": 4.583858489990234,
+    "expected_missing_gradients": [
+      "graph_encoder.lexical_projection.weight",
+      "graph_encoder.lexical_projection.bias"
+    ]
+  },
+  "evaluation_interface": "PASS",
+  "smoke_metrics_not_benchmark_results": {
+    "loss": 0.9705436092683639,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "samples": 2,
+    "tokens": 174
+  },
+  "peak_gpu_memory_mb": 2226.29,
+  "model_checkpoint_saved": false,
+  "formal_training_started": false,
+  "dev_set_used": false,
+  "test_set_used": false,
+  "validation": "PASS",
+  "trainer_sha256": "0783f95fc4dd6b295cd3f7ed6116302ec2723f89ff7ad6a63fd1dcd579b10006"
+}

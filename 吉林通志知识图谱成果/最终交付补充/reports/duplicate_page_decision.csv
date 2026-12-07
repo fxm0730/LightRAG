@@ -1,0 +1,4 @@
+﻿page,file_a,file_b,similarity,entity_a,entity_b,relation_a,relation_b,recommendation,reason
+20,0018_p0020.txt,jilin_body-020.txt,0.7222,3,0,2,0,优先保留A，B待核验,B没有抽取实体或关系
+21,0018_p0021.txt,jilin_body-021.txt,0.9892,22,21,17,26,保留A和B进行内容核对,高度相似但关系抽取结果差异明显
+22,0018_p0022.txt,jilin_body-022.txt,0.981,26,27,10,14,保留A和B进行内容核对,共有实体较多但关系抽取结果不同

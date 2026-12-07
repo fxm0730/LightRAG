@@ -1,0 +1,9 @@
+{
+  "schema": "NER04_COMPLETE_V1",
+  "artifact": "alg_09_4_13_external_model_validation_v1_1.json",
+  "artifact_type": "json",
+  "size_bytes": 6183,
+  "sha256": "f96d4d828895750c8fd678b9c209733c83b65bb4733db120f177ef893492a270",
+  "complete": true,
+  "metadata": {}
+}

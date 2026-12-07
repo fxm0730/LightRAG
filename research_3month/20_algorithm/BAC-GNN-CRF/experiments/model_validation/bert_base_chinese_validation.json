@@ -1,0 +1,249 @@
+{
+  "task": "ALG-05.2.2.2",
+  "created_at": "2026-12-03T09:01:57.876089+00:00",
+  "model_id": "google-bert/bert-base-chinese",
+  "revision": "8f23c25b06e129b6c986331a13d8d025a92cf0ea",
+  "model_path": "/mnt/d/bac_model_downloads/bert-base-chinese",
+  "torch_version": "2.5.1+cu121",
+  "transformers_version": "4.46.3",
+  "file_integrity": {
+    "config.json": {
+      "bytes": 624,
+      "sha256": "88af762cfb15fa9ce183c84dcbfdc9d635196ba635dfe81f265fdd21d67f4c4c",
+      "verified": true
+    },
+    "model.safetensors": {
+      "bytes": 411553788,
+      "sha256": "3404a1ffd8da507042e8161013ba2a4fc49858b4e3f8fbf5ce5724f94883aec3",
+      "verified": true
+    },
+    "source_revision.json": {
+      "bytes": 188,
+      "sha256": "365828f4df98f4d77d80af6b1df29285ebeb5812adede3be5a10bc124b64b228",
+      "verified": true
+    },
+    "tokenizer.json": {
+      "bytes": 268943,
+      "sha256": "55c5edcfb8936895e019b2d8f97dcb547734f25b29f95009155f4c8c15649aae",
+      "verified": true
+    },
+    "tokenizer_config.json": {
+      "bytes": 49,
+      "sha256": "0f6d13e6f4da6f9e24f22ada6bc3be571123d858d7c0c05a8a7cd55a9c23c2e8",
+      "verified": true
+    },
+    "vocab.txt": {
+      "bytes": 109540,
+      "sha256": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c",
+      "verified": true
+    }
+  },
+  "official_weight_hash_verified": false,
+  "stored_tensor_count": 206,
+  "stored_elements": 102882442,
+  "stored_dtypes": [
+    "torch.float32"
+  ],
+  "encoder_parameter_count": 101677056,
+  "hidden_size": 768,
+  "num_hidden_layers": 12,
+  "num_attention_heads": 12,
+  "vocab_size": 21128,
+  "loading_info": {
+    "missing_keys": [],
+    "unexpected_keys": [
+      "bert.pooler.dense.bias",
+      "bert.pooler.dense.weight",
+      "cls.predictions.bias",
+      "cls.predictions.transform.LayerNorm.bias",
+      "cls.predictions.transform.LayerNorm.weight",
+      "cls.predictions.transform.dense.bias",
+      "cls.predictions.transform.dense.weight",
+      "cls.seq_relationship.bias",
+      "cls.seq_relationship.weight"
+    ],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "tokenizer_examples": [
+    {
+      "text": "吉林通志記載滿洲歷史",
+      "original_char_count": 10,
+      "encoded_token_count": 12,
+      "tokens": [
+        "[CLS]",
+        "吉",
+        "林",
+        "通",
+        "志",
+        "記",
+        "載",
+        "滿",
+        "洲",
+        "歷",
+        "史",
+        "[SEP]"
+      ],
+      "word_ids": [
+        null,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        null
+      ],
+      "unknown_token_count": 0,
+      "position_coverage_pass": true
+    },
+    {
+      "text": "清太祖努爾哈赤",
+      "original_char_count": 7,
+      "encoded_token_count": 9,
+      "tokens": [
+        "[CLS]",
+        "清",
+        "太",
+        "祖",
+        "努",
+        "爾",
+        "哈",
+        "赤",
+        "[SEP]"
+      ],
+      "word_ids": [
+        null,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        null
+      ],
+      "unknown_token_count": 0,
+      "position_coverage_pass": true
+    },
+    {
+      "text": "康熙二十一年巡幸吉林",
+      "original_char_count": 10,
+      "encoded_token_count": 12,
+      "tokens": [
+        "[CLS]",
+        "康",
+        "熙",
+        "二",
+        "十",
+        "一",
+        "年",
+        "巡",
+        "幸",
+        "吉",
+        "林",
+        "[SEP]"
+      ],
+      "word_ids": [
+        null,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        null
+      ],
+      "unknown_token_count": 0,
+      "position_coverage_pass": true
+    },
+    {
+      "text": "契丹與女真",
+      "original_char_count": 5,
+      "encoded_token_count": 7,
+      "tokens": [
+        "[CLS]",
+        "契",
+        "丹",
+        "與",
+        "女",
+        "真",
+        "[SEP]"
+      ],
+      "word_ids": [
+        null,
+        0,
+        1,
+        2,
+        3,
+        4,
+        null
+      ],
+      "unknown_token_count": 0,
+      "position_coverage_pass": true
+    },
+    {
+      "text": "伯都訥地處吉林",
+      "original_char_count": 7,
+      "encoded_token_count": 9,
+      "tokens": [
+        "[CLS]",
+        "伯",
+        "都",
+        "訥",
+        "地",
+        "處",
+        "吉",
+        "林",
+        "[SEP]"
+      ],
+      "word_ids": [
+        null,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        null
+      ],
+      "unknown_token_count": 0,
+      "position_coverage_pass": true
+    }
+  ],
+  "cpu_forward_pass": true,
+  "cpu_output_shape": [
+    2,
+    12,
+    768
+  ],
+  "cuda_forward_pass": true,
+  "cuda_backward_pass": true,
+  "cuda_output_shape": [
+    2,
+    12,
+    768
+  ],
+  "cpu_gpu_max_abs_diff": 1.049041748046875e-05,
+  "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "gradient_tensor_count": 197,
+  "nonzero_gradient_tensor_count": 197,
+  "test_loss": 0.5644407868385315,
+  "peak_allocated_memory_mb": 932.77,
+  "peak_reserved_memory_mb": 1114.0,
+  "pretrained_files_modified": false,
+  "original_dataset_modified": false,
+  "optimizer_step_executed": false,
+  "formal_training_executed": false,
+  "full_dataset_bio_alignment_verified": false,
+  "technical_validation": "PASS"
+}

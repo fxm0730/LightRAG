@@ -1,0 +1,65 @@
+{
+  "task": "ALG-05.3.1",
+  "created_at": "2026-12-03T09:10:38.777575+00:00",
+  "model": "BERT-CRF",
+  "model_role": "baseline",
+  "pretrained_model_path": "/mnt/d/bac_model_downloads/bert-base-chinese",
+  "dataset_path": "/home/fangx/bac_gnn_crf_research/datasets/derived/cclue_ner_bert_aligned_v1_0",
+  "dataset_manifest_sha256": "18fc368390c6c1b9b4b7e538c8190ebf518f2ab1ccd9f7247a72454f16841cef",
+  "local_weight_sha256": "3404a1ffd8da507042e8161013ba2a4fc49858b4e3f8fbf5ce5724f94883aec3",
+  "official_weight_hash_verified": false,
+  "num_labels": 13,
+  "hidden_size": 768,
+  "total_parameters": 102277840,
+  "trainable_parameters": 102277840,
+  "dropout": 0.1,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "batch_size": 2,
+  "sample_ids": [
+    "CCLUE-NER-00083",
+    "CCLUE-NER-00001"
+  ],
+  "sample_split": "train",
+  "original_lengths": [
+    96,
+    123
+  ],
+  "decoded_lengths": [
+    96,
+    123
+  ],
+  "emission_shape": [
+    2,
+    123,
+    13
+  ],
+  "smoke_test_loss": 2.731083631515503,
+  "gradient_checks": {
+    "BERT": {
+      "gradient_tensor_count": 197,
+      "finite": true,
+      "nonzero": true
+    },
+    "Linear": {
+      "gradient_tensor_count": 2,
+      "finite": true,
+      "nonzero": true
+    },
+    "CRF": {
+      "gradient_tensor_count": 3,
+      "finite": true,
+      "nonzero": true
+    }
+  },
+  "peak_allocated_gpu_mb": 942.53,
+  "optimizer_step_executed": false,
+  "formal_training_executed": false,
+  "test_set_model_evaluation": false,
+  "formal_dataset_frozen": false,
+  "bio_constrained_decoding": false,
+  "model_weights_saved": false,
+  "protected_files_unchanged": true,
+  "technical_validation": "PASS",
+  "source_code_sha256": "04a4cfdc292d0b53df57c4596b62ac173e681ec914739a8fb82f2c38db0882dc"
+}

@@ -1,0 +1,210 @@
+{
+  "project": "吉林通志 V7.2 全图质量验收",
+  "nodes": 6957,
+  "edges": 7649,
+  "invalid_edges": 0,
+  "duplicate_edges": 0,
+  "isolated_nodes": 1219,
+  "connected_components": 1537,
+  "largest_component": 4832,
+  "unlabeled_edges": 0,
+  "multilabel_edges_over_two_labels": 123,
+  "relation_type_count": 77,
+  "relation_type_distribution": {
+    "PARTICIPATES_IN": 1383,
+    "参与": 1382,
+    "RECORDED_IN": 734,
+    "记载于": 734,
+    "LOCATED_IN": 690,
+    "位于": 690,
+    "HOLDS_OFFICE": 617,
+    "担任职官": 617,
+    "DESCRIBES": 483,
+    "记述对象": 483,
+    "OCCURS_DURING": 465,
+    "发生时间": 465,
+    "AFFILIATED_WITH": 421,
+    "组织隶属": 421,
+    "DISTRIBUTED_IN": 412,
+    "分布于": 412,
+    "OCCURS_AT": 398,
+    "发生地点": 397,
+    "ADMINISTRATIVELY_WITHIN": 255,
+    "行政隶属": 255,
+    "USES_OBJECT": 182,
+    "使用物品": 182,
+    "CITES": 179,
+    "引用": 179,
+    "FROM_DOCUMENT": 157,
+    "出自文献": 156,
+    "FOLLOWS_INSTITUTION": 140,
+    "遵循制度": 140,
+    "HAS_ETHNIC_AFFILIATION": 135,
+    "族群归属": 135,
+    "APPLIES_DURING": 125,
+    "适用时期": 125,
+    "INVOLVES_WORK": 114,
+    "涉及作品": 114,
+    "CUSTOM_PRACTICED_IN": 98,
+    "习俗适用地域": 98,
+    "HAS_PARENT": 97,
+    "父母为": 97,
+    "HAS_APPLICABLE_PLACE": 85,
+    "记载适用地域": 85,
+    "HAS_COMPONENT_ACTIVITY": 84,
+    "包含环节": 84,
+    "CONCERNS_GROUP": 82,
+    "记载涉及人群": 82,
+    "CREATES_WORK": 79,
+    "编撰或创作": 79,
+    "HAS_APPLICABLE_TIME": 78,
+    "记载适用时间": 78,
+    "ETHNIC_ORIGIN_CLAIM": 75,
+    "族群源出": 75,
+    "PRODUCES": 42,
+    "出产": 42,
+    "EXCERPTED_IN": 35,
+    "摘录见于": 35,
+    "PRACTICES_CUSTOM": 28,
+    "实行习俗": 28,
+    "HAS_NATIVE_PLACE": 26,
+    "籍贯为": 26,
+    "EDITION_OF": 22,
+    "版本属于": 22,
+    "ASSOCIATED_WITH_CALENDAR": 19,
+    "关联节令": 19,
+    "MADE_OF": 14,
+    "由材料制成": 14,
+    "HAS_SPOUSE": 13,
+    "配偶为": 13,
+    "WORSHIPS": 10,
+    "祭祀对象": 10,
+    "HAS_SOURCE_REGION": 6,
+    "来源地域": 6,
+    "APPLIES_TO": 2,
+    "适用于": 2,
+    "出自文獻": 1,
+    "DIFFERENT_FROM": 1,
+    "不同于": 1,
+    "參與": 1,
+    "發生地點": 1
+  },
+  "entity_type_distribution": {
+    "人物": 1553,
+    "地点": 1325,
+    "时间": 940,
+    "文献与作品": 516,
+    "职官": 473,
+    "历史事件": 341,
+    "族群": 295,
+    "物质对象": 285,
+    "制度": 270,
+    "组织机构": 249,
+    "社会群体": 218,
+    "文献记载": 185,
+    "文化习俗": 118,
+    "UNKNOWN": 53,
+    "職官": 29,
+    "地點": 28,
+    "信仰对象": 21,
+    "時間": 20,
+    "歷史事件": 7,
+    "其他": 7,
+    "文獻與作品": 6,
+    "节令": 6,
+    "官职": 3,
+    "節令": 2,
+    "組織機構": 2,
+    "文化習俗": 2,
+    "物質對象": 2,
+    "社會群體": 1
+  },
+  "repair_checks": [
+    {
+      "source": "吉林通志",
+      "target": "上諭",
+      "passed": true,
+      "actual": [
+        "CITES",
+        "INVOLVES_WORK",
+        "RECORDED_IN",
+        "引用",
+        "涉及作品",
+        "记载于"
+      ]
+    },
+    {
+      "source": "吉林通志",
+      "target": "東珠",
+      "passed": true,
+      "actual": [
+        "RECORDED_IN",
+        "记载于"
+      ]
+    },
+    {
+      "source": "貝勒",
+      "target": "納林布祿",
+      "passed": true,
+      "actual": [
+        "HOLDS_OFFICE",
+        "担任职官"
+      ]
+    },
+    {
+      "source": "貝勒",
+      "target": "錦台什",
+      "passed": true,
+      "actual": [
+        "HOLDS_OFFICE",
+        "担任职官"
+      ]
+    },
+    {
+      "source": "貝勒",
+      "target": "布揚古",
+      "passed": true,
+      "actual": [
+        "HOLDS_OFFICE",
+        "担任职官"
+      ]
+    },
+    {
+      "source": "防禦",
+      "target": "伊勒杭阿",
+      "passed": true,
+      "actual": [
+        "HOLDS_OFFICE",
+        "担任职官"
+      ]
+    },
+    {
+      "source": "布揚古",
+      "target": "西城",
+      "passed": true,
+      "actual": [
+        "LOCATED_IN",
+        "位于"
+      ]
+    },
+    {
+      "source": "正身旗丁",
+      "target": "雜項壯丁",
+      "passed": true,
+      "actual": [
+        "DIFFERENT_FROM",
+        "不同于"
+      ]
+    }
+  ],
+  "structural_comparison": {
+    "node_count_before": 6957,
+    "node_count_after": 6957,
+    "edge_count_before": 7649,
+    "edge_count_after": 7649,
+    "node_id_changes": 0,
+    "edge_count_change": 0
+  },
+  "v7_1_sha256_before": "ba3c30735756811edb28f20c4e7649ed892197e2d361bb049527726b92534353",
+  "v7_1_unchanged": true
+}

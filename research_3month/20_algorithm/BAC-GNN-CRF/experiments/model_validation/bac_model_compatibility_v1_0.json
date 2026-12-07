@@ -1,0 +1,62 @@
+{
+  "task": "ALG-06.3.1",
+  "model_id": "Jihuai/bert-ancient-chinese",
+  "revision": "1eb4c2023b541119a81c39be9151ca292f836492",
+  "validated_at": "2026-12-04T04:00:15.076899+00:00",
+  "hidden_size": 768,
+  "vocab_size": 38208,
+  "encoder_parameters": 114794496,
+  "weight_sha256": "82b15eade45e2a1ae4f093bf73849549b547d0cdcf276c6c80455a8f97506ebe",
+  "ignored_weight_keys": [
+    "bert.embeddings.position_ids",
+    "cls.predictions.bias",
+    "cls.predictions.transform.dense.weight",
+    "cls.predictions.transform.dense.bias",
+    "cls.predictions.transform.LayerNorm.weight",
+    "cls.predictions.transform.LayerNorm.bias",
+    "cls.predictions.decoder.weight",
+    "cls.predictions.decoder.bias"
+  ],
+  "restricted_weight_loading": true,
+  "tokenizer_alignment": [
+    {
+      "text": "吉林通志",
+      "characters": 4,
+      "unknown_tokens": 0,
+      "alignment": "PASS"
+    },
+    {
+      "text": "乾隆年間設置將軍",
+      "characters": 8,
+      "unknown_tokens": 0,
+      "alignment": "PASS"
+    },
+    {
+      "text": "滿洲蒙古錫伯",
+      "characters": 6,
+      "unknown_tokens": 0,
+      "alignment": "PASS"
+    },
+    {
+      "text": "山川疆域職官",
+      "characters": 6,
+      "unknown_tokens": 0,
+      "alignment": "PASS"
+    }
+  ],
+  "cpu_output_shape": [
+    4,
+    10,
+    768
+  ],
+  "gpu_output_shape": [
+    4,
+    10,
+    768
+  ],
+  "cpu_gpu_max_abs_difference": 1.4781951904296875e-05,
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "validation": "PASS",
+  "training_performed": false,
+  "test_set_used": false
+}

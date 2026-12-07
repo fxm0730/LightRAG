@@ -1,0 +1,12 @@
+{
+  "schema": "NER04_COMPLETE_V1",
+  "artifact": "epoch_05.pt",
+  "artifact_type": "pytorch_checkpoint",
+  "size_bytes": 1388694830,
+  "sha256": "9a9924797fe1b0fc6fd246bc48a9fb8794acc4d412fc69df77f43f634238b72a",
+  "complete": true,
+  "metadata": {
+    "epoch": 5,
+    "global_step": 955
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "source_graph": "results/final_delivery/v7_2/jilin_v7_2_normalized.graphml",
+  "source_version": "V7.2",
+  "entity_count": 6957,
+  "relation_count": 7649,
+  "entity_csv": "jilin_v73_entities_baseline.csv",
+  "relation_csv": "jilin_v73_relations_baseline.csv",
+  "note": "V7.2基准数据导出，尚非V7.3修订图谱",
+  "original_graph_modified": false
+}

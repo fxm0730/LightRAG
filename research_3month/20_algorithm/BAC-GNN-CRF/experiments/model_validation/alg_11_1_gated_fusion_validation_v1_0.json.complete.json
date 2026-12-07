@@ -1,0 +1,9 @@
+{
+  "schema": "NER04_COMPLETE_V1",
+  "artifact": "alg_11_1_gated_fusion_validation_v1_0.json",
+  "artifact_type": "json",
+  "size_bytes": 5214,
+  "sha256": "72a228c9ca2e1dcefa341eb64977e762e2f169ffc4f6c4ecba1f3995e7d40ecb",
+  "complete": true,
+  "metadata": {}
+}

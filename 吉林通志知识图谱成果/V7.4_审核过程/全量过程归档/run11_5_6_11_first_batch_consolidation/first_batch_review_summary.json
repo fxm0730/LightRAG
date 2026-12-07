@@ -1,0 +1,27 @@
+{
+  "任务编号": "run11.5.6.11",
+  "生成时间": "2026-12-02T17:55:50",
+  "样本数量": 10,
+  "精确证据数量": 22,
+  "精确证据覆盖样本": 10,
+  "历史候选结论统计": {
+    "存在实质问题": 5,
+    "需要补充": 3,
+    "证据支持": 2
+  },
+  "来源全部匹配样本": 10,
+  "扫描原图核验完成": 0,
+  "人工终审完成": 0,
+  "批准修改数量": 0,
+  "输入文件SHA256": {
+    "results/audit_v74_military/run11_5_6_4_2_semantic_review/V74_100条样本人工复核表.csv": "82fec8a3bac0a8ca5425663c7cd7be6e386191ddecfb3cad49d05dcdfcb642a8",
+    "results/audit_v74_military/run11_5_6_4_2_3_review_consolidation/V74_100条样本候选复核修订表.csv": "7d9416b2dbe67f6cf38712ed65d8c363da0fc80e82d92e048d1d8c1ab8922673",
+    "results/audit_v74_military/run11_5_6_8_val007_schema_decision/VAL007_Schema裁定总结.json": "7d9f0a2d4272436c0a28ae6821abffbb2b328a51a328f1a07d186417c41f40d2",
+    "results/audit_v74_military/run11_5_6_8_val007_schema_decision/VAL007_代表性精确证据表.csv": "473b6128b8ec35a6d40fad780dd2d144d0fa2f9e1337d521d909f05a2af65bf7",
+    "results/audit_v74_military/run11_5_5_schema_constraints/schema_relation_constraints.json": "7d23af9bf5581807ed509531d4c81f315035aa4917048093f305ba70bb574b1c"
+  },
+  "成果性质": "OCR证据与Schema草案辅助候选审核",
+  "原始数据修改": false,
+  "正式知识图谱修改": false,
+  "正式Schema修改": false
+}

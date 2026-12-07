@@ -1,0 +1,542 @@
+[
+  {
+    "question": "《吉林通志序》认为吉林地方沿革考证有哪些困难？",
+    "response": "《吉林通志序》在论述修志之难时指出，吉林地方的沿革考证尤难，主要体现在以下几个方面：\n\n**一、修志本身已难，而吉林尤难**\n\n序文开宗明义称“修志之难尚矣，而於吉林则尤难”。方志之书首重沿革，乾隆年间敕修《热河志》及《皇舆西域图志》皆属剏举，其沿革仅始自秦汉以来；而吉林则肇自唐虞，事追隆古，较西北之开辟独前千数百年，年代更为久远，考订自然更难。\n\n**二、部族称号纷繁、建置屡经更易**\n\n吉林之地，挹娄、勿吉之殊称，肃慎、女真之异号，别为七部，判为五京；夫余界接于掩递，黑水中分于桐地，部族之数已极纠纷。大岭以东七县隶于都尉，粟末以北三州置于渤海，郡县之制权舆于此。必须尽明昔时“四至八到”之分，才能定今日星罗棋布之势，这是沿革之难的第一端。序文又言自唐虞迄今，国、部、府、路、卫、所之名屡经更易，分合同异最为纠纷。\n\n**三、山川记载荒略、传闻失真**\n\n序文引郑樵“疆域有时而更，山川千古不易”之说，指出山川是划分疆域的依据。吉林之山以长白山峙其东南，绵亘千余里，三江发源于长白山，其源流或千余里或五六千里。然而自来史志荒略殊多，如“盖马”之号，《明一统志》误认于辽东；“黑龍”之名，《金史》谬施于宋瓦。这是由于年代绵长、道路悠远，传闻不免失真；兼之文字互殊、声音屡译，记载尤不能无误。\n\n**四、需综合多种考订方法方能厘清**\n\n正因上述困难，序文提出欲“例综《禹贡》，兼桑经郦注之规，体列方言，备译史舌人之掌”，若非寻山脉水、访渎搜源，则难以纠正史志中的种种讹误。\n\n### References\n\n- [1] 0018_p0022.txt\n- [3] jilin_body-022.txt\n- [15] jilin_body-021.txt",
+    "references": [
+      {
+        "reference_id": "1",
+        "file_path": "0018_p0022.txt",
+        "content": null
+      },
+      {
+        "reference_id": "2",
+        "file_path": "0018_p0347.txt",
+        "content": null
+      },
+      {
+        "reference_id": "3",
+        "file_path": "jilin_body-022.txt",
+        "content": null
+      },
+      {
+        "reference_id": "4",
+        "file_path": "0018_p0079.txt",
+        "content": null
+      },
+      {
+        "reference_id": "5",
+        "file_path": "0018_p0029.txt",
+        "content": null
+      },
+      {
+        "reference_id": "6",
+        "file_path": "0018_p0059.txt",
+        "content": null
+      },
+      {
+        "reference_id": "7",
+        "file_path": "0018_p0027.txt",
+        "content": null
+      },
+      {
+        "reference_id": "8",
+        "file_path": "0018_p0422.txt",
+        "content": null
+      },
+      {
+        "reference_id": "9",
+        "file_path": "0018_p0018.txt",
+        "content": null
+      },
+      {
+        "reference_id": "10",
+        "file_path": "0018_p0162.txt",
+        "content": null
+      },
+      {
+        "reference_id": "11",
+        "file_path": "jilin_body-021.txt",
+        "content": null
+      },
+      {
+        "reference_id": "12",
+        "file_path": "0018_p0217.txt",
+        "content": null
+      },
+      {
+        "reference_id": "13",
+        "file_path": "0018_p0037.txt",
+        "content": null
+      },
+      {
+        "reference_id": "14",
+        "file_path": "0018_p0430.txt",
+        "content": null
+      },
+      {
+        "reference_id": "15",
+        "file_path": "0018_p0021.txt",
+        "content": null
+      },
+      {
+        "reference_id": "16",
+        "file_path": "0018_p0028.txt",
+        "content": null
+      },
+      {
+        "reference_id": "17",
+        "file_path": "0018_p0034.txt",
+        "content": null
+      },
+      {
+        "reference_id": "18",
+        "file_path": "0018_p0382.txt",
+        "content": null
+      },
+      {
+        "reference_id": "19",
+        "file_path": "0018_p0155.txt",
+        "content": null
+      },
+      {
+        "reference_id": "20",
+        "file_path": "0018_p0160.txt",
+        "content": null
+      }
+    ],
+    "response_time": 6.08,
+    "success": true
+  },
+  {
+    "question": "《吉林通志序》如何描述长白山及其山川水系？",
+    "response": "《吉林通志序》对长白山及其山川水系的描述，主要体现在以下几个方面：\n\n**一、长白山与清朝发祥**\n\n序文将长白山视为清朝皇迹肇基的象征。文中记“皇迹肇基，實在明之中葉”，继而叙及“戊子歲蘇完部來朝，辛卯歲收服長白山之鴨綠江部”，其后扈伦四部次第削平、威棱覃及东海。序文又概括大事志的编纂意图为“自長白衍祥以至用兵羅剎，撮其大事”，并称“國家建邦啟士，出震乘乾，剏業始基，實維茲地”，显示长白山被定位为王朝开创的祥瑞之源与根本重地（见[9]、[11]、[6]）。\n\n**二、山川定疆与三江为纲**\n\n序文引述“郡縣有時而更，山川千古不易，故禹貢以山川定疆界”之说，指出吉林之山古有不咸（即长白山）、盖马，水有粟末、鸭绿，其名号垂数千年，以今地望核之皆班班可考。书中因此“別爲水道，備紀源流，以水爲經，卽以水所歷之山谷城邑爲緯”，并明确“松花、圖門、鴨綠三江以爲之綱，眾水爲目”，使吉林全境如指诸掌（[19]）。\n\n**三、长白山地位与祭祀**\n\n序文类目中特列“壇廟”一门，记“吉林名山大川如長白、松花，禮隆命祀，樓神壇宇，皆當年奉敕興修”，国家有大典礼则遣官祭告，以示报功崇德之意（[19]）。\n\n综上，序文从王朝发祥、山川定疆与水系纲目、祭祀典礼三个层面，确立了长白山在《吉林通志》全书中的核心地位。\n\n### References\n\n- [9] jilin_body-021.txt\n- [11] 0018_p0021.txt\n- [6] 0018_p0029.txt\n- [19] 0018_p0031.txt",
+    "references": [
+      {
+        "reference_id": "1",
+        "file_path": "0018_p0259.txt",
+        "content": null
+      },
+      {
+        "reference_id": "2",
+        "file_path": "0018_p0232.txt",
+        "content": null
+      },
+      {
+        "reference_id": "3",
+        "file_path": "0018_p0398.txt",
+        "content": null
+      },
+      {
+        "reference_id": "4",
+        "file_path": "0018_p0335.txt",
+        "content": null
+      },
+      {
+        "reference_id": "5",
+        "file_path": "0018_p0228.txt",
+        "content": null
+      },
+      {
+        "reference_id": "6",
+        "file_path": "0018_p0029.txt",
+        "content": null
+      },
+      {
+        "reference_id": "7",
+        "file_path": "0018_p0236.txt",
+        "content": null
+      },
+      {
+        "reference_id": "8",
+        "file_path": "0018_p0397.txt",
+        "content": null
+      },
+      {
+        "reference_id": "9",
+        "file_path": "jilin_body-021.txt",
+        "content": null
+      },
+      {
+        "reference_id": "10",
+        "file_path": "0018_p0428.txt",
+        "content": null
+      },
+      {
+        "reference_id": "11",
+        "file_path": "0018_p0021.txt",
+        "content": null
+      },
+      {
+        "reference_id": "12",
+        "file_path": "0018_p0162.txt",
+        "content": null
+      },
+      {
+        "reference_id": "13",
+        "file_path": "0018_p0439.txt",
+        "content": null
+      },
+      {
+        "reference_id": "14",
+        "file_path": "0018_p0122.txt",
+        "content": null
+      },
+      {
+        "reference_id": "15",
+        "file_path": "0018_p0256.txt",
+        "content": null
+      },
+      {
+        "reference_id": "16",
+        "file_path": "0018_p0251.txt",
+        "content": null
+      },
+      {
+        "reference_id": "17",
+        "file_path": "0018_p0237.txt",
+        "content": null
+      },
+      {
+        "reference_id": "18",
+        "file_path": "0018_p0260.txt",
+        "content": null
+      },
+      {
+        "reference_id": "19",
+        "file_path": "0018_p0031.txt",
+        "content": null
+      },
+      {
+        "reference_id": "20",
+        "file_path": "0018_p0225.txt",
+        "content": null
+      }
+    ],
+    "response_time": 5.59,
+    "success": true
+  },
+  {
+    "question": "吉林地区历史上的部族名称和行政建置有哪些变化？",
+    "response": "吉林地区历史上的部族名称与行政建置经历了漫长而复杂的演变，以下依据文献记载分述其变化脉络。\n\n## 一、部族名称的演变\n\n据《吉林通志》记载，吉林沿革“肇自唐虞”，其部族名称屡经更易。远古至周代，此地称**息慎（肃慎、稷慎）**，郝懿行认为这些是“声转字通”，实为一国，其名自唐虞时已见于中国，下讫西汉都无异称，绵延二千余年。此后名称相继变为**挹娄、勿吉、靺鞨**等，并有“挹娄勿吉之殊称，肃慎女真之异号”之说，部族“别为七部，判为五京”。据载靺鞨七部所分之地，吉林“十得八九”，其中粟末并其西南、黑水据其东北。隋至唐开元以前，该地为“靺鞨及高丽北境”。此外，豆莫娄（魏书作大莫卢，唐书作达末娄）亦为相关部族，其国在勿吉国北，即旧北扶余之地。文献还记载渤海曾在此立学，并称“渤海国土当全在吉林”。\n\n## 二、行政建置的演变\n\n**辽金元明时期**，吉林之地“为州为部为路为卫”，通过“分土受治”渐启规模。\n\n**清代建置**方面，吉林为清代重要行政区，设有**吉林将军**驻守，不在盛京管辖之下。其地幅员数千里，划分为十二区，设立吉林府及将军治所，官职包括将军、道员、府、厅、县，以及吉林候补道、分防副都统、协领、厅同知等。所属有宁古塔、伯都讷、三姓等城，并设吉林、长春两厅，拉林、阿勒楚喀、长春厅、靠山屯、半拉山等地归其管辖。吉林府为分图之首，设有知府，并有候补知府署理；长春府虽建府号而不置倚郭之县。此外还有吉林厅（境内设分防伊通河巡检）、三姓（由副都统全制其地）、阿勒楚喀（设副都统一员，可兼辖拉林）等专城驻守之地。\n\n**光绪改制**是重要的官制变革，文献明确记载此后厅县开始在吉林增设。文献还提到“吉林统部”按时代为序编排属下城及府厅州县的沿革，以及永吉州曾设于吉林乌拉、初隶奉天府，后改设理事同知等建置调整。\n\n### 参考资料\n- [1] 0018_p0022.txt\n- [3] jilin_body-022.txt\n- [13] 0018_p0027.txt\n- [17] 0018_p0410.txt\n- [10] 0018_p0079.txt",
+    "references": [
+      {
+        "reference_id": "1",
+        "file_path": "0018_p0022.txt",
+        "content": null
+      },
+      {
+        "reference_id": "2",
+        "file_path": "0018_p0439.txt",
+        "content": null
+      },
+      {
+        "reference_id": "3",
+        "file_path": "jilin_body-022.txt",
+        "content": null
+      },
+      {
+        "reference_id": "4",
+        "file_path": "0018_p0422.txt",
+        "content": null
+      },
+      {
+        "reference_id": "5",
+        "file_path": "0018_p0031.txt",
+        "content": null
+      },
+      {
+        "reference_id": "6",
+        "file_path": "0018_p0092.txt",
+        "content": null
+      },
+      {
+        "reference_id": "7",
+        "file_path": "0018_p0021.txt",
+        "content": null
+      },
+      {
+        "reference_id": "8",
+        "file_path": "0018_p0140.txt",
+        "content": null
+      },
+      {
+        "reference_id": "9",
+        "file_path": "jilin_body-021.txt",
+        "content": null
+      },
+      {
+        "reference_id": "10",
+        "file_path": "0018_p0079.txt",
+        "content": null
+      },
+      {
+        "reference_id": "11",
+        "file_path": "0018_p0023.txt",
+        "content": null
+      },
+      {
+        "reference_id": "12",
+        "file_path": "0018_p0174.txt",
+        "content": null
+      },
+      {
+        "reference_id": "13",
+        "file_path": "0018_p0027.txt",
+        "content": null
+      },
+      {
+        "reference_id": "14",
+        "file_path": "0018_p0139.txt",
+        "content": null
+      },
+      {
+        "reference_id": "15",
+        "file_path": "0018_p0396.txt",
+        "content": null
+      },
+      {
+        "reference_id": "16",
+        "file_path": "0018_p0391.txt",
+        "content": null
+      },
+      {
+        "reference_id": "17",
+        "file_path": "0018_p0410.txt",
+        "content": null
+      },
+      {
+        "reference_id": "18",
+        "file_path": "0018_p0437.txt",
+        "content": null
+      },
+      {
+        "reference_id": "19",
+        "file_path": "0018_p0093.txt",
+        "content": null
+      },
+      {
+        "reference_id": "20",
+        "file_path": "0018_p0246.txt",
+        "content": null
+      }
+    ],
+    "response_time": 10.54,
+    "success": true
+  },
+  {
+    "question": "《吉林通志序》提到了哪些历史文献记载不足的问题？",
+    "response": "《吉林通志序》在论述修志之难时，集中指出了以往历史文献对吉林记载不足、疏漏与失真等多方面的问题，具体如下：\n\n**一、吉林自来无专书，事迹仅附见他志**\n\n序文明确指出，天下郡县皆有志，而“吉林独无专书”，其事迹“大凡仅附见于《盛京通志》之内”。由于没有专门志书，乾隆以后政事的因革、壤地的离合、人民的耗登、秩官的增裁、名号的升降，都无从考证。序文还称“纪述吉林之书不见于前史”，明《一统志》所载“十未举其二三”；乾隆元年王河所纂《盛京通志》及四十八年敕撰本虽合东三省事并记，但“皆以盛京为主，吉林及黑龙江特从附载”，故“彼详此略”。道光四年萨迎阿所撰《吉林外纪》“仅钞录通志兼及吏牍，体例庞杂，文不雅训，考证尤疏，难可依据”。\n\n**二、汉唐文献记载缺略，不足据依**\n\n序文称吉林“自來紀載未有專書”，汉史中“三韩之说”是范氏（范晔）的诬辞，渤海大氏之文“仅《唐书》之旁及”，且“书缺有间，不足据依”。\n\n**三、山川地理记载荒略失真**\n\n序文引郑樵“疆域有时而更，山川千古不易”之说，指出“自来史志荒略殊多”，并举两例：一是“盖马之号，明志误认于辽东”；二是“黑龙之名，金史谬施于宋瓦”。其原因在于“年禅绵长，道路悠远，传闻不免失真”，兼之“文字互殊，声音屡译，记载尤不能无误”。\n\n**四、沿革记载纠纷难理**\n\n序文称方志之书首重沿革，而吉林“肇自唐虞”，挹娄、勿吉之殊称，肃慎、女真之异号，“别为七部，判为五京”，部族之数已极纠纷；加之“大岭以东七县隶于都尉，粟末以北三州置于渤海”，郡县之制权舆于此，必须尽明昔日“四至八到之分”，才能确定今日“星罗棋布之势”，此为“沿革之难志者一也”。\n\n综上，序文通过这些论述，说明了编纂《吉林通志》的必要性与迫切性。\n\n### References\n\n- [5] 0018_p0021.txt\n- [3] 0018_p0027.txt\n- [9] 0018_p0022.txt\n- [13] 0018_p0018.txt\n- [7] jilin_body-021.txt",
+    "references": [
+      {
+        "reference_id": "1",
+        "file_path": "0018_p0029.txt",
+        "content": null
+      },
+      {
+        "reference_id": "2",
+        "file_path": "0018_p0131.txt",
+        "content": null
+      },
+      {
+        "reference_id": "3",
+        "file_path": "0018_p0027.txt",
+        "content": null
+      },
+      {
+        "reference_id": "4",
+        "file_path": "0018_p0120.txt",
+        "content": null
+      },
+      {
+        "reference_id": "5",
+        "file_path": "0018_p0021.txt",
+        "content": null
+      },
+      {
+        "reference_id": "6",
+        "file_path": "0018_p0098.txt",
+        "content": null
+      },
+      {
+        "reference_id": "7",
+        "file_path": "jilin_body-021.txt",
+        "content": null
+      },
+      {
+        "reference_id": "8",
+        "file_path": "0018_p0176.txt",
+        "content": null
+      },
+      {
+        "reference_id": "9",
+        "file_path": "0018_p0022.txt",
+        "content": null
+      },
+      {
+        "reference_id": "10",
+        "file_path": "0018_p0173.txt",
+        "content": null
+      },
+      {
+        "reference_id": "11",
+        "file_path": "jilin_body-022.txt",
+        "content": null
+      },
+      {
+        "reference_id": "12",
+        "file_path": "0018_p0102.txt",
+        "content": null
+      },
+      {
+        "reference_id": "13",
+        "file_path": "0018_p0018.txt",
+        "content": null
+      },
+      {
+        "reference_id": "14",
+        "file_path": "0018_p0228.txt",
+        "content": null
+      },
+      {
+        "reference_id": "15",
+        "file_path": "0018_p0037.txt",
+        "content": null
+      },
+      {
+        "reference_id": "16",
+        "file_path": "0018_p0172.txt",
+        "content": null
+      },
+      {
+        "reference_id": "17",
+        "file_path": "0018_p0046.txt",
+        "content": null
+      },
+      {
+        "reference_id": "18",
+        "file_path": "0018_p0101.txt",
+        "content": null
+      },
+      {
+        "reference_id": "19",
+        "file_path": "0018_p0059.txt",
+        "content": null
+      },
+      {
+        "reference_id": "20",
+        "file_path": "0018_p0097.txt",
+        "content": null
+      }
+    ],
+    "response_time": 8.07,
+    "success": true
+  },
+  {
+    "question": "吉林地方志编纂工作具有哪些历史和地理方面的特殊性？",
+    "response": "## 吉林地方志编纂的历史与地理特殊性\n\n根据《吉林通志》序文及凡例的论述，吉林修志工作的特殊性主要体现在以下几个方面。\n\n### 一、总体判断：修志之难，于吉林尤难\n\n原文开宗明义地指出：“修志之难尚矣，而于吉林则尤难。”这一判断贯穿全篇，其“难”具体表现在沿革、山川、纪载三个层面。\n\n### 二、历史沿革方面的特殊性\n\n**1. 历史悠久，溯源极古。** 一般方志的沿革多“仅始自秦汉以来”，如乾隆年间敕修的《热河志》《皇舆西域图志》皆属剏举。而吉林“则肇自唐虞，事追隆古”，较西北之开闢独前千数百年。\n\n**2. 部族称号纷繁，建置变迁复杂。** 吉林历史上“挹娄勿吉之殊称，肃慎女真之异号，别为七部，判为五京”，又有夫余界接、黑水中分，部族之数已极纠纷；大岭以东七县隶于都尉，粟末以北三州置于渤海，郡县之制由此肇始。必须尽明昔时“四至八到”之分，才能确定今日“星罗棋布”之势——这是沿革之难的第一层。\n\n**3. 自来无专书，纪载缺乏凭借。** 序文指出“一方之书不能不藉于一方之纪，而吉林则自来纪载未有专书”：汉史三韩之说属范氏诬辞，渤海大氏之文仅《唐书》旁及，“书缺有间，不足据依”。吉林事迹大凡仅附见于《盛京通志》之内，而乾隆以后因时制宜、政多因革，壤地有离合、人民有耗登、秩官有增裁、名号有升降，“以今准昔，未易殚言”。\n\n**4. 专志编纂实为剏举。** 凡例说明：乾隆元年王河纂《盛京通志》、四十八年敕撰《盛京通志》始合东三省事并记，但“皆以盛京为主，吉林及黑龙江特从附载，故彼详此略”；道光四年萨迎阿所撰《吉林外纪》“仅钞录通志兼及吏牍，体例庞杂，文不雅训，考证尤疏，难可依据”。因此“吉林之隶职方三百一十余年，今之专志实为剏举”，故谨依《钦定盛京通志》成式酌加损益，凡十三目统名以志。\n\n### 三、地理方面的特殊性\n\n**1. 山川纪载荒略失眞。** 郑樵云“疆域有时而更，山川千古不易”，山川正是疆域所由分。吉林之山以长白山峙其东南，绵亘千余里，三江发源于长白，源流或千余里或五六千里。但“自来史志荒略殊多”，如盖马之号被《明志》误认于辽东，黑龍之名被《金史》谬施于宋瓦；加之年禅绵长、道路悠远，传闻不免失眞，兼之“文字互殊，声音屡译，记载尤不能无误”。\n\n**2. 必须以山川定疆界。** 志书主张循《禹贡》以山川定疆界之义，纯用桑经郦注之例，“以水为经，即以水所历之山谷城邑为纬”，以松花、图们、鸭绿三江为纲、众水为目，方能“吉林全境如指诸掌”。同时因“今昔殊名，清汉异字”，须附为语解以代舌人。\n\n**3. 幅员辽阔而图说难详。** 图例称吉林“幅员辽阔，方数千里，而为区者仅十有二”，书的尺幅有限难以求详，故别为十四图附于书后，因地制宜：总图二（旧界、新界），吉林府为分图之首，长春府次之，伯都讷、宾州、五常、双城各分图，甯古塔、三姓、珲春又为分图三，各以十里或二百里、百里开方。\n\n**4. 疆域地位特殊。** 原文强调吉林“形束壤制，视内地无殊而视内省尤重”，然“三百年来省志未立”，故编纂疆域之篇尤具紧迫性。\n\n综上，吉林修志之难，源于沿革追溯之远、部族建置之纷、专书纪载之缺，以及山川名号之荒略讹误、幅员图说之难详，这正是《吉林通志》作为“剏举”之专志所面对的历史与地理特殊性。\n\n### References\n\n- [1] 0018_p0022.txt\n- [3] jilin_body-022.txt\n- [5] 0018_p0027.txt\n- [7] 0018_p0018.txt\n- [13] 0018_p0021.txt",
+    "references": [
+      {
+        "reference_id": "1",
+        "file_path": "0018_p0022.txt",
+        "content": null
+      },
+      {
+        "reference_id": "2",
+        "file_path": "0018_p0347.txt",
+        "content": null
+      },
+      {
+        "reference_id": "3",
+        "file_path": "jilin_body-022.txt",
+        "content": null
+      },
+      {
+        "reference_id": "4",
+        "file_path": "0018_p0131.txt",
+        "content": null
+      },
+      {
+        "reference_id": "5",
+        "file_path": "0018_p0027.txt",
+        "content": null
+      },
+      {
+        "reference_id": "6",
+        "file_path": "0018_p0196.txt",
+        "content": null
+      },
+      {
+        "reference_id": "7",
+        "file_path": "0018_p0018.txt",
+        "content": null
+      },
+      {
+        "reference_id": "8",
+        "file_path": "0018_p0140.txt",
+        "content": null
+      },
+      {
+        "reference_id": "9",
+        "file_path": "0018_p0040.txt",
+        "content": null
+      },
+      {
+        "reference_id": "10",
+        "file_path": "0018_p0170.txt",
+        "content": null
+      },
+      {
+        "reference_id": "11",
+        "file_path": "jilin_body-021.txt",
+        "content": null
+      },
+      {
+        "reference_id": "12",
+        "file_path": "0018_p0437.txt",
+        "content": null
+      },
+      {
+        "reference_id": "13",
+        "file_path": "0018_p0021.txt",
+        "content": null
+      },
+      {
+        "reference_id": "14",
+        "file_path": "0018_p0423.txt",
+        "content": null
+      },
+      {
+        "reference_id": "15",
+        "file_path": "0018_p0031.txt",
+        "content": null
+      },
+      {
+        "reference_id": "16",
+        "file_path": "0018_p0155.txt",
+        "content": null
+      },
+      {
+        "reference_id": "17",
+        "file_path": "0018_p0037.txt",
+        "content": null
+      },
+      {
+        "reference_id": "18",
+        "file_path": "0018_p0172.txt",
+        "content": null
+      },
+      {
+        "reference_id": "19",
+        "file_path": "0018_p0234.txt",
+        "content": null
+      },
+      {
+        "reference_id": "20",
+        "file_path": "0018_p0102.txt",
+        "content": null
+      }
+    ],
+    "response_time": 14.74,
+    "success": true
+  }
+]
