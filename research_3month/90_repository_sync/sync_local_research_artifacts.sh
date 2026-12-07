@@ -71,10 +71,10 @@ copy_tree() {
   local dst="$2"
   if [[ -d "$src" ]]; then
     if [[ "$MODE" == "--dry-run" ]]; then
-      rsync -avn --delete-excluded "$src/" "$dst/"
+      rsync -avn --exclude="*.pt" --exclude="*.pth" --exclude="*.safetensors" --exclude="*.jsonl" --exclude=".env*" --exclude="*.pem" --exclude="*.key" "$src/" "$dst/"
     else
       mkdir -p "$dst"
-      rsync -av --checksum "$src/" "$dst/"
+      rsync -av --checksum --exclude="*.pt" --exclude="*.pth" --exclude="*.safetensors" --exclude="*.jsonl" --exclude=".env*" --exclude="*.pem" --exclude="*.key" "$src/" "$dst/"
     fi
   fi
 }
@@ -177,7 +177,7 @@ fi
 
 echo "========== 8. 安全扫描 =========="
 if [[ "$MODE" == "--apply" ]]; then
-  if find "$CLONE_DIR/$ALG_DEST" "$CLONE_DIR/$GRAPH_ROOT" -type f \( -name '*.pt' -o -name '*.pth' -o -name '*.safetensors' -o -name '.env' -o -name '*.pem' -o -name '*.key' \) -print -quit 2>/dev/null | grep -q .; then
+  if find "$CLONE_DIR/$ALG_DEST" "$CLONE_DIR/$GRAPH_ROOT" -type f \( -name '*.pt' -o -name '*.pth' -o -name '*.safetensors' -o -name '*.jsonl' -o -name '.env*' -o -name '*.pem' -o -name '*.key' -o -name '*.token' -o -name '*.secret' -o -name 'id_rsa*' \) -print -quit 2>/dev/null | grep -q .; then
     echo "发现禁止同步的权重/密钥文件，停止提交。"
     exit 1
   fi
