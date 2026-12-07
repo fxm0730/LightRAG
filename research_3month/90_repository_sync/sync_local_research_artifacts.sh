@@ -105,6 +105,7 @@ copy_selected_files() {
 
 echo "========== 1. 算法源码 =========="
 copy_selected_files "$ALG_ROOT/src" "$CLONE_DIR/$ALG_DEST/src" "*.py"
+copy_selected_files "$ALG_ROOT/docs" "$CLONE_DIR/$ALG_DEST/docs" "*.md"
 copy_selected_files "$ALG_ROOT/experiments" "$CLONE_DIR/$ALG_DEST/experiments" "*.py"
 
 echo "========== 2. 算法验证报告 =========="
