@@ -14,6 +14,9 @@ REMOTE_ARCHIVE="research_3month/00_project_management/研究进度存档.md"
 ALG_DEST="research_3month/20_algorithm/BAC-GNN-CRF"
 GRAPH_DEST="吉林通志知识图谱成果/V7.3_发布包"
 
+command -v git >/dev/null 2>&1 || { echo "缺少git，请先安装git。"; exit 1; }
+command -v rsync >/dev/null 2>&1 || { echo "缺少rsync；请执行 sudo apt-get install rsync 后重试。"; exit 1; }
+
 if [[ "$MODE" != "--dry-run" && "$MODE" != "--apply" ]]; then
   echo "用法：$0 [--dry-run|--apply]"
   exit 2
