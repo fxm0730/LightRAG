@@ -18,7 +18,9 @@
 | `30_knowledge_graph/Jilin-Tongzhi/` | 吉林通志V7.3基准、V7.4治理与发布清单 | 基准已形成，质量治理继续 |
 | `90_repository_sync/` | 本地工作区到GitHub的同步规范与脚本 | 本次建立 |
 
-吉林通志详细成果目录：[《吉林通志》知识图谱成果归档](./30_knowledge_graph/Jilin-Tongzhi/README.md)。\n\n## 当前研究阶段
+吉林通志详细成果目录：[《吉林通志》知识图谱成果归档](./30_knowledge_graph/Jilin-Tongzhi/README.md)。
+
+## 当前研究阶段
 
 1. **研究基础与数据准备**：Schema、吉林通志V7.3基准图谱和V7.4质量治理成果已形成；仍有关系语义审核和数据治理工作。
 2. **BAC-GNN-CRF算法研发**：NER-01至NER-05模型及门控模块已研发；NER-04/NER-05三种子匹配实验六组训练全部完成，已形成均值、样本标准差和配对差值；消融与独立测试待开展。
