@@ -1,0 +1,3499 @@
+{
+  "by_code": {
+    "ADMINISTRATIVELY_WITHIN": {
+      "双向相容": 11
+    },
+    "AFFILIATED_WITH": {
+      "两向不符": 30,
+      "仅正向": 11
+    },
+    "CITES": {
+      "双向相容": 1
+    },
+    "DESCRIBES": {
+      "两向不符": 2,
+      "类型待定": 1
+    },
+    "DISTRIBUTED_IN": {
+      "仅正向": 5
+    },
+    "FOLLOWS_INSTITUTION": {
+      "仅正向": 3
+    },
+    "HAS_ETHNIC_AFFILIATION": {
+      "仅反向": 3,
+      "仅正向": 1
+    },
+    "HAS_NATIVE_PLACE": {
+      "仅正向": 1
+    },
+    "HAS_PARENT": {
+      "双向相容": 3
+    },
+    "HAS_SOURCE_REGION": {
+      "两向不符": 1
+    },
+    "HOLDS_OFFICE": {
+      "两向不符": 1,
+      "仅正向": 23
+    },
+    "LOCATED_IN": {
+      "两向不符": 36,
+      "仅反向": 1,
+      "双向相容": 8
+    },
+    "PARTICIPATES_IN": {
+      "两向不符": 46
+    },
+    "RECORDED_IN": {
+      "仅反向": 9,
+      "仅正向": 9,
+      "类型待定": 1
+    }
+  },
+  "combinations": [
+    {
+      "code": "AFFILIATED_WITH",
+      "count": 3,
+      "object_types": "人物",
+      "status": "两向不符",
+      "subject_types": "人物"
+    },
+    {
+      "code": "AFFILIATED_WITH",
+      "count": 2,
+      "object_types": "地点",
+      "status": "两向不符",
+      "subject_types": "人物"
+    },
+    {
+      "code": "AFFILIATED_WITH",
+      "count": 8,
+      "object_types": "族群",
+      "status": "两向不符",
+      "subject_types": "人物"
+    },
+    {
+      "code": "AFFILIATED_WITH",
+      "count": 1,
+      "object_types": "社会群体",
+      "status": "两向不符",
+      "subject_types": "人物"
+    },
+    {
+      "code": "AFFILIATED_WITH",
+      "count": 11,
+      "object_types": "族群",
+      "status": "两向不符",
+      "subject_types": "地点"
+    },
+    {
+      "code": "AFFILIATED_WITH",
+      "count": 3,
+      "object_types": "人物",
+      "status": "两向不符",
+      "subject_types": "族群"
+    },
+    {
+      "code": "AFFILIATED_WITH",
+      "count": 1,
+      "object_types": "人物",
+      "status": "两向不符",
+      "subject_types": "职官"
+    },
+    {
+      "code": "AFFILIATED_WITH",
+      "count": 1,
+      "object_types": "组织机构",
+      "status": "两向不符",
+      "subject_types": "职官"
+    },
+    {
+      "code": "DESCRIBES",
+      "count": 1,
+      "object_types": "制度",
+      "status": "两向不符",
+      "subject_types": "文献与作品"
+    },
+    {
+      "code": "DESCRIBES",
+      "count": 1,
+      "object_types": "地点",
+      "status": "两向不符",
+      "subject_types": "文献与作品"
+    },
+    {
+      "code": "DESCRIBES",
+      "count": 1,
+      "object_types": "待定",
+      "status": "类型待定",
+      "subject_types": "文献与作品"
+    },
+    {
+      "code": "HAS_ETHNIC_AFFILIATION",
+      "count": 3,
+      "object_types": "人物",
+      "status": "仅反向",
+      "subject_types": "族群"
+    },
+    {
+      "code": "HAS_SOURCE_REGION",
+      "count": 1,
+      "object_types": "地点",
+      "status": "两向不符",
+      "subject_types": "文献与作品"
+    },
+    {
+      "code": "HOLDS_OFFICE",
+      "count": 1,
+      "object_types": "人物",
+      "status": "两向不符",
+      "subject_types": "人物"
+    },
+    {
+      "code": "LOCATED_IN",
+      "count": 25,
+      "object_types": "地点",
+      "status": "两向不符",
+      "subject_types": "人物"
+    },
+    {
+      "code": "LOCATED_IN",
+      "count": 1,
+      "object_types": "族群",
+      "status": "两向不符",
+      "subject_types": "人物"
+    },
+    {
+      "code": "LOCATED_IN",
+      "count": 1,
+      "object_types": "组织机构",
+      "status": "两向不符",
+      "subject_types": "人物"
+    },
+    {
+      "code": "LOCATED_IN",
+      "count": 3,
+      "object_types": "族群",
+      "status": "两向不符",
+      "subject_types": "地点"
+    },
+    {
+      "code": "LOCATED_IN",
+      "count": 1,
+      "object_types": "组织机构",
+      "status": "仅反向",
+      "subject_types": "地点"
+    },
+    {
+      "code": "LOCATED_IN",
+      "count": 1,
+      "object_types": "职官",
+      "status": "两向不符",
+      "subject_types": "地点"
+    },
+    {
+      "code": "LOCATED_IN",
+      "count": 2,
+      "object_types": "地点",
+      "status": "两向不符",
+      "subject_types": "族群"
+    },
+    {
+      "code": "LOCATED_IN",
+      "count": 2,
+      "object_types": "地点",
+      "status": "两向不符",
+      "subject_types": "社会群体"
+    },
+    {
+      "code": "LOCATED_IN",
+      "count": 1,
+      "object_types": "地点",
+      "status": "两向不符",
+      "subject_types": "职官"
+    },
+    {
+      "code": "PARTICIPATES_IN",
+      "count": 7,
+      "object_types": "人物",
+      "status": "两向不符",
+      "subject_types": "人物"
+    },
+    {
+      "code": "PARTICIPATES_IN",
+      "count": 1,
+      "object_types": "地点",
+      "status": "两向不符",
+      "subject_types": "人物"
+    },
+    {
+      "code": "PARTICIPATES_IN",
+      "count": 33,
+      "object_types": "族群",
+      "status": "两向不符",
+      "subject_types": "人物"
+    },
+    {
+      "code": "PARTICIPATES_IN",
+      "count": 3,
+      "object_types": "社会群体",
+      "status": "两向不符",
+      "subject_types": "人物"
+    },
+    {
+      "code": "PARTICIPATES_IN",
+      "count": 1,
+      "object_types": "组织机构",
+      "status": "两向不符",
+      "subject_types": "人物"
+    },
+    {
+      "code": "PARTICIPATES_IN",
+      "count": 1,
+      "object_types": "族群",
+      "status": "两向不符",
+      "subject_types": "组织机构"
+    },
+    {
+      "code": "RECORDED_IN",
+      "count": 4,
+      "object_types": "人物",
+      "status": "仅反向",
+      "subject_types": "文献与作品"
+    },
+    {
+      "code": "RECORDED_IN",
+      "count": 3,
+      "object_types": "地点",
+      "status": "仅反向",
+      "subject_types": "文献与作品"
+    },
+    {
+      "code": "RECORDED_IN",
+      "count": 1,
+      "object_types": "待定",
+      "status": "类型待定",
+      "subject_types": "文献与作品"
+    },
+    {
+      "code": "RECORDED_IN",
+      "count": 1,
+      "object_types": "族群",
+      "status": "仅反向",
+      "subject_types": "文献与作品"
+    },
+    {
+      "code": "RECORDED_IN",
+      "count": 1,
+      "object_types": "社会群体",
+      "status": "仅反向",
+      "subject_types": "文献与作品"
+    }
+  ],
+  "details": [
+    {
+      "file": "0018_p0040.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "四厅不隶于府，事皆专达分巡道。"
+      ],
+      "object": "吉林",
+      "object_types": [
+        "地点"
+      ],
+      "status": "未映射",
+      "subject": "分巡道",
+      "subject_types": [
+        "职官"
+      ]
+    },
+    {
+      "file": "0018_p0040.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "副都统全制三姓之地。"
+      ],
+      "object": "三姓",
+      "object_types": [
+        "地点"
+      ],
+      "status": "未映射",
+      "subject": "副都統",
+      "subject_types": [
+        "职官"
+      ]
+    },
+    {
+      "file": "0018_p0040.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "副都统全制珲春之地。"
+      ],
+      "object": "琿春",
+      "object_types": [
+        "地点"
+      ],
+      "status": "未映射",
+      "subject": "副都統",
+      "subject_types": [
+        "职官"
+      ]
+    },
+    {
+      "file": "0018_p0040.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "副都统全制甯古塔之地。"
+      ],
+      "object": "甯古塔",
+      "object_types": [
+        "地点"
+      ],
+      "status": "未映射",
+      "subject": "副都統",
+      "subject_types": [
+        "职官"
+      ]
+    },
+    {
+      "file": "0018_p0040.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "吉林府为吉林将军治所所在地。"
+      ],
+      "object": "將軍治所",
+      "object_types": [
+        "职官"
+      ],
+      "status": "两向不符",
+      "subject": "吉林府",
+      "subject_types": [
+        "地点"
+      ]
+    },
+    {
+      "file": "0018_p0040.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "吉林府将军治所类比于盛京之奉天，故为分图之首。"
+      ],
+      "object": "盛京",
+      "object_types": [
+        "地点"
+      ],
+      "status": "未映射",
+      "subject": "吉林府",
+      "subject_types": [
+        "地点"
+      ]
+    },
+    {
+      "file": "0018_p0040.txt",
+      "keyword": "DESCRIBES",
+      "model_description": [
+        "《吉林通志圖例》记述吉林幅员辽阔、分为十二区的舆图体例。"
+      ],
+      "object": "吉林",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "吉林通志圖例",
+      "subject_types": [
+        "文献与作品"
+      ]
+    },
+    {
+      "file": "0018_p0040.txt",
+      "keyword": "DESCRIBES",
+      "model_description": [
+        "《吉林通志圖例》以十里开方为裴氏分率之义。"
+      ],
+      "object": "裴氏分率之義",
+      "object_types": [],
+      "status": "类型待定",
+      "subject": "吉林通志圖例",
+      "subject_types": [
+        "文献与作品"
+      ]
+    },
+    {
+      "file": "0018_p0040.txt",
+      "keyword": "DESCRIBES",
+      "model_description": [
+        "《吉林通志圖例》记述吉林、伯都讷、阿勒楚喀等地驻防载入各府厅之内的体例。"
+      ],
+      "object": "駐防",
+      "object_types": [
+        "制度"
+      ],
+      "status": "两向不符",
+      "subject": "吉林通志圖例",
+      "subject_types": [
+        "文献与作品"
+      ]
+    },
+    {
+      "file": "0018_p0040.txt",
+      "keyword": "RECORDED_IN",
+      "model_description": [
+        "《皇朝文獻通考》附载奉天府的驻防之例。"
+      ],
+      "object": "奉天",
+      "object_types": [
+        "地点"
+      ],
+      "status": "仅反向",
+      "subject": "皇朝文獻通考",
+      "subject_types": [
+        "文献与作品"
+      ]
+    },
+    {
+      "file": "0018_p0040.txt",
+      "keyword": "RECORDED_IN",
+      "model_description": [
+        "《皇朝文獻通考》附载锦州府的驻防之例。"
+      ],
+      "object": "錦州",
+      "object_types": [],
+      "status": "类型待定",
+      "subject": "皇朝文獻通考",
+      "subject_types": [
+        "文献与作品"
+      ]
+    },
+    {
+      "file": "0018_p0040.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "长春府虽建府号而不置倚郭之县，图例与州縣相同。"
+      ],
+      "object": "吉林府",
+      "object_types": [
+        "地点"
+      ],
+      "status": "未映射",
+      "subject": "長春府",
+      "subject_types": [
+        "地点"
+      ]
+    },
+    {
+      "file": "0018_p0061.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "吉思哈与武巴海同受命率官兵征讨瓦尔喀部。"
+      ],
+      "object": "武巴海",
+      "object_types": [
+        "人物"
+      ],
+      "status": "两向不符",
+      "subject": "吉思哈",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0061.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "吉思哈奉命率官兵征讨瓦尔喀部。"
+      ],
+      "object": "瓦爾喀部",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "吉思哈",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0061.txt",
+      "keyword": "RECORDED_IN",
+      "model_description": [
+        "吉林通志卷一记载了命吉思哈、武巴海率官兵征讨瓦尔喀部之事。"
+      ],
+      "object": "吉思哈",
+      "object_types": [
+        "人物"
+      ],
+      "status": "仅反向",
+      "subject": "吉林通志",
+      "subject_types": [
+        "文献与作品"
+      ]
+    },
+    {
+      "file": "0018_p0061.txt",
+      "keyword": "RECORDED_IN",
+      "model_description": [
+        "吉林通志卷一记载了蒙阿圖率兵征讨瓦尔喀及所颁谕令。"
+      ],
+      "object": "蒙阿圖",
+      "object_types": [
+        "人物"
+      ],
+      "status": "仅反向",
+      "subject": "吉林通志",
+      "subject_types": [
+        "文献与作品"
+      ]
+    },
+    {
+      "file": "0018_p0061.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "甯古塔、拉发二处人员与乌扎拉部落编户人等一同被分派留守与随征。"
+      ],
+      "object": "烏扎拉部落",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "拉發",
+      "subject_types": [
+        "地点"
+      ]
+    },
+    {
+      "file": "0018_p0061.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "武巴海奉命率官兵征讨瓦尔喀部。"
+      ],
+      "object": "瓦爾喀部",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "武巴海",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0061.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "甯古塔、拉发二处人员与乌扎拉部落编户人等一同被分派留守与随征。"
+      ],
+      "object": "烏扎拉部落",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "甯古塔",
+      "subject_types": [
+        "地点"
+      ]
+    },
+    {
+      "file": "0018_p0061.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "蒙阿圖率官八员、兵三百人前往征讨瓦尔喀。"
+      ],
+      "object": "瓦爾喀",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "蒙阿圖",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0061.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "谕诸贝勒之事发生于叶赫狩猎之时。"
+      ],
+      "object": "葉赫",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "貝勒",
+      "subject_types": [
+        "职官"
+      ]
+    },
+    {
+      "file": "0018_p0066.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "皇帝巡幸吉林地方时询访兵丁役重差繁之情。"
+      ],
+      "object": "吉林",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "兵丁",
+      "subject_types": [
+        "社会群体"
+      ]
+    },
+    {
+      "file": "0018_p0066.txt",
+      "keyword": "RECORDED_IN",
+      "model_description": [
+        "吉林通志记载了流徙甯古塔乌喇人犯之苦的谕旨内容。"
+      ],
+      "object": "流徙甯古塔烏喇人犯",
+      "object_types": [
+        "社会群体"
+      ],
+      "status": "仅反向",
+      "subject": "吉林通志",
+      "subject_types": [
+        "文献与作品"
+      ]
+    },
+    {
+      "file": "0018_p0069.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "佟寶為盛京副都統，在烏拉將及一載。"
+      ],
+      "object": "盛京",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "佟寶",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0069.txt",
+      "keyword": "HAS_SOURCE_REGION",
+      "model_description": [
+        "吉林通志題名所示來源地域為吉林。"
+      ],
+      "object": "吉林",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "吉林通志",
+      "subject_types": [
+        "文献与作品"
+      ]
+    },
+    {
+      "file": "0018_p0069.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "新滿洲求主來歸，殷圖受命撫綏慰勞、施以教化。"
+      ],
+      "object": "殷圖",
+      "object_types": [
+        "人物"
+      ],
+      "status": "两向不符",
+      "subject": "新滿洲",
+      "subject_types": [
+        "族群"
+      ]
+    },
+    {
+      "file": "0018_p0069.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "殷圖任甯古塔將軍，甯古塔兵貧乏。"
+      ],
+      "object": "甯古塔",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "殷圖",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0069.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "烏拉錫特庫所屬八家獵戶停獵一年以輸輓。"
+      ],
+      "object": "烏拉",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "烏拉錫特庫",
+      "subject_types": [
+        "社会群体"
+      ]
+    },
+    {
+      "file": "0018_p0069.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "我兵逼近羅刹，須時加操練以修武備。"
+      ],
+      "object": "甯古塔",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "羅刹",
+      "subject_types": [
+        "族群"
+      ]
+    },
+    {
+      "file": "0018_p0069.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "薩布素等所留蒙古錫伯米。"
+      ],
+      "object": "薩布素",
+      "object_types": [
+        "人物"
+      ],
+      "status": "两向不符",
+      "subject": "蒙古",
+      "subject_types": [
+        "族群"
+      ]
+    },
+    {
+      "file": "0018_p0069.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "薩布素等所留米糧及駐兵之所與烏拉相關，並計劃於烏拉造大船。"
+      ],
+      "object": "烏拉",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "薩布素",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0069.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "薩布素等所留蒙古錫伯米。"
+      ],
+      "object": "薩布素",
+      "object_types": [
+        "人物"
+      ],
+      "status": "两向不符",
+      "subject": "錫伯",
+      "subject_types": [
+        "族群"
+      ]
+    },
+    {
+      "file": "0018_p0286.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "伊扎納為黑龍江五頭目之一。"
+      ],
+      "object": "黑龍江",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "伊扎納",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0286.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "伊扣扎為諾囉路呼爾哈部頭目，屬瓦爾喀相關部眾。"
+      ],
+      "object": "瓦爾喀",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "伊扣扎",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0286.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "伽期納為黑龍江五頭目之一。"
+      ],
+      "object": "黑龍江",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "伽期納",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0286.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "吉思哈與武巴海被遣征朝鮮接壤之瓦爾喀部。"
+      ],
+      "object": "瓦爾喀",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "吉思哈",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0286.txt",
+      "keyword": "RECORDED_IN",
+      "model_description": [
+        "吉林通志卷七記載蒙阿圖征瓦爾喀等事。"
+      ],
+      "object": "蒙阿圖",
+      "object_types": [
+        "人物"
+      ],
+      "status": "仅反向",
+      "subject": "吉林通志",
+      "subject_types": [
+        "文献与作品"
+      ]
+    },
+    {
+      "file": "0018_p0286.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "康柱為黑龍江五頭目之一。"
+      ],
+      "object": "黑龍江",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "康柱",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0286.txt",
+      "keyword": "RECORDED_IN",
+      "model_description": [
+        "東華錄記載瓦爾喀部相關內容，原文注「東華錄作」。"
+      ],
+      "object": "瓦爾喀",
+      "object_types": [
+        "族群"
+      ],
+      "status": "仅反向",
+      "subject": "東華錄",
+      "subject_types": [
+        "文献与作品"
+      ]
+    },
+    {
+      "file": "0018_p0286.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "武巴海征烏扎拉部時分兵四路並趨渥赫河。"
+      ],
+      "object": "渥赫河",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "武巴海",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0286.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "武巴海率兵征烏扎拉部，分八旗兵為四路並趨渥赫河。"
+      ],
+      "object": "烏扎拉部",
+      "object_types": [
+        "组织机构"
+      ],
+      "status": "两向不符",
+      "subject": "武巴海",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0286.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "武巴海與吉思哈被遣征朝鮮接壤之瓦爾喀部。"
+      ],
+      "object": "瓦爾喀",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "武巴海",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0286.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "濟喇為諾囉路呼爾哈部頭目，屬瓦爾喀相關部眾。"
+      ],
+      "object": "瓦爾喀",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "濟喇",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0286.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "瓦爾喀部與朝鮮接壤。"
+      ],
+      "object": "朝鮮",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "瓦爾喀",
+      "subject_types": [
+        "族群"
+      ]
+    },
+    {
+      "file": "0018_p0286.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "瓦爾禪為諾囉路呼爾哈部頭目，屬瓦爾喀相關部眾。"
+      ],
+      "object": "瓦爾喀",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "瓦爾禪",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0286.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "蒙阿圖自甯古塔遣人奏報俘降男女二千餘人。"
+      ],
+      "object": "甯古塔",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "蒙阿圖",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0286.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "蒙阿圖受命率官八員、兵三百人往征瓦爾喀。"
+      ],
+      "object": "瓦爾喀",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "蒙阿圖",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0286.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "薩克提為黑龍江五頭目之一。"
+      ],
+      "object": "黑龍江",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "薩克提",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0286.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "薩達蘭為諾囉路呼爾哈部頭目，屬瓦爾喀相關部眾。"
+      ],
+      "object": "瓦爾喀",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "薩達蘭",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0286.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "鄂哩喀為黑龍江五頭目之一。"
+      ],
+      "object": "黑龍江",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "鄂哩喀",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0287.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "僧格為使犬部蓋靑屯頭目。"
+      ],
+      "object": "使犬部",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "僧格",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0287.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "僧格為蓋靑屯頭目。"
+      ],
+      "object": "蓋靑屯",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "僧格",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0287.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "吉思哈還至甯古塔並遣人奏捷。"
+      ],
+      "object": "甯古塔",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "吉思哈",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0287.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "噶爾珠自甯古塔奏報收撫瓦爾喀之數。"
+      ],
+      "object": "甯古塔",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "噶爾珠",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0287.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "武巴海還至甯古塔並遣人奏捷。"
+      ],
+      "object": "甯古塔",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "武巴海",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0287.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "武巴海奉遣率兵往征瓦爾喀並招降其部人。"
+      ],
+      "object": "瓦爾喀",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "武巴海",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0287.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "禮部諸臣奉命出迎招降之瓦爾喀部人並大宴賞賜。"
+      ],
+      "object": "瓦爾喀",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "禮部",
+      "subject_types": [
+        "组织机构"
+      ]
+    },
+    {
+      "file": "0018_p0287.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "索瑣科為使犬部人。"
+      ],
+      "object": "使犬部",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "索瑣科",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0287.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "羌圖禮瑪爾罕為呼爾哈所屬之黑龍江濱頭目。"
+      ],
+      "object": "呼爾哈",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "羌圖禮瑪爾罕",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0287.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "荆古爾岱奉遣率兵往征瓦爾喀並招降其部人。"
+      ],
+      "object": "瓦爾喀",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "荆古爾岱",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0287.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "蓋靑屯屬使犬部。"
+      ],
+      "object": "使犬部",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "蓋靑屯",
+      "subject_types": [
+        "地点"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "塞亨布克沙现居宁古塔。"
+      ],
+      "object": "甯古塔",
+      "object_types": [
+        "地点"
+      ],
+      "status": "未映射",
+      "subject": "塞亨布克沙",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "多济里为两红旗一路主帅，布尔萨海为其副将。"
+      ],
+      "object": "布爾薩海",
+      "object_types": [
+        "人物"
+      ],
+      "status": "未映射",
+      "subject": "多濟里",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "多济里为两红旗一路主帅，方金为其副将。"
+      ],
+      "object": "方金",
+      "object_types": [
+        "人物"
+      ],
+      "status": "未映射",
+      "subject": "多濟里",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "多济里为两红旗一路主帅，瑚什为其副将。"
+      ],
+      "object": "瑚什",
+      "object_types": [
+        "人物"
+      ],
+      "status": "未映射",
+      "subject": "多濟里",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "多济里率兵由瑚叶进兵。"
+      ],
+      "object": "瑚葉",
+      "object_types": [
+        "地点"
+      ],
+      "status": "未映射",
+      "subject": "多濟里",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "多济里为两红旗一路主帅，聶努克为其副将。"
+      ],
+      "object": "聶努克",
+      "object_types": [
+        "人物"
+      ],
+      "status": "未映射",
+      "subject": "多濟里",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "多济里率兵由锡琳进兵。"
+      ],
+      "object": "錫琳",
+      "object_types": [
+        "地点"
+      ],
+      "status": "未映射",
+      "subject": "多濟里",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "多济里为两红旗一路主帅，雅尔堪为其副将。"
+      ],
+      "object": "雅爾堪",
+      "object_types": [
+        "人物"
+      ],
+      "status": "未映射",
+      "subject": "多濟里",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "多济里率兵由雅兰进兵。"
+      ],
+      "object": "雅蘭",
+      "object_types": [
+        "地点"
+      ],
+      "status": "未映射",
+      "subject": "多濟里",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "巴海征服塞亨布克沙等人。"
+      ],
+      "object": "塞亨布克沙",
+      "object_types": [
+        "人物"
+      ],
+      "status": "未映射",
+      "subject": "巴海",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "巴海征服招伊兄弟等人。"
+      ],
+      "object": "招伊兄弟",
+      "object_types": [
+        "人物"
+      ],
+      "status": "未映射",
+      "subject": "巴海",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "扎福尼为两蓝旗一路主帅，塞格为其副将。"
+      ],
+      "object": "塞格",
+      "object_types": [
+        "人物"
+      ],
+      "status": "未映射",
+      "subject": "扎福尼",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "扎福尼为两蓝旗一路主帅，多蘭为其副将。"
+      ],
+      "object": "多蘭",
+      "object_types": [
+        "人物"
+      ],
+      "status": "未映射",
+      "subject": "扎福尼",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "扎福尼率兵由尼满进兵。"
+      ],
+      "object": "尼滿",
+      "object_types": [
+        "地点"
+      ],
+      "status": "未映射",
+      "subject": "扎福尼",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "扎福尼为两蓝旗一路主帅，托密善为其副将。"
+      ],
+      "object": "托密善",
+      "object_types": [
+        "人物"
+      ],
+      "status": "未映射",
+      "subject": "扎福尼",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "扎福尼为两蓝旗一路主帅，特穆祿为其副将。"
+      ],
+      "object": "特穆祿",
+      "object_types": [
+        "人物"
+      ],
+      "status": "未映射",
+      "subject": "扎福尼",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "扎福尼为两蓝旗一路主帅，諾穆齊为其副将。"
+      ],
+      "object": "諾穆齊",
+      "object_types": [
+        "人物"
+      ],
+      "status": "未映射",
+      "subject": "扎福尼",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "扎福尼率兵由阿库里进兵。"
+      ],
+      "object": "阿庫里",
+      "object_types": [
+        "地点"
+      ],
+      "status": "未映射",
+      "subject": "扎福尼",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "招伊兄弟现居宁古塔。"
+      ],
+      "object": "甯古塔",
+      "object_types": [
+        "地点"
+      ],
+      "status": "未映射",
+      "subject": "招伊兄弟",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "武什塔为两白旗一路主帅，和勒多为其副将。"
+      ],
+      "object": "和勒多",
+      "object_types": [
+        "人物"
+      ],
+      "status": "未映射",
+      "subject": "武什塔",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "武什塔为两白旗一路主帅，宜尔海为其副将。"
+      ],
+      "object": "宜爾海",
+      "object_types": [
+        "人物"
+      ],
+      "status": "未映射",
+      "subject": "武什塔",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "武什塔为两白旗一路主帅，拜斯哈尔为其副将。"
+      ],
+      "object": "拜斯哈爾",
+      "object_types": [
+        "人物"
+      ],
+      "status": "未映射",
+      "subject": "武什塔",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "武什塔为两白旗一路主帅，滿岱为其副将。"
+      ],
+      "object": "滿岱",
+      "object_types": [
+        "人物"
+      ],
+      "status": "未映射",
+      "subject": "武什塔",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "武什塔军律内增一款涉及乌扎拉部。"
+      ],
+      "object": "烏扎拉部",
+      "object_types": [
+        "族群"
+      ],
+      "status": "未映射",
+      "subject": "武什塔",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "武什塔为两白旗一路主帅，瑚新泰为其副将。"
+      ],
+      "object": "瑚新泰",
+      "object_types": [
+        "人物"
+      ],
+      "status": "未映射",
+      "subject": "武什塔",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "武什塔为两白旗一路主帅，瑭糾为其副将。"
+      ],
+      "object": "瑭糾",
+      "object_types": [
+        "人物"
+      ],
+      "status": "未映射",
+      "subject": "武什塔",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "武什塔率兵由诺啰进兵。"
+      ],
+      "object": "諾囉",
+      "object_types": [
+        "地点"
+      ],
+      "status": "未映射",
+      "subject": "武什塔",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "武什塔率兵由阿万进兵。"
+      ],
+      "object": "阿萬",
+      "object_types": [
+        "地点"
+      ],
+      "status": "未映射",
+      "subject": "武什塔",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "武巴海为两黄旗一路主帅，伊里布为其副将。"
+      ],
+      "object": "伊里布",
+      "object_types": [
+        "人物"
+      ],
+      "status": "未映射",
+      "subject": "武巴海",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "武巴海为两黄旗一路主帅，叟塞为其副将。"
+      ],
+      "object": "叟塞",
+      "object_types": [
+        "人物"
+      ],
+      "status": "未映射",
+      "subject": "武巴海",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "武巴海为两黄旗一路主帅，昂金为其副将。"
+      ],
+      "object": "昂金",
+      "object_types": [
+        "人物"
+      ],
+      "status": "未映射",
+      "subject": "武巴海",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "武巴海军律内增一款涉及乌扎拉部。"
+      ],
+      "object": "烏扎拉部",
+      "object_types": [
+        "族群"
+      ],
+      "status": "未映射",
+      "subject": "武巴海",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "武巴海为两黄旗一路主帅，蒙格为其副将。"
+      ],
+      "object": "蒙格",
+      "object_types": [
+        "人物"
+      ],
+      "status": "未映射",
+      "subject": "武巴海",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "武巴海为两黄旗一路主帅，謨默里为其副将。"
+      ],
+      "object": "謨默里",
+      "object_types": [
+        "人物"
+      ],
+      "status": "未映射",
+      "subject": "武巴海",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "武巴海为两黄旗一路主帅，鄂屯为其副将。"
+      ],
+      "object": "鄂屯",
+      "object_types": [
+        "人物"
+      ],
+      "status": "未映射",
+      "subject": "武巴海",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "武巴海率兵由额勒约索进兵。"
+      ],
+      "object": "額勒約索",
+      "object_types": [
+        "地点"
+      ],
+      "status": "未映射",
+      "subject": "武巴海",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "model_description": [
+        "武巴海率兵由额赫库揄进兵。"
+      ],
+      "object": "額赫庫揄",
+      "object_types": [
+        "地点"
+      ],
+      "status": "未映射",
+      "subject": "武巴海",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0289.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "勒都齊贝勒与木巴等所属散处及出外探捕者约五十人皆被杀。"
+      ],
+      "object": "木巴",
+      "object_types": [
+        "人物"
+      ],
+      "status": "两向不符",
+      "subject": "勒都齊",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0289.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "占巴拉与其部下马八百匹及塞爾固楞率兵来朝。"
+      ],
+      "object": "塞爾固楞",
+      "object_types": [
+        "人物"
+      ],
+      "status": "两向不符",
+      "subject": "占巴拉",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0289.txt",
+      "keyword": "RECORDED_IN",
+      "model_description": [
+        "吉林通志卷七记载太宗猎于葉赫之事。"
+      ],
+      "object": "葉赫",
+      "object_types": [
+        "地点"
+      ],
+      "status": "仅反向",
+      "subject": "吉林通志",
+      "subject_types": [
+        "文献与作品"
+      ]
+    },
+    {
+      "file": "0018_p0289.txt",
+      "keyword": "RECORDED_IN",
+      "model_description": [
+        "吉林通志卷七记载錫特庫等追剿葉雷之功。"
+      ],
+      "object": "錫特庫",
+      "object_types": [
+        "人物"
+      ],
+      "status": "仅反向",
+      "subject": "吉林通志",
+      "subject_types": [
+        "文献与作品"
+      ]
+    },
+    {
+      "file": "0018_p0289.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "固穆与哈坦巴圖魯等所属散处及出外探捕者约五十人皆被杀。"
+      ],
+      "object": "哈坦巴圖魯",
+      "object_types": [
+        "人物"
+      ],
+      "status": "两向不符",
+      "subject": "固穆",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0289.txt",
+      "keyword": "HOLDS_OFFICE",
+      "model_description": [
+        "太宗命阿賴達爾漢率外藩蒙古诸贝勒兵往追逃人。"
+      ],
+      "object": "阿賴達爾漢",
+      "object_types": [
+        "人物"
+      ],
+      "status": "两向不符",
+      "subject": "太宗",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0289.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "崇德二年闰四月乙卯，太宗猎于葉赫。"
+      ],
+      "object": "葉赫",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "太宗",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0289.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "扈什塔为興京守将。"
+      ],
+      "object": "興京",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "扈什塔",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0289.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "扈什塔入告后遣甲喇章京錫特庫执信牌前往。"
+      ],
+      "object": "錫特庫",
+      "object_types": [
+        "人物"
+      ],
+      "status": "两向不符",
+      "subject": "扈什塔",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0289.txt",
+      "keyword": "HAS_ETHNIC_AFFILIATION",
+      "model_description": [
+        "俄屯昂金为瓦爾喀部人，被征讨后归还。"
+      ],
+      "object": "俄屯昂金",
+      "object_types": [
+        "人物"
+      ],
+      "status": "仅反向",
+      "subject": "瓦爾喀",
+      "subject_types": [
+        "族群"
+      ]
+    },
+    {
+      "file": "0018_p0289.txt",
+      "keyword": "HAS_ETHNIC_AFFILIATION",
+      "model_description": [
+        "多濟里为瓦爾喀部人，被征讨后归还。"
+      ],
+      "object": "多濟里",
+      "object_types": [
+        "人物"
+      ],
+      "status": "仅反向",
+      "subject": "瓦爾喀",
+      "subject_types": [
+        "族群"
+      ]
+    },
+    {
+      "file": "0018_p0289.txt",
+      "keyword": "HAS_ETHNIC_AFFILIATION",
+      "model_description": [
+        "扈習为瓦爾喀部人，被征讨后归还。"
+      ],
+      "object": "扈習",
+      "object_types": [
+        "人物"
+      ],
+      "status": "仅反向",
+      "subject": "瓦爾喀",
+      "subject_types": [
+        "族群"
+      ]
+    },
+    {
+      "file": "0018_p0289.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "秉圖王部下马四十五匹被逃人盗走，部下追击逃人。"
+      ],
+      "object": "葉雷",
+      "object_types": [
+        "人物"
+      ],
+      "status": "两向不符",
+      "subject": "秉圖王",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0289.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "錫特庫等追剿喀木尼堪部逃人葉雷，因功被叙。"
+      ],
+      "object": "葉雷",
+      "object_types": [
+        "人物"
+      ],
+      "status": "两向不符",
+      "subject": "錫特庫",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0289.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "阿賴達爾漢率兵至使鹿部喀木尼堪地方招服逃人。"
+      ],
+      "object": "喀木尼堪部",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "阿賴達爾漢",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0289.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "阿賴達爾漢率兵往追茂明安部下逃人。"
+      ],
+      "object": "茂明安部",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "阿賴達爾漢",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0289.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "阿賴達爾漢在喀木尼堪地方招服葉雷等人来献。"
+      ],
+      "object": "葉雷",
+      "object_types": [
+        "人物"
+      ],
+      "status": "两向不符",
+      "subject": "阿賴達爾漢",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "征瓦尔喀之军道出会宁，击败朝鲜平壤巡抚兵。"
+      ],
+      "object": "朝鲜",
+      "object_types": [
+        "组织机构"
+      ],
+      "status": "仅反向",
+      "subject": "会宁",
+      "subject_types": [
+        "地点"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "克布图为七月己巳复遣出征瓦尔喀人员之一。"
+      ],
+      "object": "瓦尔喀",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "克布图",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "叶克舒率甲士导征瓦尔喀之军。"
+      ],
+      "object": "瓦尔喀",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "叶克舒",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "叶雷在温多地方被围后遁入山中，终被射杀。"
+      ],
+      "object": "温多",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "叶雷",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "吉思哈率甲士导征瓦尔喀之军。"
+      ],
+      "object": "瓦尔喀",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "吉思哈",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "RECORDED_IN",
+      "model_description": [
+        "吉林通志卷七记载甯古塔追缉逃人等事。"
+      ],
+      "object": "甯古塔",
+      "object_types": [
+        "地点"
+      ],
+      "status": "仅反向",
+      "subject": "吉林通志",
+      "subject_types": [
+        "文献与作品"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "喀凯为七月己巳复遣出征瓦尔喀人员之一。"
+      ],
+      "object": "瓦尔喀",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "喀凯",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "噶尔纠执信牌率卦勒察兵沿乌拉地方追缉逃人。"
+      ],
+      "object": "卦勒察",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "噶尔纠",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "噶尔纠率卦勒察兵沿乌拉地方追缉逃人。"
+      ],
+      "object": "乌拉",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "噶尔纠",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "塔克珠为七月己巳复遣出征瓦尔喀人员之一。"
+      ],
+      "object": "瓦尔喀",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "塔克珠",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "太宗遣外藩诸部兵出朝鲜咸镜道往征瓦尔喀。"
+      ],
+      "object": "咸镜道",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "太宗",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "太宗于朝鲜军营遣外藩诸部兵。"
+      ],
+      "object": "朝鲜",
+      "object_types": [
+        "组织机构"
+      ],
+      "status": "两向不符",
+      "subject": "太宗",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "太宗遣兵往征瓦尔喀。"
+      ],
+      "object": "瓦尔喀",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "太宗",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "尼噶礼为七月己巳复遣出征瓦尔喀人员之一。"
+      ],
+      "object": "瓦尔喀",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "尼噶礼",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "尼堪率甲士导征瓦尔喀之军。"
+      ],
+      "object": "瓦尔喀",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "尼堪",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "巴尔噶逊为七月己巳复遣出征瓦尔喀人员之一。"
+      ],
+      "object": "瓦尔喀",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "巴尔噶逊",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "平壤巡抚为朝鲜官职，其兵在会宁被击败。"
+      ],
+      "object": "朝鲜",
+      "object_types": [
+        "组织机构"
+      ],
+      "status": "两向不符",
+      "subject": "平壤巡抚",
+      "subject_types": [
+        "职官"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "恩古里为七月己巳复遣出征瓦尔喀人员之一。"
+      ],
+      "object": "瓦尔喀",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "恩古里",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "来虎为七月己巳复遣出征瓦尔喀人员之一。"
+      ],
+      "object": "瓦尔喀",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "来虎",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "武巴海为甯古塔会宁守将，率甯古塔兵追缉逃人。"
+      ],
+      "object": "甯古塔",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "武巴海",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "武巴海率四十五人来会至温多地方围困逃人。"
+      ],
+      "object": "温多",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "武巴海",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "太宗命管旗大臣迎宴。"
+      ],
+      "object": "太宗",
+      "object_types": [
+        "人物"
+      ],
+      "status": "两向不符",
+      "subject": "管旗大臣",
+      "subject_types": [
+        "职官"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "绥为七月己巳复遣出征瓦尔喀人员之一。"
+      ],
+      "object": "瓦尔喀",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "绥",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "翁爱为七月己巳复遣出征瓦尔喀人员之一。"
+      ],
+      "object": "瓦尔喀",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "翁爱",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "舒书为七月己巳复遣出征瓦尔喀人员之一。"
+      ],
+      "object": "瓦尔喀",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "舒书",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "谙巴为七月己巳复遣出征瓦尔喀人员之一。"
+      ],
+      "object": "瓦尔喀",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "谙巴",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "辉山为七月己巳复遣出征瓦尔喀人员之一。"
+      ],
+      "object": "瓦尔喀",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "辉山",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "锡特库等行至乌拉驻防边城。"
+      ],
+      "object": "乌拉",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "锡特库",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "锡特库等自多尔博库地方行至乌拉驻防边城追踪逃人。"
+      ],
+      "object": "多尔博库",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "锡特库",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0290.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "雅萨为七月己巳复遣出征瓦尔喀人员之一。"
+      ],
+      "object": "瓦尔喀",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "雅萨",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0293.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "喀爾喀木為呼爾哈部所屬屯。"
+      ],
+      "object": "呼爾哈部",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "喀爾喀木",
+      "subject_types": [
+        "地点"
+      ]
+    },
+    {
+      "file": "0018_p0293.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "嘉哈禪被薩爾糾、英古攜同往瓦爾喀部收捕餘黨。"
+      ],
+      "object": "瓦爾喀部",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "嘉哈禪",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0293.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "塔圖庫為呼爾哈部所屬屯。"
+      ],
+      "object": "呼爾哈部",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "塔圖庫",
+      "subject_types": [
+        "地点"
+      ]
+    },
+    {
+      "file": "0018_p0293.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "太宗命沙爾琥達率將士往征呼爾哈部。"
+      ],
+      "object": "沙爾琥達",
+      "object_types": [
+        "人物"
+      ],
+      "status": "两向不符",
+      "subject": "太宗",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0293.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "太宗命珠瑪喇率將士往征呼爾哈部。"
+      ],
+      "object": "珠瑪喇",
+      "object_types": [
+        "人物"
+      ],
+      "status": "两向不符",
+      "subject": "太宗",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0293.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "庫巴察拉為呼爾哈部所屬屯。"
+      ],
+      "object": "呼爾哈部",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "庫巴察拉",
+      "subject_types": [
+        "地点"
+      ]
+    },
+    {
+      "file": "0018_p0293.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "斡齊奇為呼爾哈部所屬屯。"
+      ],
+      "object": "呼爾哈部",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "斡齊奇",
+      "subject_types": [
+        "地点"
+      ]
+    },
+    {
+      "file": "0018_p0293.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "沙爾琥達率將士往征松阿里江之呼爾哈部。"
+      ],
+      "object": "呼爾哈部",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "沙爾琥達",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0293.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "珠瑪喇率將士往征松阿里江之呼爾哈部。"
+      ],
+      "object": "呼爾哈部",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "珠瑪喇",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0293.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "福提希為呼爾哈部所屬屯。"
+      ],
+      "object": "呼爾哈部",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "福提希",
+      "subject_types": [
+        "地点"
+      ]
+    },
+    {
+      "file": "0018_p0293.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "納爾泰與薩爾糾等率兵百人往瓦爾喀部收捕餘黨。"
+      ],
+      "object": "瓦爾喀部",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "納爾泰",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0293.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "耶布丹等自盛京啟程。"
+      ],
+      "object": "盛京",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "耶布丹",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0293.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "耶布丹等至錦州御營奏報。"
+      ],
+      "object": "錦州",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "耶布丹",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0293.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "英古與薩爾糾等率兵往瓦爾喀部收捕餘黨。"
+      ],
+      "object": "瓦爾喀部",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "英古",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0293.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "葉爾伯為呼爾哈部所屬屯。"
+      ],
+      "object": "呼爾哈部",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "葉爾伯",
+      "subject_types": [
+        "地点"
+      ]
+    },
+    {
+      "file": "0018_p0293.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "薩爾糾率兵往瓦爾喀部收捕叛入熊島部眾的餘黨。"
+      ],
+      "object": "瓦爾喀部",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "薩爾糾",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0293.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "薩里尼為呼爾哈部所屬屯。"
+      ],
+      "object": "呼爾哈部",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "薩里尼",
+      "subject_types": [
+        "地点"
+      ]
+    },
+    {
+      "file": "0018_p0293.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "遮克特庫為呼爾哈部所屬屯。"
+      ],
+      "object": "呼爾哈部",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "遮克特庫",
+      "subject_types": [
+        "地点"
+      ]
+    },
+    {
+      "file": "0018_p0293.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "鄂爾琿為呼爾哈部所屬屯。"
+      ],
+      "object": "呼爾哈部",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "鄂爾琿",
+      "subject_types": [
+        "地点"
+      ]
+    },
+    {
+      "file": "0018_p0293.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "歸降及新獲人員留置於鄢朱屯。"
+      ],
+      "object": "瓦爾喀部",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "鄢朱屯",
+      "subject_types": [
+        "地点"
+      ]
+    },
+    {
+      "file": "0018_p0293.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "錫圖與薩爾糾等率兵百人往瓦爾喀部收捕餘黨。"
+      ],
+      "object": "瓦爾喀部",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "錫圖",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0293.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "額提奇為呼爾哈部所屬屯。"
+      ],
+      "object": "呼爾哈部",
+      "object_types": [
+        "族群"
+      ],
+      "status": "两向不符",
+      "subject": "額提奇",
+      "subject_types": [
+        "地点"
+      ]
+    },
+    {
+      "file": "0018_p0294.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "原文记载镇守甯古塔总管巴海等奏率兵至萨哈连松噶里两江合处，巴海镇守甯古塔。"
+      ],
+      "object": "甯古塔",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "巴海",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0294.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "原文记载巴海等率兵至萨哈连松噶里两江合处侦闻罗刹贼众。"
+      ],
+      "object": "羅刹",
+      "object_types": [
+        "社会群体"
+      ],
+      "status": "两向不符",
+      "subject": "巴海",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0294.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "原文记载镇守甯古塔昂邦章京沙尔琥达败罗刹，沙尔琥达镇守甯古塔。"
+      ],
+      "object": "甯古塔",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "沙爾琥達",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0294.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "原文记载沙尔琥达败罗刹于尚坚鸟黑并奏击败罗刹兵获其人口甲仗等物。"
+      ],
+      "object": "羅刹",
+      "object_types": [
+        "社会群体"
+      ],
+      "status": "两向不符",
+      "subject": "沙爾琥達",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0294.txt",
+      "keyword": "LOCATED_IN",
+      "model_description": [
+        "原文记载驻守甯古塔章京海色率所部击罗刹，海色驻守于甯古塔。"
+      ],
+      "object": "甯古塔",
+      "object_types": [
+        "地点"
+      ],
+      "status": "两向不符",
+      "subject": "海色",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0294.txt",
+      "keyword": "PARTICIPATES_IN",
+      "model_description": [
+        "原文记载海色率所部击罗刹战于乌扎拉村，海色部与罗刹交战。"
+      ],
+      "object": "羅刹",
+      "object_types": [
+        "社会群体"
+      ],
+      "status": "两向不符",
+      "subject": "海色",
+      "subject_types": [
+        "人物"
+      ]
+    },
+    {
+      "file": "0018_p0294.txt",
+      "keyword": "AFFILIATED_WITH",
+      "model_description": [
+        "原文记载库尔喀部赖达库等来贡，赖达库隶属库尔喀部。"
+      ],
+      "object": "庫爾喀部",
+      "object_types": [
+        "社会群体"
+      ],
+      "status": "两向不符",
+      "subject": "賴達庫",
+      "subject_types": [
+        "人物"
+      ]
+    }
+  ],
+  "draft_status": "pending_semantic_review",
+  "formal_graph_modified": false,
+  "manual_approval": false,
+  "schema_reference": {
+    "ADMINISTRATIVELY_WITHIN": {
+      "allowed_type_pairs": [
+        [
+          "地点",
+          "地点"
+        ]
+      ],
+      "formal": {
+        "definition": "历史行政区之间的隶属关系。",
+        "direction": "地点 → 地点",
+        "name": "行政隶属"
+      }
+    },
+    "AFFILIATED_WITH": {
+      "allowed_type_pairs": [
+        [
+          "人物",
+          "组织机构"
+        ],
+        [
+          "组织机构",
+          "组织机构"
+        ]
+      ],
+      "formal": {
+        "definition": "成员归属或上下级组织关系。",
+        "direction": "人物／组织机构 → 组织机构",
+        "name": "组织隶属"
+      }
+    },
+    "CITES": {
+      "allowed_type_pairs": [
+        [
+          "文献与作品",
+          "文献与作品"
+        ]
+      ],
+      "formal": {
+        "definition": "一部文献明确引用另一文献或作品。",
+        "direction": "文献与作品 → 文献与作品",
+        "name": "引用"
+      }
+    },
+    "DESCRIBES": {
+      "allowed_type_pairs": [
+        [
+          "文献记载",
+          "人物"
+        ],
+        [
+          "文献记载",
+          "信仰对象"
+        ],
+        [
+          "文献记载",
+          "制度"
+        ],
+        [
+          "文献记载",
+          "历史事件"
+        ],
+        [
+          "文献记载",
+          "地点"
+        ],
+        [
+          "文献记载",
+          "文化习俗"
+        ],
+        [
+          "文献记载",
+          "文献与作品"
+        ],
+        [
+          "文献记载",
+          "文献记载"
+        ],
+        [
+          "文献记载",
+          "族群"
+        ],
+        [
+          "文献记载",
+          "时间"
+        ],
+        [
+          "文献记载",
+          "物质对象"
+        ],
+        [
+          "文献记载",
+          "社会群体"
+        ],
+        [
+          "文献记载",
+          "组织机构"
+        ],
+        [
+          "文献记载",
+          "职官"
+        ],
+        [
+          "文献记载",
+          "节令"
+        ]
+      ],
+      "formal": {
+        "definition": "指明该条记载具体描述的对象。",
+        "direction": "文献记载 → 所述实体",
+        "name": "记述对象"
+      }
+    },
+    "DISTRIBUTED_IN": {
+      "allowed_type_pairs": [
+        [
+          "族群",
+          "地点"
+        ],
+        [
+          "社会群体",
+          "地点"
+        ]
+      ],
+      "formal": {
+        "definition": "某一时期的居住或分布地域。",
+        "direction": "族群／社会群体 → 地点",
+        "name": "分布于"
+      }
+    },
+    "FOLLOWS_INSTITUTION": {
+      "allowed_type_pairs": [
+        [
+          "人物",
+          "制度"
+        ],
+        [
+          "人物",
+          "职官"
+        ],
+        [
+          "文化习俗",
+          "制度"
+        ],
+        [
+          "文化习俗",
+          "职官"
+        ],
+        [
+          "社会群体",
+          "制度"
+        ],
+        [
+          "社会群体",
+          "职官"
+        ],
+        [
+          "组织机构",
+          "制度"
+        ],
+        [
+          "组织机构",
+          "职官"
+        ]
+      ],
+      "formal": {
+        "definition": "明确遵循某种制度或规范。",
+        "direction": "人物／社会群体／组织机构／文化习俗 → 制度与职官",
+        "name": "遵循制度"
+      }
+    },
+    "HAS_ETHNIC_AFFILIATION": {
+      "allowed_type_pairs": [
+        [
+          "人物",
+          "族群"
+        ],
+        [
+          "社会群体",
+          "族群"
+        ]
+      ],
+      "formal": {
+        "definition": "文献明确记述的族属。",
+        "direction": "人物／社会群体 → 族群",
+        "name": "族群归属"
+      }
+    },
+    "HAS_NATIVE_PLACE": {
+      "allowed_type_pairs": [
+        [
+          "人物",
+          "地点"
+        ]
+      ],
+      "formal": {
+        "definition": "人物的籍贯，不与出生地、居住地混同。",
+        "direction": "人物 → 地点",
+        "name": "籍贯为"
+      }
+    },
+    "HAS_PARENT": {
+      "allowed_type_pairs": [
+        [
+          "人物",
+          "人物"
+        ]
+      ],
+      "formal": {
+        "definition": "子女指向父亲或母亲，具体身份随关系保存。",
+        "direction": "人物 → 人物",
+        "name": "父母为"
+      }
+    },
+    "HAS_SOURCE_REGION": {
+      "allowed_type_pairs": [
+        [
+          "文献记载",
+          "地点"
+        ]
+      ],
+      "formal": {
+        "definition": "文献题名或编排提供的来源地域背景。",
+        "direction": "文献记载 → 地点",
+        "name": "来源地域"
+      }
+    },
+    "HOLDS_OFFICE": {
+      "allowed_type_pairs": [
+        [
+          "人物",
+          "制度"
+        ],
+        [
+          "人物",
+          "职官"
+        ]
+      ],
+      "formal": {
+        "definition": "人物担任某项官职。",
+        "direction": "人物 → 制度与职官",
+        "name": "担任职官"
+      }
+    },
+    "LOCATED_IN": {
+      "allowed_type_pairs": [
+        [
+          "地点",
+          "地点"
+        ],
+        [
+          "物质对象",
+          "地点"
+        ],
+        [
+          "组织机构",
+          "地点"
+        ]
+      ],
+      "formal": {
+        "definition": "地理位置或所在地点。",
+        "direction": "地点／组织机构／物质对象 → 地点",
+        "name": "位于"
+      }
+    },
+    "PARTICIPATES_IN": {
+      "allowed_type_pairs": [
+        [
+          "人物",
+          "历史事件"
+        ],
+        [
+          "人物",
+          "文化习俗"
+        ],
+        [
+          "族群",
+          "历史事件"
+        ],
+        [
+          "族群",
+          "文化习俗"
+        ],
+        [
+          "社会群体",
+          "历史事件"
+        ],
+        [
+          "社会群体",
+          "文化习俗"
+        ],
+        [
+          "组织机构",
+          "历史事件"
+        ],
+        [
+          "组织机构",
+          "文化习俗"
+        ]
+      ],
+      "formal": {
+        "definition": "实际参加某事件或文化实践。",
+        "direction": "人物／族群／社会群体／组织机构 → 历史事件／文化习俗",
+        "name": "参与"
+      }
+    },
+    "RECORDED_IN": {
+      "allowed_type_pairs": [
+        [
+          "人物",
+          "文献与作品"
+        ],
+        [
+          "信仰对象",
+          "文献与作品"
+        ],
+        [
+          "制度",
+          "文献与作品"
+        ],
+        [
+          "历史事件",
+          "文献与作品"
+        ],
+        [
+          "地点",
+          "文献与作品"
+        ],
+        [
+          "文化习俗",
+          "文献与作品"
+        ],
+        [
+          "文献与作品",
+          "文献与作品"
+        ],
+        [
+          "文献记载",
+          "文献与作品"
+        ],
+        [
+          "族群",
+          "文献与作品"
+        ],
+        [
+          "时间",
+          "文献与作品"
+        ],
+        [
+          "物质对象",
+          "文献与作品"
+        ],
+        [
+          "社会群体",
+          "文献与作品"
+        ],
+        [
+          "组织机构",
+          "文献与作品"
+        ],
+        [
+          "职官",
+          "文献与作品"
+        ],
+        [
+          "节令",
+          "文献与作品"
+        ]
+      ],
+      "formal": {
+        "definition": "表示文献记述了该对象，不直接证明相关说法成立。",
+        "direction": "被记述的实体 → 文献与作品",
+        "name": "记载于"
+      }
+    }
+  },
+  "source_hashes": {
+    "ab_runner": "6623b535dad5e2f4745bdd1aa3f3bf6e5b77a03c5604d645441fccecb3b67534",
+    "ab_summary": "2eafc02fb86dde796e2c7f3cb6ca809c670b71eeddd50e15a56578468a83361b",
+    "bridge": "b41f71a15ee661cc277b9c0602491f73dc12ac2cf8e850db2ba7ef43b05be7f7",
+    "c_runner": "bd29772cc43e4c2e9f16aa8a6127a98007abed169f0d237c7e1aa0b93aa53d6c",
+    "candidate_rules": "7d23af9bf5581807ed509531d4c81f315035aa4917048093f305ba70bb574b1c",
+    "formal_schema": "412cb7eadb90534bea2f27224a209f2bce6cb2819343cfd821293fcb9cd9b4e0",
+    "host": "a34e2a4708ed1c61008a151688838dcf1c44d4e7f08054633e72ba7c0b16cfc1",
+    "native_source": "89bfd0101dec57ad4ade9478052f364c95b73943a1a6e78ec331fa494e767ea2"
+  },
+  "status": "SCHEMA_CONFLICT_AUDIT_PASS",
+  "task": "ALG-21",
+  "unmapped_combinations": [
+    {
+      "count": 2,
+      "file": "0018_p0040.txt",
+      "object_types": "地点",
+      "subject_types": "地点"
+    },
+    {
+      "count": 4,
+      "file": "0018_p0040.txt",
+      "object_types": "地点",
+      "subject_types": "职官"
+    },
+    {
+      "count": 24,
+      "file": "0018_p0288.txt",
+      "object_types": "人物",
+      "subject_types": "人物"
+    },
+    {
+      "count": 11,
+      "file": "0018_p0288.txt",
+      "object_types": "地点",
+      "subject_types": "人物"
+    },
+    {
+      "count": 2,
+      "file": "0018_p0288.txt",
+      "object_types": "族群",
+      "subject_types": "人物"
+    }
+  ]
+}
