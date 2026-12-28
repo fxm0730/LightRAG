@@ -355,7 +355,8 @@ def main():
     tracked=git("ls-files","-z",binary=True).decode("utf-8").split("\0")
     scopes=("research_3month/","吉林通志知识图谱成果/","research/jilin-tongzhi-knowledge-graph/v7.3-baseline-release/")
     lines=[]
-    for name in sorted({n for n in tracked if n.startswith(scopes)}):
+    legacy_navigation = {'research/README.md', 'research/PROJECT_PROGRESS_2026-12-03.md', 'research/bac-gnn-crf/README.md'}
+    for name in sorted({n for n in tracked if n.startswith(scopes) or n in legacy_navigation}):
         p=Path(name)
         if p==MANIFEST:
             continue
