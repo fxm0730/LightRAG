@@ -24,6 +24,12 @@ ARCHIVE = Path("research_3month/00_project_management/研究进度存档.md")
 MANIFEST = Path("research_3month/90_repository_sync/local_artifacts_sha256.txt")
 URL = "https://github.com/fxm0730/LightRAG.git"
 CLOUD = {
+    INT / "results/alg20_diagnostics.json": (
+        REVIEW / "alg20_diagnostics.json",
+        "828c8da6583a26b1694751f6221d40e61680f51d8446af1ec4bed975c992599f"),
+    INT / "results/alg21_schema_conflicts_v1_0.json": (
+        REVIEW / "alg21_schema_conflicts_v1_0.json",
+        "98fc6d9271e8711bbc2d254e20562e0ada56806758bf7c4b6f6fe7492e18e011"),
     INT / "alg19_batch.py": (
         Path("/mnt/d/xiangmu/alg19_batch.py"),
         "38fb0fce0ee49cf45c3e58ab30cbec471f1e2712deb89d04863c0f85879102f1"),
@@ -292,9 +298,8 @@ def build_plan():
                 "B":native_projection(r["ner_guided"])})
         report(cpath,INT/"results"/cpath.relative_to(RES).parent/("public_"+cpath.name),
                {**common,"status":c["status"],"C":native_projection(c["native_extraction_result"])})
-    for name in ("alg20_diagnostics.json","alg21_schema_conflicts_v1_0.json"):
-        source(REVIEW/name,INT/"results"/name)
-
+    # Original ALG20/21 diagnosis reports were verified against ALG22 input
+    # hashes and archived. Restore missing local copies from these bytes too.
     # Cloud-verified reports already committed. Match the exact release bytes.
     for dest,(local,sha) in CLOUD.items():
         data=read(REPO/dest)
