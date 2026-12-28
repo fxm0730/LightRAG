@@ -5,7 +5,7 @@
 本研究不是单独研发GAT，而是围绕 **BAC-GNN-CRF** 开展古汉语命名实体识别复现、领域适配和实验验证，并将稳定的实体识别输出接入LightRAG的知识抽取与知识图谱流程。
 
 当前独立工作区：`/home/fangx/bac_gnn_crf_research`  
-正式实验输出：`/mnt/f/bac_gnn_crf_research/experiments`  
+正式实验输出：`/mnt/f/BAC+LightRAG/bac_gnn_crf_research/experiments`  
 运行环境：Ubuntu-Recovery、Python 3.12.16、PyTorch 2.5.1+cu121、RTX 3060 Laptop GPU。
 
 ## 2. 模型演进
@@ -123,9 +123,39 @@ NER-02仍是当前已记录单种子开发集最高基线（F1 0.8770920502）�
 - `alg_11_2_ner05_trainer_validation_v1_1.json` — `3ec93e8b54c0370c709be7e1ee3b2b76046f399a1c82b54c24b7193caeeb21da`
 - `alg_11_4_ner05_formal_analysis_v1_0.json` — `36f59e3838d267e396b19cbcabff0d234b1afe16ead3ffadc8f74a69da81bf69`
 
-以上文件的本地路径和SHA256来自已完成的终端核验记录。完整JSON报告及完成凭证仍需通过本地同步脚本从算法工作区复制到本仓库。
+以上文件的本地路径和SHA256来自已完成的终端核验记录。已允许公开的验证报告及正式运行元数据已通过同步程序归档；检查点本体保留于本地。以[成果SHA256清单](../../90_repository_sync/local_artifacts_sha256.txt)为准。
 
-## 8. 下一步
+## 8. 2026年12月28日协同抽取实验成果（ALG-13至ALG-22）
+
+- NER-04最佳检查点SHA256验证及安全推理通过，推理和候选接口已接入LightRAG。
+- 已定位11页《吉林通志》文本，完成236条NER候选及A/B/C三组真实页抽取。
+- 正式工作簿核验15类实体、35类关系。约束草案仍待语义审核。
+- 分层抽样60条A/B与30条C样本，合并重复3条后形成87条AI辅助人工确认项；支持58、不支持13、存疑16。保留一项评级备注争议，不等同独立人工金标准。
+
+| 指标 | A 原始LightRAG | B NER辅助 | C NER+Schema |
+|---|---:|---:|---:|
+| 实体数 | 267 | 236 | 293 |
+| 关系数 | 247 | 192 | 250 |
+| 名称原文命中率 | 66.29% | 85.17% | 81.23% |
+| 实体类型映射率 | 92.13% | 88.56% | 99.66% |
+| 严格关系代码率 | 0.00% | 0.00% | 82.80% |
+| 实体加权语义支持率 | 94.08% | 78.47% | 80.00% |
+| 关系加权语义支持率 | 80.00% | 70.57% | 8.28% |
+
+以上仅为定向页预测项的分层估计，不能替代独立测试集F1或全书准确率；未证明NER或者Schema增强提升整体语义性能。
+
+- [协同抽取代码与公开实验成果](./experiments/integration/)
+- [ALG-17双组结果](./experiments/integration/results/alg17_batch_comparison_v1_0.json)
+- [ALG-19三组结果](./experiments/integration/results/alg19_abc_summary_v1_0.json)
+- [ALG-21约束冲突诊断](./experiments/integration/results/alg21_schema_conflicts_v1_0.json)
+- [ALG-22加权评价](./experiments/integration/results/ALG22_语义评价报告_20261228.md)
+- [唯一权威研究进度存档](../../00_project_management/研究进度存档.md)
+
+## 9. 当前恢复断点
+
+研究计划暂停。下一任务为ALG-23（终端3）：复用C组250条关系，对76条正向类型相容候选继续语义验证，将其余174条分类处理；重点解决参与、位于、组织隶属三类冲突。先离线验证，不重新训练已验收模型，不重复11页API抽取，未经原文语义核验不得入图。正式重新训练消融、独立测试评价、图谱增强及问答对照实验仍待完成。
+
+## 10. 2026年12月7日的原计划（历史记录，不作为当前恢复断点）
 
 1. 将已完成的六组实验运行清单、最终摘要、完成凭证、模型源码、验证报告和数据审计摘要归档至GitHub；不上传模型权重和原始数据。
 2. 解决BAC-GNN-CRF推理接口适配中的检查点反序列化兼容和摘要字段假设问题，先完成只读诊断与接口测试。
