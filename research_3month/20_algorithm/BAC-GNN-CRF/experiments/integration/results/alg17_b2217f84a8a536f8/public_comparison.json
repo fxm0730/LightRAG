@@ -1,0 +1,730 @@
+{
+  "publication_kind": "public_projection",
+  "original_filename": "comparison.json",
+  "original_sha256": "0d36cd0c2fc745cc275135561038fc86229f0d56118579e41cf41f0603f5f76d",
+  "raw_pages_included": false,
+  "raw_llm_prompts_or_responses_included": false,
+  "data": {
+    "source_id": "jilin_tongzhi_0018_p0293-chunk-000",
+    "file_path": "0018_p0293.txt",
+    "source_sha256": "5eab71ba595f0e90fb48a675467b6060a6cf9a7858d5281c6fc99e58d478e9b7",
+    "status": "BOTH_NATIVE_ARMS_PASS",
+    "A": {
+      "entities": [
+        {
+          "entity_name": "瓦爾喀部",
+          "entity_type": "organization",
+          "description": "东方部族，部分部众叛入熊岛，后被萨尔纠英古纳尔泰锡图等率兵收捕余党。"
+        },
+        {
+          "entity_name": "熊島",
+          "entity_type": "location",
+          "description": "瓦爾喀部叛众逃入的地点。"
+        },
+        {
+          "entity_name": "薩爾糾英古納爾泰錫圖",
+          "entity_type": "person",
+          "description": "奉命率兵百人前往瓦爾喀收捕余党，后俘获并招降大量人口。"
+        },
+        {
+          "entity_name": "嘉哈禪",
+          "entity_type": "person",
+          "description": "随萨尔纠英古等前往收捕余党，其子为奇喇纳艾都达松阿托和讷。"
+        },
+        {
+          "entity_name": "戶部啟心耶布丹",
+          "entity_type": "person",
+          "description": "自盛京至锦州御营奏报萨尔纠等俘获归降人数。"
+        },
+        {
+          "entity_name": "盛京",
+          "entity_type": "location",
+          "description": "耶布丹等出发前往锦州御营的地点。"
+        },
+        {
+          "entity_name": "錦州",
+          "entity_type": "location",
+          "description": "御营所在地，耶布丹等至此奏报。"
+        },
+        {
+          "entity_name": "羌都蘇拉庫塞木得",
+          "entity_type": "person",
+          "description": "前来朝见的三人。"
+        },
+        {
+          "entity_name": "輝克地方",
+          "entity_type": "location",
+          "description": "朱吉喇一人所在的地方。"
+        },
+        {
+          "entity_name": "朱吉喇",
+          "entity_type": "person",
+          "description": "辉克地方前来朝见的一人。"
+        },
+        {
+          "entity_name": "賴達庫",
+          "entity_type": "person",
+          "description": "先前归降之人。"
+        },
+        {
+          "entity_name": "奇喇納艾都達松阿託和訥",
+          "entity_type": "person",
+          "description": "嘉哈禅之子，前来归附。"
+        },
+        {
+          "entity_name": "鄢朱屯",
+          "entity_type": "location",
+          "description": "归降及新获人员被留置之地，令每年贡貂皮海豹等物。"
+        },
+        {
+          "entity_name": "松阿里江",
+          "entity_type": "location",
+          "description": "呼尔哈部所在之地，沙尔琥达珠玛喇率将士往征。"
+        },
+        {
+          "entity_name": "呼爾哈部",
+          "entity_type": "organization",
+          "description": "松阿里江之部族，崇德七年九月被太宗命沙尔琥达珠玛喇率将士往征。"
+        },
+        {
+          "entity_name": "太宗",
+          "entity_type": "person",
+          "description": "崇德七年九月命沙尔琥达珠玛喇率将士往征松阿里江之呼尔哈部。"
+        },
+        {
+          "entity_name": "沙爾琥達珠瑪喇",
+          "entity_type": "person",
+          "description": "奉太宗之命率将士往征松阿里江之呼尔哈部，闰十一月遣人还奏招降十屯人民。"
+        },
+        {
+          "entity_name": "喀爾喀木",
+          "entity_type": "location",
+          "description": "被招降的十屯之一。"
+        },
+        {
+          "entity_name": "遮克特庫",
+          "entity_type": "location",
+          "description": "被招降的十屯之一。"
+        },
+        {
+          "entity_name": "塔圖庫",
+          "entity_type": "location",
+          "description": "被招降的十屯之一。"
+        },
+        {
+          "entity_name": "福提希",
+          "entity_type": "location",
+          "description": "被招降的十屯之一。"
+        },
+        {
+          "entity_name": "鄂爾琿",
+          "entity_type": "location",
+          "description": "被招降的十屯之一。"
+        },
+        {
+          "entity_name": "斡齊奇庫",
+          "entity_type": "location",
+          "description": "被招降的十屯之一。"
+        },
+        {
+          "entity_name": "巴察拉",
+          "entity_type": "location",
+          "description": "被招降的十屯之一。"
+        },
+        {
+          "entity_name": "額提奇",
+          "entity_type": "location",
+          "description": "被招降的十屯之一。"
+        },
+        {
+          "entity_name": "薩里尼",
+          "entity_type": "location",
+          "description": "被招降的十屯之一。"
+        },
+        {
+          "entity_name": "葉爾伯",
+          "entity_type": "location",
+          "description": "被招降的十屯之一。"
+        }
+      ],
+      "relations": [
+        {
+          "src_id": "薩爾糾英古納爾泰錫圖",
+          "tgt_id": "瓦爾喀部",
+          "keywords": "率兵收捕,征讨",
+          "description": "萨尔纠英古纳尔泰锡图等奉命率兵百人前往瓦爾喀收捕余党。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "瓦爾喀部",
+          "tgt_id": "熊島",
+          "keywords": "叛入,逃往",
+          "description": "瓦爾喀部部分部众叛入熊岛。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "嘉哈禪",
+          "tgt_id": "薩爾糾英古納爾泰錫圖",
+          "keywords": "随同前往,收捕余党",
+          "description": "嘉哈禅随萨尔纠英古等前往瓦爾喀收捕余党。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "戶部啟心耶布丹",
+          "tgt_id": "盛京",
+          "keywords": "自盛京出发",
+          "description": "耶布丹等自盛京前往锦州御营。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "戶部啟心耶布丹",
+          "tgt_id": "錦州",
+          "keywords": "至御营奏报",
+          "description": "耶布丹等至锦州御营奏报萨尔纠等俘获归降人数。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "戶部啟心耶布丹",
+          "tgt_id": "薩爾糾英古納爾泰錫圖",
+          "keywords": "奏报战果",
+          "description": "耶布丹等奏报萨尔纠等俘获男子、家属及归降人数。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "羌都蘇拉庫塞木得",
+          "tgt_id": "瓦爾喀部",
+          "keywords": "来朝",
+          "description": "羌都苏拉库塞木得三人前来朝见。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "朱吉喇",
+          "tgt_id": "輝克地方",
+          "keywords": "来自",
+          "description": "朱吉喇一人来自辉克地方。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "奇喇納艾都達松阿託和訥",
+          "tgt_id": "嘉哈禪",
+          "keywords": "父子",
+          "description": "奇喇纳艾都达松阿托和讷为嘉哈禅之子。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "賴達庫",
+          "tgt_id": "瓦爾喀部",
+          "keywords": "先降",
+          "description": "赖达库为先前归降之人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "鄢朱屯",
+          "tgt_id": "瓦爾喀部",
+          "keywords": "留置归降人员,令贡貂皮海豹",
+          "description": "归降及新获人员被留置鄢朱屯，令每年贡貂皮海豹等物。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "太宗",
+          "tgt_id": "沙爾琥達珠瑪喇",
+          "keywords": "命率将士往征",
+          "description": "太宗命沙尔琥达珠玛喇率将士往征松阿里江之呼尔哈部。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達珠瑪喇",
+          "tgt_id": "呼爾哈部",
+          "keywords": "率将士往征",
+          "description": "沙尔琥达珠玛喇率将士往征松阿里江之呼尔哈部。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "呼爾哈部",
+          "tgt_id": "松阿里江",
+          "keywords": "位于",
+          "description": "呼尔哈部位于松阿里江一带。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達珠瑪喇",
+          "tgt_id": "喀爾喀木",
+          "keywords": "招降",
+          "description": "沙尔琥达珠玛喇等招降喀尔喀木等十屯人民。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達珠瑪喇",
+          "tgt_id": "遮克特庫",
+          "keywords": "招降",
+          "description": "沙尔琥达珠玛喇等招降遮克特库等十屯人民。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達珠瑪喇",
+          "tgt_id": "塔圖庫",
+          "keywords": "招降",
+          "description": "沙尔琥达珠玛喇等招降塔图库等十屯人民。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達珠瑪喇",
+          "tgt_id": "福提希",
+          "keywords": "招降",
+          "description": "沙尔琥达珠玛喇等招降福提希等十屯人民。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達珠瑪喇",
+          "tgt_id": "鄂爾琿",
+          "keywords": "招降",
+          "description": "沙尔琥达珠玛喇等招降鄂尔珲等十屯人民。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達珠瑪喇",
+          "tgt_id": "斡齊奇庫",
+          "keywords": "招降",
+          "description": "沙尔琥达珠玛喇等招降斡齐奇库等十屯人民。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達珠瑪喇",
+          "tgt_id": "巴察拉",
+          "keywords": "招降",
+          "description": "沙尔琥达珠玛喇等招降巴察拉等十屯人民。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達珠瑪喇",
+          "tgt_id": "額提奇",
+          "keywords": "招降",
+          "description": "沙尔琥达珠玛喇等招降额提奇等十屯人民。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達珠瑪喇",
+          "tgt_id": "薩里尼",
+          "keywords": "招降",
+          "description": "沙尔琥达珠玛喇等招降萨里尼等十屯人民。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達珠瑪喇",
+          "tgt_id": "葉爾伯",
+          "keywords": "招降",
+          "description": "沙尔琥达珠玛喇等招降叶尔伯等十屯人民。",
+          "weight": 1.0
+        }
+      ]
+    },
+    "B": {
+      "entities": [
+        {
+          "entity_name": "瓦爾喀部",
+          "entity_type": "organization",
+          "description": "东方部族，其部众曾叛入熊岛，后被萨尔纠、英古纳尔泰、锡图等率兵收捕余党。"
+        },
+        {
+          "entity_name": "熊島",
+          "entity_type": "location",
+          "description": "瓦尔喀部众叛入之地。"
+        },
+        {
+          "entity_name": "薩爾糾",
+          "entity_type": "person",
+          "description": "奉命率兵百人前往瓦尔喀收捕余党，俘获并招降多人。"
+        },
+        {
+          "entity_name": "英古",
+          "entity_type": "person",
+          "description": "与萨尔纠等一同率兵前往瓦尔喀收捕余党。"
+        },
+        {
+          "entity_name": "納爾泰",
+          "entity_type": "person",
+          "description": "与萨尔纠、英古、锡图等率兵百人前往瓦尔喀收捕余党。"
+        },
+        {
+          "entity_name": "錫圖",
+          "entity_type": "person",
+          "description": "与萨尔纠、英古、纳尔泰等率兵百人前往瓦尔喀收捕余党。"
+        },
+        {
+          "entity_name": "嘉哈禪",
+          "entity_type": "person",
+          "description": "被萨尔纠、英古等携同前往收捕余党，其子为奇喇纳。"
+        },
+        {
+          "entity_name": "戶部",
+          "entity_type": "organization",
+          "description": "启心耶布丹等自盛京至锦州御营奏报萨尔纠等俘获归降人数。"
+        },
+        {
+          "entity_name": "耶布丹",
+          "entity_type": "person",
+          "description": "户部启心，自盛京至锦州御营奏报萨尔纠等俘获归降情况。"
+        },
+        {
+          "entity_name": "盛京",
+          "entity_type": "location",
+          "description": "耶布丹等出发前往锦州御营之地。"
+        },
+        {
+          "entity_name": "錦州",
+          "entity_type": "location",
+          "description": "御营所在地，耶布丹等自盛京至此奏报。"
+        },
+        {
+          "entity_name": "羌都",
+          "entity_type": "person",
+          "description": "来朝之人。"
+        },
+        {
+          "entity_name": "蘇拉庫",
+          "entity_type": "person",
+          "description": "来朝之人。"
+        },
+        {
+          "entity_name": "塞木得",
+          "entity_type": "person",
+          "description": "来朝之人。"
+        },
+        {
+          "entity_name": "輝克",
+          "entity_type": "location",
+          "description": "朱吉喇所在地方。"
+        },
+        {
+          "entity_name": "朱吉喇",
+          "entity_type": "person",
+          "description": "辉克地方之人。"
+        },
+        {
+          "entity_name": "賴達庫",
+          "entity_type": "person",
+          "description": "先降之人。"
+        },
+        {
+          "entity_name": "奇喇納",
+          "entity_type": "person",
+          "description": "嘉哈禅之子。"
+        },
+        {
+          "entity_name": "艾都",
+          "entity_type": "person",
+          "description": "与达松、阿托和讷等俱至。"
+        },
+        {
+          "entity_name": "達松",
+          "entity_type": "person",
+          "description": "与艾都、阿托和讷等俱至。"
+        },
+        {
+          "entity_name": "阿託和訥",
+          "entity_type": "person",
+          "description": "与艾都、达松等俱至。"
+        },
+        {
+          "entity_name": "鄢朱屯",
+          "entity_type": "location",
+          "description": "归降及新获人员留置之地，令每年贡貂皮海豹等物。"
+        },
+        {
+          "entity_name": "松阿里江",
+          "entity_type": "location",
+          "description": "呼尔哈部所在之江，太宗命沙尔琥达、珠玛喇率将士往征。"
+        },
+        {
+          "entity_name": "呼爾哈部",
+          "entity_type": "organization",
+          "description": "松阿里江之部族，被沙尔琥达、珠玛喇率将士征讨。"
+        },
+        {
+          "entity_name": "太宗",
+          "entity_type": "person",
+          "description": "崇德七年九月命沙尔琥达、珠玛喇率将士往征松阿里江之呼尔哈部。"
+        },
+        {
+          "entity_name": "沙爾琥達",
+          "entity_type": "person",
+          "description": "奉太宗之命与珠玛喇率将士往征松阿里江之呼尔哈部，并遣人还奏招降十屯人民。"
+        },
+        {
+          "entity_name": "珠瑪喇",
+          "entity_type": "person",
+          "description": "奉太宗之命与沙尔琥达率将士往征松阿里江之呼尔哈部。"
+        },
+        {
+          "entity_name": "喀爾喀木",
+          "entity_type": "location",
+          "description": "被招降的十屯之一。"
+        },
+        {
+          "entity_name": "遮克特庫",
+          "entity_type": "location",
+          "description": "被招降的十屯之一。"
+        },
+        {
+          "entity_name": "塔圖庫",
+          "entity_type": "location",
+          "description": "被招降的十屯之一。"
+        },
+        {
+          "entity_name": "福提希",
+          "entity_type": "location",
+          "description": "被招降的十屯之一。"
+        },
+        {
+          "entity_name": "鄂爾琿",
+          "entity_type": "location",
+          "description": "被招降的十屯之一。"
+        },
+        {
+          "entity_name": "斡齊奇庫",
+          "entity_type": "location",
+          "description": "被招降的十屯之一。"
+        },
+        {
+          "entity_name": "巴察拉",
+          "entity_type": "location",
+          "description": "被招降的十屯之一。"
+        },
+        {
+          "entity_name": "額提奇",
+          "entity_type": "location",
+          "description": "被招降的十屯之一。"
+        },
+        {
+          "entity_name": "薩里尼",
+          "entity_type": "location",
+          "description": "被招降的十屯之一。"
+        },
+        {
+          "entity_name": "葉爾伯",
+          "entity_type": "location",
+          "description": "被招降的十屯之一。"
+        }
+      ],
+      "relations": [
+        {
+          "src_id": "薩爾糾",
+          "tgt_id": "瓦爾喀部",
+          "keywords": "征讨,收捕余党",
+          "description": "萨尔纠奉命率兵前往瓦尔喀收捕叛部余党。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "英古",
+          "tgt_id": "瓦爾喀部",
+          "keywords": "征讨,收捕余党",
+          "description": "英古与萨尔纠等一同率兵前往瓦尔喀收捕余党。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "納爾泰",
+          "tgt_id": "瓦爾喀部",
+          "keywords": "征讨,收捕余党",
+          "description": "纳尔泰与萨尔纠等率兵百人前往瓦尔喀收捕余党。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "錫圖",
+          "tgt_id": "瓦爾喀部",
+          "keywords": "征讨,收捕余党",
+          "description": "锡图与萨尔纠等率兵百人前往瓦尔喀收捕余党。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "瓦爾喀部",
+          "tgt_id": "熊島",
+          "keywords": "叛入",
+          "description": "瓦尔喀部众叛入熊岛。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "嘉哈禪",
+          "tgt_id": "薩爾糾",
+          "keywords": "随行,收捕余党",
+          "description": "萨尔纠、英古等携嘉哈禅同往收捕余党。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "耶布丹",
+          "tgt_id": "戶部",
+          "keywords": "任职",
+          "description": "耶布丹为户部启心。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "耶布丹",
+          "tgt_id": "盛京",
+          "keywords": "出发",
+          "description": "耶布丹等自盛京出发。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "耶布丹",
+          "tgt_id": "錦州",
+          "keywords": "前往奏报",
+          "description": "耶布丹等自盛京至锦州御营奏报萨尔纠等俘获归降情况。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "耶布丹",
+          "tgt_id": "薩爾糾",
+          "keywords": "奏报",
+          "description": "耶布丹等在锦州御营奏报萨尔纠等俘获归降人数。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "朱吉喇",
+          "tgt_id": "輝克",
+          "keywords": "居于",
+          "description": "朱吉喇为辉克地方之人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "奇喇納",
+          "tgt_id": "嘉哈禪",
+          "keywords": "父子",
+          "description": "奇喇纳为嘉哈禅之子。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "賴達庫",
+          "tgt_id": "嘉哈禪",
+          "keywords": "同至",
+          "description": "先降的赖达库与嘉哈禅之子奇喇纳等俱至。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "艾都",
+          "tgt_id": "達松",
+          "keywords": "同至",
+          "description": "艾都与达松、阿托和讷等俱至。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "阿託和訥",
+          "tgt_id": "達松",
+          "keywords": "同至",
+          "description": "阿托和讷与艾都、达松等俱至。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "鄢朱屯",
+          "tgt_id": "瓦爾喀部",
+          "keywords": "留置,纳贡",
+          "description": "归降及新获人员留置鄢朱屯，令每年贡貂皮海豹等物。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "太宗",
+          "tgt_id": "沙爾琥達",
+          "keywords": "命令,派遣",
+          "description": "太宗命沙尔琥达率将士往征呼尔哈部。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "太宗",
+          "tgt_id": "珠瑪喇",
+          "keywords": "命令,派遣",
+          "description": "太宗命珠玛喇率将士往征呼尔哈部。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達",
+          "tgt_id": "呼爾哈部",
+          "keywords": "征讨",
+          "description": "沙尔琥达率将士往征松阿里江之呼尔哈部。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "珠瑪喇",
+          "tgt_id": "呼爾哈部",
+          "keywords": "征讨",
+          "description": "珠玛喇率将士往征松阿里江之呼尔哈部。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "呼爾哈部",
+          "tgt_id": "松阿里江",
+          "keywords": "位于",
+          "description": "呼尔哈部位于松阿里江一带。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達",
+          "tgt_id": "喀爾喀木",
+          "keywords": "招降",
+          "description": "沙尔琥达等遣人还奏招降喀尔喀木等十屯人民。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達",
+          "tgt_id": "遮克特庫",
+          "keywords": "招降",
+          "description": "沙尔琥达等招降遮克特库等十屯人民。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達",
+          "tgt_id": "塔圖庫",
+          "keywords": "招降",
+          "description": "沙尔琥达等招降塔图库等十屯人民。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達",
+          "tgt_id": "福提希",
+          "keywords": "招降",
+          "description": "沙尔琥达等招降福提希等十屯人民。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達",
+          "tgt_id": "鄂爾琿",
+          "keywords": "招降",
+          "description": "沙尔琥达等招降鄂尔珲等十屯人民。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達",
+          "tgt_id": "斡齊奇庫",
+          "keywords": "招降",
+          "description": "沙尔琥达等招降斡齐奇库等十屯人民。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達",
+          "tgt_id": "巴察拉",
+          "keywords": "招降",
+          "description": "沙尔琥达等招降巴察拉等十屯人民。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達",
+          "tgt_id": "額提奇",
+          "keywords": "招降",
+          "description": "沙尔琥达等招降额提奇等十屯人民。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達",
+          "tgt_id": "薩里尼",
+          "keywords": "招降",
+          "description": "沙尔琥达等招降萨里尼等十屯人民。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達",
+          "tgt_id": "葉爾伯",
+          "keywords": "招降",
+          "description": "沙尔琥达等招降叶尔伯等十屯人民。",
+          "weight": 1.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,512 @@
+{
+  "publication_kind": "public_projection",
+  "original_filename": "comparison.json",
+  "original_sha256": "74a8876a7bd9de99ea72bd97b09d1b7fb0ad1763e9286e4c03d759d1569a515a",
+  "raw_pages_included": false,
+  "raw_llm_prompts_or_responses_included": false,
+  "data": {
+    "source_id": "jilin_tongzhi_0018_p0294-chunk-000",
+    "file_path": "0018_p0294.txt",
+    "source_sha256": "b04488958304b7bf27960ac9746d77a814c6a46e37900c8570314667863448ce",
+    "status": "BOTH_NATIVE_ARMS_PASS",
+    "A": {
+      "entities": [
+        {
+          "entity_name": "松阿里江",
+          "entity_type": "location",
+          "description": "松阿里江是文中记载的河流，清军自该江旋师后派遣官员迎宴，并统计所获男妇幼稚及牲畜数量。"
+        },
+        {
+          "entity_name": "庫爾喀部",
+          "entity_type": "organization",
+          "description": "庫爾喀部是文中记载的部族，其賴達庫等人及炎楮庫雅喇氏二十六户前来朝贡。"
+        },
+        {
+          "entity_name": "賴達庫",
+          "entity_type": "person",
+          "description": "賴達庫是庫爾喀部人员，与炎楮庫雅喇氏二十六户一同前来朝贡。"
+        },
+        {
+          "entity_name": "炎楮庫雅喇氏",
+          "entity_type": "organization",
+          "description": "炎楮庫雅喇氏是文中记载的氏族，共二十六户，与庫爾喀部賴達庫等一同前来朝贡。"
+        },
+        {
+          "entity_name": "世祖章皇帝",
+          "entity_type": "person",
+          "description": "世祖章皇帝即顺治帝，文中记载顺治元年甲申春正月甲午的纪年。"
+        },
+        {
+          "entity_name": "沙爾琥達",
+          "entity_type": "person",
+          "description": "沙爾琥達是甲喇章京，奉命率师征庫爾喀，后任镇守甯古塔昂邦章京，击败罗刹于尙堅鳥黑，奏报击败罗刹兵并获人口甲仗，顺治十六年卒。"
+        },
+        {
+          "entity_name": "庫爾喀",
+          "entity_type": "organization",
+          "description": "庫爾喀是文中记载的部族，顺治元年甲午命甲喇章京沙爾琥達率师征讨。"
+        },
+        {
+          "entity_name": "甯古塔",
+          "entity_type": "location",
+          "description": "甯古塔是文中记载的驻守地点，顺治九年驻守甯古塔章京海色率部击罗刹，十年始设昂邦章京副都统镇守，后设甯古塔将军。"
+        },
+        {
+          "entity_name": "海色",
+          "entity_type": "person",
+          "description": "海色是驻守甯古塔章京，率所部在乌扎拉村击罗刹。"
+        },
+        {
+          "entity_name": "羅刹",
+          "entity_type": "organization",
+          "description": "羅刹是文中记载的敌对势力，与清军在乌扎拉村、尙堅鳥黑等地交战，被沙爾琥達击败并俘获人口甲仗。"
+        },
+        {
+          "entity_name": "烏扎拉村",
+          "entity_type": "location",
+          "description": "烏扎拉村是海色率部击罗刹的战场地点。"
+        },
+        {
+          "entity_name": "昂邦章京",
+          "entity_type": "other",
+          "description": "昂邦章京是甯古塔设置的官职，顺治十年设昂邦章京副都统镇守甯古塔。"
+        },
+        {
+          "entity_name": "副都統",
+          "entity_type": "other",
+          "description": "副都統是与昂邦章京一同镇守甯古塔的官职。"
+        },
+        {
+          "entity_name": "尙堅鳥黑",
+          "entity_type": "location",
+          "description": "尙堅鳥黑是沙爾琥達击败罗刹的地点。"
+        },
+        {
+          "entity_name": "兵部",
+          "entity_type": "organization",
+          "description": "兵部是文中记载的机构，奉命察叙沙爾琥達等击败罗刹之功，并将所俘获分赐有功将士。"
+        },
+        {
+          "entity_name": "巴海",
+          "entity_type": "person",
+          "description": "巴海是沙爾琥達之子，继任甯古塔将军讨辩利，后任镇守甯古塔总管，率兵至薩哈連松噶里两江合处侦察罗刹贼众。"
+        },
+        {
+          "entity_name": "甯古塔將軍",
+          "entity_type": "other",
+          "description": "甯古塔將軍是巴海所任官职，负责讨辩利。"
+        },
+        {
+          "entity_name": "辯利",
+          "entity_type": "organization",
+          "description": "辯利是巴海任甯古塔将军时讨伐的对象。"
+        },
+        {
+          "entity_name": "薩哈連",
+          "entity_type": "location",
+          "description": "薩哈連是文中记载的江，与松噶里两江合处为巴海率兵侦察罗刹贼众之地。"
+        },
+        {
+          "entity_name": "松噶里",
+          "entity_type": "location",
+          "description": "松噶里是文中记载的江，与薩哈連两江合处为巴海率兵侦察罗刹贼众之地。"
+        },
+        {
+          "entity_name": "東華錄",
+          "entity_type": "content",
+          "description": "東華錄是文中引用的文献，记载顺治年间相关史事。"
+        },
+        {
+          "entity_name": "朔方備乘",
+          "entity_type": "content",
+          "description": "朔方備乘是文中引用的文献，记载沙爾琥達、巴海等事。"
+        },
+        {
+          "entity_name": "吉林通志",
+          "entity_type": "content",
+          "description": "吉林通志是文中引用的文献，卷七记载甯古塔设昂邦章京副都统镇守等事。"
+        }
+      ],
+      "relations": [
+        {
+          "src_id": "沙爾琥達",
+          "tgt_id": "庫爾喀",
+          "keywords": "征讨",
+          "description": "沙爾琥達奉命率师征讨庫爾喀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "海色",
+          "tgt_id": "羅刹",
+          "keywords": "交战",
+          "description": "海色率所部在乌扎拉村击罗刹。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "海色",
+          "tgt_id": "甯古塔",
+          "keywords": "驻守",
+          "description": "海色任驻守甯古塔章京。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "海色",
+          "tgt_id": "烏扎拉村",
+          "keywords": "交战地点",
+          "description": "海色率部在乌扎拉村与罗刹交战。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "甯古塔",
+          "tgt_id": "昂邦章京",
+          "keywords": "设置官职",
+          "description": "顺治十年始於甯古塔设昂邦章京。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "甯古塔",
+          "tgt_id": "副都統",
+          "keywords": "设置官职",
+          "description": "甯古塔设昂邦章京副都统镇守。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達",
+          "tgt_id": "羅刹",
+          "keywords": "击败",
+          "description": "沙爾琥達在尙堅鳥黑击败罗刹，并奏报击败罗刹兵获其人口甲仗。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達",
+          "tgt_id": "尙堅鳥黑",
+          "keywords": "交战地点",
+          "description": "沙爾琥達在尙堅鳥黑击败罗刹。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "兵部",
+          "tgt_id": "沙爾琥達",
+          "keywords": "察叙功绩",
+          "description": "兵部奉命察叙沙爾琥達等击败罗刹之功。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "巴海",
+          "tgt_id": "沙爾琥達",
+          "keywords": "父子",
+          "description": "巴海是沙爾琥達之子。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "巴海",
+          "tgt_id": "甯古塔將軍",
+          "keywords": "担任",
+          "description": "沙爾琥達卒后，巴海任甯古塔将军。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "巴海",
+          "tgt_id": "辯利",
+          "keywords": "讨伐",
+          "description": "巴海任甯古塔将军讨辩利。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "巴海",
+          "tgt_id": "羅刹",
+          "keywords": "侦察",
+          "description": "巴海率兵至薩哈連松噶里两江合处侦察罗刹贼众。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "巴海",
+          "tgt_id": "薩哈連",
+          "keywords": "率兵至",
+          "description": "巴海率兵至薩哈連松噶里两江合处。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "巴海",
+          "tgt_id": "松噶里",
+          "keywords": "率兵至",
+          "description": "巴海率兵至薩哈連松噶里两江合处。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "庫爾喀部",
+          "tgt_id": "賴達庫",
+          "keywords": "包含",
+          "description": "賴達庫是庫爾喀部人员。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "庫爾喀部",
+          "tgt_id": "炎楮庫雅喇氏",
+          "keywords": "朝贡",
+          "description": "庫爾喀部賴達庫等及炎楮庫雅喇氏二十六户来贡。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "松阿里江",
+          "tgt_id": "沙爾琥達",
+          "keywords": "旋师",
+          "description": "清军自松阿里江旋师后遣官迎宴。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "東華錄",
+          "tgt_id": "沙爾琥達",
+          "keywords": "记载",
+          "description": "東華錄记载沙爾琥達等击败罗刹兵获人口甲仗等事。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "朔方備乘",
+          "tgt_id": "巴海",
+          "keywords": "记载",
+          "description": "朔方備乘记载巴海任甯古塔将军讨辩利等事。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林通志",
+          "tgt_id": "甯古塔",
+          "keywords": "记载",
+          "description": "吉林通志卷七记载甯古塔设昂邦章京副都统镇守等事。",
+          "weight": 1.0
+        }
+      ]
+    },
+    "B": {
+      "entities": [
+        {
+          "entity_name": "松阿里江",
+          "entity_type": "location",
+          "description": "松阿里江是文中记载的河流，清军自松阿里江旋师后遣官迎宴。"
+        },
+        {
+          "entity_name": "庫爾喀部",
+          "entity_type": "organization",
+          "description": "庫爾喀部是文中记载的部族，其賴達庫等人及炎楮庫雅喇氏二十六户前来朝贡。"
+        },
+        {
+          "entity_name": "賴達庫",
+          "entity_type": "person",
+          "description": "賴達庫是庫爾喀部人，于冬十月与炎楮庫雅喇氏二十六户一同来贡。"
+        },
+        {
+          "entity_name": "東華錄",
+          "entity_type": "content",
+          "description": "東華錄是文中多次引用的史料文献，记载了顺治年间征讨库尔喀、击败罗刹等事。"
+        },
+        {
+          "entity_name": "世祖章皇帝",
+          "entity_type": "person",
+          "description": "世祖章皇帝即顺治帝，文中记其顺治元年甲申春正月甲午事。"
+        },
+        {
+          "entity_name": "甲喇章京",
+          "entity_type": "other",
+          "description": "甲喇章京是文中记载的官职，沙爾琥達曾任此职并奉命率师征库尔喀。"
+        },
+        {
+          "entity_name": "沙爾琥達",
+          "entity_type": "person",
+          "description": "沙爾琥達是清将，曾任甲喇章京、镇守甯古塔昂邦章京，率师征库尔喀，多次击败罗刹，后卒，其子巴海继任甯古塔将军。"
+        },
+        {
+          "entity_name": "甯古塔",
+          "entity_type": "location",
+          "description": "甯古塔是文中记载的驻防地点，设有章京、昂邦章京、副都统、总管及将军等职。"
+        },
+        {
+          "entity_name": "海色",
+          "entity_type": "person",
+          "description": "海色是驻守甯古塔的章京，率所部在乌扎拉村击罗刹。"
+        },
+        {
+          "entity_name": "烏扎拉村",
+          "entity_type": "location",
+          "description": "烏扎拉村是海色率部与罗刹交战的地点。"
+        },
+        {
+          "entity_name": "昂邦章京",
+          "entity_type": "other",
+          "description": "昂邦章京是文中记载的官职，甯古塔设此职镇守，沙爾琥達曾任此职。"
+        },
+        {
+          "entity_name": "副都統",
+          "entity_type": "other",
+          "description": "副都統是文中记载的官职，与昂邦章京一同设于甯古塔镇守。"
+        },
+        {
+          "entity_name": "羅刹",
+          "entity_type": "organization",
+          "description": "羅刹是文中记载的敌对势力，与清军在乌扎拉村、尚坚鸟黑等地交战，被沙爾琥達、巴海等击败。"
+        },
+        {
+          "entity_name": "巴海",
+          "entity_type": "person",
+          "description": "巴海是沙爾琥達之子，继任甯古塔将军，后任镇守甯古塔总管，率兵至萨哈连松噶里两江合处侦闻罗刹贼众。"
+        },
+        {
+          "entity_name": "甯古塔將軍",
+          "entity_type": "other",
+          "description": "甯古塔將軍是文中记载的官职，巴海曾任此职讨辩利。"
+        },
+        {
+          "entity_name": "總管",
+          "entity_type": "other",
+          "description": "總管是文中记载的官职，巴海曾任镇守甯古塔总管。"
+        },
+        {
+          "entity_name": "薩哈連松噶里兩江合處",
+          "entity_type": "location",
+          "description": "薩哈連松噶里兩江合處是巴海等率兵所至之地，在此侦闻罗刹贼众。"
+        }
+      ],
+      "relations": [
+        {
+          "src_id": "沙爾琥達",
+          "tgt_id": "庫爾喀部",
+          "keywords": "征讨",
+          "description": "沙爾琥達奉命率师征讨庫爾喀部。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達",
+          "tgt_id": "羅刹",
+          "keywords": "击败",
+          "description": "沙爾琥達在尚坚鸟黑击败罗刹，并奏报击败罗刹兵获其人口甲仗等物。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "海色",
+          "tgt_id": "羅刹",
+          "keywords": "交战",
+          "description": "海色率所部在乌扎拉村与罗刹交战。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "海色",
+          "tgt_id": "烏扎拉村",
+          "keywords": "驻守交战",
+          "description": "海色率所部在乌扎拉村与罗刹交战。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "巴海",
+          "tgt_id": "沙爾琥達",
+          "keywords": "父子",
+          "description": "巴海是沙爾琥達之子，沙爾琥達卒后巴海继任甯古塔将军。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "巴海",
+          "tgt_id": "甯古塔將軍",
+          "keywords": "担任",
+          "description": "巴海被任命为甯古塔将军。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "巴海",
+          "tgt_id": "總管",
+          "keywords": "担任",
+          "description": "巴海任镇守甯古塔总管。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "巴海",
+          "tgt_id": "羅刹",
+          "keywords": "侦闻",
+          "description": "巴海等率兵至萨哈连松噶里两江合处侦闻罗刹贼众。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "巴海",
+          "tgt_id": "薩哈連松噶里兩江合處",
+          "keywords": "率兵至",
+          "description": "巴海等率兵至萨哈连松噶里两江合处。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "甯古塔",
+          "tgt_id": "昂邦章京",
+          "keywords": "设置官职",
+          "description": "十年始于甯古塔设昂邦章京镇守。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "甯古塔",
+          "tgt_id": "副都統",
+          "keywords": "设置官职",
+          "description": "甯古塔设副都统与昂邦章京一同镇守。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "甯古塔",
+          "tgt_id": "甯古塔將軍",
+          "keywords": "设置官职",
+          "description": "甯古塔设将军之职，巴海曾任甯古塔将军。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "甯古塔",
+          "tgt_id": "總管",
+          "keywords": "设置官职",
+          "description": "甯古塔设总管之职，巴海曾任镇守甯古塔总管。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達",
+          "tgt_id": "昂邦章京",
+          "keywords": "担任",
+          "description": "沙爾琥達任镇守甯古塔昂邦章京。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達",
+          "tgt_id": "甲喇章京",
+          "keywords": "担任",
+          "description": "沙爾琥達任甲喇章京，奉命率师征库尔喀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "海色",
+          "tgt_id": "甯古塔",
+          "keywords": "驻守",
+          "description": "海色是驻守甯古塔的章京。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "賴達庫",
+          "tgt_id": "庫爾喀部",
+          "keywords": "隶属",
+          "description": "賴達庫是庫爾喀部人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "東華錄",
+          "tgt_id": "沙爾琥達",
+          "keywords": "记载",
+          "description": "東華錄记载了沙爾琥達征库尔喀、击败罗刹等事。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "東華錄",
+          "tgt_id": "世祖章皇帝",
+          "keywords": "记载",
+          "description": "東華錄记载了世祖章皇帝顺治元年事。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "松阿里江",
+          "tgt_id": "沙爾琥達",
+          "keywords": "旋师",
+          "description": "清军自松阿里江旋师后遣官迎宴。",
+          "weight": 1.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,919 @@
+{
+  "publication_kind": "public_projection",
+  "original_filename": "comparison.json",
+  "original_sha256": "b90f51475cd436020f5adcb0b826b3166dcb0e988325a8363f63395c4a7dcf48",
+  "raw_pages_included": false,
+  "raw_llm_prompts_or_responses_included": false,
+  "data": {
+    "source_id": "jilin_tongzhi_0018_p0288-chunk-000",
+    "file_path": "0018_p0288.txt",
+    "source_sha256": "3c99e7310852557058fde2b256a2e2caa3068c4b292ad1b117739ba310cf9071",
+    "status": "BOTH_NATIVE_ARMS_PASS",
+    "A": {
+      "entities": [
+        {
+          "entity_name": "武巴海",
+          "entity_type": "person",
+          "description": "两黄旗主帅，率兵二百九十七名由额赫库揄、额勒约索二处进兵，副手为昂金、谟默里、叟塞、鄂屯、伊里布、蒙格。"
+        },
+        {
+          "entity_name": "多济里",
+          "entity_type": "person",
+          "description": "两红旗主帅，率兵三百零五名由雅兰、锡琳、瑚叶三处进兵，副手为方金、布尔萨海、雅尔堪、聂努克、瑚什。"
+        },
+        {
+          "entity_name": "扎福尼",
+          "entity_type": "person",
+          "description": "两蓝旗主帅，率兵二百九十八名由阿库里、尼满二处进兵，副手为特穆禄、诺穆齐、多兰、托密、善塞格。"
+        },
+        {
+          "entity_name": "武什塔",
+          "entity_type": "person",
+          "description": "两白旗主帅，率兵三百三十七名由诺啰、阿万二处进兵，副手为瑭纠、和勒多、拜斯哈尔、瑚新泰、满岱、宜尔海；后与诸将奏报俘获战果。"
+        },
+        {
+          "entity_name": "昂金",
+          "entity_type": "person",
+          "description": "两黄旗副将，随武巴海出征。"
+        },
+        {
+          "entity_name": "谟默里",
+          "entity_type": "person",
+          "description": "两黄旗副将，随武巴海出征。"
+        },
+        {
+          "entity_name": "叟塞",
+          "entity_type": "person",
+          "description": "两黄旗副将，随武巴海出征。"
+        },
+        {
+          "entity_name": "鄂屯",
+          "entity_type": "person",
+          "description": "两黄旗副将，随武巴海出征。"
+        },
+        {
+          "entity_name": "伊里布",
+          "entity_type": "person",
+          "description": "两黄旗副将，随武巴海出征。"
+        },
+        {
+          "entity_name": "蒙格",
+          "entity_type": "person",
+          "description": "两黄旗副将，随武巴海出征。"
+        },
+        {
+          "entity_name": "方金",
+          "entity_type": "person",
+          "description": "两红旗副将，随多济里出征。"
+        },
+        {
+          "entity_name": "布尔萨海",
+          "entity_type": "person",
+          "description": "两红旗副将，随多济里出征。"
+        },
+        {
+          "entity_name": "雅尔堪",
+          "entity_type": "person",
+          "description": "两红旗副将，随多济里出征。"
+        },
+        {
+          "entity_name": "聂努克",
+          "entity_type": "person",
+          "description": "两红旗副将，随多济里出征。"
+        },
+        {
+          "entity_name": "瑚什",
+          "entity_type": "person",
+          "description": "两红旗副将，随多济里出征。"
+        },
+        {
+          "entity_name": "特穆禄",
+          "entity_type": "person",
+          "description": "两蓝旗副将，随扎福尼出征。"
+        },
+        {
+          "entity_name": "诺穆齐",
+          "entity_type": "person",
+          "description": "两蓝旗副将，随扎福尼出征。"
+        },
+        {
+          "entity_name": "多兰",
+          "entity_type": "person",
+          "description": "两蓝旗副将，随扎福尼出征。"
+        },
+        {
+          "entity_name": "托密",
+          "entity_type": "person",
+          "description": "两蓝旗副将，随扎福尼出征。"
+        },
+        {
+          "entity_name": "善塞格",
+          "entity_type": "person",
+          "description": "两蓝旗副将，随扎福尼出征。"
+        },
+        {
+          "entity_name": "瑭纠",
+          "entity_type": "person",
+          "description": "两白旗副将，随武什塔出征。"
+        },
+        {
+          "entity_name": "和勒多",
+          "entity_type": "person",
+          "description": "两白旗副将，随武什塔出征。"
+        },
+        {
+          "entity_name": "拜斯哈尔",
+          "entity_type": "person",
+          "description": "两白旗副将，随武什塔出征。"
+        },
+        {
+          "entity_name": "瑚新泰",
+          "entity_type": "person",
+          "description": "两白旗副将，随武什塔出征。"
+        },
+        {
+          "entity_name": "满岱",
+          "entity_type": "person",
+          "description": "两白旗副将，随武什塔出征。"
+        },
+        {
+          "entity_name": "宜尔海",
+          "entity_type": "person",
+          "description": "两白旗副将，随武什塔出征。"
+        },
+        {
+          "entity_name": "八旗",
+          "entity_type": "organization",
+          "description": "分八旗为四路，两旗合进一路，每旗派官二员、每牛录兵五名、汉军二名。"
+        },
+        {
+          "entity_name": "乌扎拉部",
+          "entity_type": "organization",
+          "description": "被征讨的部族，武巴海军律中增列一款涉及该部。"
+        },
+        {
+          "entity_name": "甯古塔",
+          "entity_type": "location",
+          "description": "招伊兄弟塞亨、布克沙等现居之地。"
+        },
+        {
+          "entity_name": "额赫库揄",
+          "entity_type": "location",
+          "description": "两黄旗进兵取壮丁之处。"
+        },
+        {
+          "entity_name": "额勒约索",
+          "entity_type": "location",
+          "description": "两黄旗进兵取壮丁之处。"
+        },
+        {
+          "entity_name": "雅兰",
+          "entity_type": "location",
+          "description": "两红旗进兵取壮丁之处。"
+        },
+        {
+          "entity_name": "锡琳",
+          "entity_type": "location",
+          "description": "两红旗进兵取壮丁之处。"
+        },
+        {
+          "entity_name": "瑚叶",
+          "entity_type": "location",
+          "description": "两红旗进兵取壮丁之处。"
+        },
+        {
+          "entity_name": "阿库里",
+          "entity_type": "location",
+          "description": "两蓝旗进兵取壮丁之处。"
+        },
+        {
+          "entity_name": "尼满",
+          "entity_type": "location",
+          "description": "两蓝旗进兵取壮丁之处。"
+        },
+        {
+          "entity_name": "诺啰",
+          "entity_type": "location",
+          "description": "两白旗进兵取壮丁之处。"
+        },
+        {
+          "entity_name": "阿万",
+          "entity_type": "location",
+          "description": "两白旗进兵取壮丁之处。"
+        },
+        {
+          "entity_name": "吉林通志",
+          "entity_type": "content",
+          "description": "记载此次征伐的志书，卷七。"
+        },
+        {
+          "entity_name": "开国方略",
+          "entity_type": "content",
+          "description": "记载此次征伐的文献。"
+        },
+        {
+          "entity_name": "军律",
+          "entity_type": "concept",
+          "description": "出征主帅各授军律一道，载明应取壮丁及乡导人姓名。"
+        },
+        {
+          "entity_name": "乡导人",
+          "entity_type": "person",
+          "description": "随军出征的向导，其姓名载于四主帅军律中。"
+        }
+      ],
+      "relations": [
+        {
+          "src_id": "武巴海",
+          "tgt_id": "八旗",
+          "keywords": "统帅,出征",
+          "description": "武巴海为两黄旗主帅，率兵由额赫库揄、额勒约索二处进兵。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "多济里",
+          "tgt_id": "八旗",
+          "keywords": "统帅,出征",
+          "description": "多济里为两红旗主帅，率兵由雅兰、锡琳、瑚叶三处进兵。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "扎福尼",
+          "tgt_id": "八旗",
+          "keywords": "统帅,出征",
+          "description": "扎福尼为两蓝旗主帅，率兵由阿库里、尼满二处进兵。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武什塔",
+          "tgt_id": "八旗",
+          "keywords": "统帅,出征",
+          "description": "武什塔为两白旗主帅，率兵由诺啰、阿万二处进兵。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "昂金",
+          "keywords": "副将",
+          "description": "昂金为武巴海的副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "谟默里",
+          "keywords": "副将",
+          "description": "谟默里为武巴海的副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "叟塞",
+          "keywords": "副将",
+          "description": "叟塞为武巴海的副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "鄂屯",
+          "keywords": "副将",
+          "description": "鄂屯为武巴海的副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "伊里布",
+          "keywords": "副将",
+          "description": "伊里布为武巴海的副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "蒙格",
+          "keywords": "副将",
+          "description": "蒙格为武巴海的副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "多济里",
+          "tgt_id": "方金",
+          "keywords": "副将",
+          "description": "方金为多济里的副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "多济里",
+          "tgt_id": "布尔萨海",
+          "keywords": "副将",
+          "description": "布尔萨海为多济里的副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "多济里",
+          "tgt_id": "雅尔堪",
+          "keywords": "副将",
+          "description": "雅尔堪为多济里的副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "多济里",
+          "tgt_id": "聂努克",
+          "keywords": "副将",
+          "description": "聂努克为多济里的副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "多济里",
+          "tgt_id": "瑚什",
+          "keywords": "副将",
+          "description": "瑚什为多济里的副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "扎福尼",
+          "tgt_id": "特穆禄",
+          "keywords": "副将",
+          "description": "特穆禄为扎福尼的副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "扎福尼",
+          "tgt_id": "诺穆齐",
+          "keywords": "副将",
+          "description": "诺穆齐为扎福尼的副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "扎福尼",
+          "tgt_id": "多兰",
+          "keywords": "副将",
+          "description": "多兰为扎福尼的副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "扎福尼",
+          "tgt_id": "托密",
+          "keywords": "副将",
+          "description": "托密为扎福尼的副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "扎福尼",
+          "tgt_id": "善塞格",
+          "keywords": "副将",
+          "description": "善塞格为扎福尼的副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武什塔",
+          "tgt_id": "瑭纠",
+          "keywords": "副将",
+          "description": "瑭纠为武什塔的副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武什塔",
+          "tgt_id": "和勒多",
+          "keywords": "副将",
+          "description": "和勒多为武什塔的副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武什塔",
+          "tgt_id": "拜斯哈尔",
+          "keywords": "副将",
+          "description": "拜斯哈尔为武什塔的副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武什塔",
+          "tgt_id": "瑚新泰",
+          "keywords": "副将",
+          "description": "瑚新泰为武什塔的副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武什塔",
+          "tgt_id": "满岱",
+          "keywords": "副将",
+          "description": "满岱为武什塔的副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武什塔",
+          "tgt_id": "宜尔海",
+          "keywords": "副将",
+          "description": "宜尔海为武什塔的副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "额赫库揄",
+          "keywords": "进兵",
+          "description": "武巴海率兵由额赫库揄进兵取其地壮丁。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "额勒约索",
+          "keywords": "进兵",
+          "description": "武巴海率兵由额勒约索进兵取其地壮丁。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "多济里",
+          "tgt_id": "雅兰",
+          "keywords": "进兵",
+          "description": "多济里率兵由雅兰进兵取其地壮丁。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "多济里",
+          "tgt_id": "锡琳",
+          "keywords": "进兵",
+          "description": "多济里率兵由锡琳进兵取其地壮丁。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "多济里",
+          "tgt_id": "瑚叶",
+          "keywords": "进兵",
+          "description": "多济里率兵由瑚叶进兵取其地壮丁。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "扎福尼",
+          "tgt_id": "阿库里",
+          "keywords": "进兵",
+          "description": "扎福尼率兵由阿库里进兵取其地壮丁。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "扎福尼",
+          "tgt_id": "尼满",
+          "keywords": "进兵",
+          "description": "扎福尼率兵由尼满进兵取其地壮丁。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武什塔",
+          "tgt_id": "诺啰",
+          "keywords": "进兵",
+          "description": "武什塔率兵由诺啰进兵取其地壮丁。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武什塔",
+          "tgt_id": "阿万",
+          "keywords": "进兵",
+          "description": "武什塔率兵由阿万进兵取其地壮丁。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "军律",
+          "keywords": "授军律",
+          "description": "武巴海受授军律一道，其军律内增一款涉及乌扎拉部。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武什塔",
+          "tgt_id": "军律",
+          "keywords": "授军律",
+          "description": "武什塔受授军律一道，其军律内增一款涉及乌扎拉部。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "军律",
+          "tgt_id": "乌扎拉部",
+          "keywords": "涉及",
+          "description": "武巴海、武什塔军律内增一款涉及乌扎拉部。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "军律",
+          "tgt_id": "乡导人",
+          "keywords": "载明",
+          "description": "军律中载明应取壮丁及乡导人姓名。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武什塔",
+          "tgt_id": "甯古塔",
+          "keywords": "奏报",
+          "description": "武什塔等奏言八旗将士俘获壮丁一千一百六十名、妇女一百四十口及马牛皮张无算。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林通志",
+          "tgt_id": "八旗",
+          "keywords": "记载",
+          "description": "吉林通志卷七记载此次八旗征伐之事。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "开国方略",
+          "tgt_id": "八旗",
+          "keywords": "记载",
+          "description": "开国方略记载此次八旗征伐之事。",
+          "weight": 1.0
+        }
+      ]
+    },
+    "B": {
+      "entities": [
+        {
+          "entity_name": "武巴海",
+          "entity_type": "person",
+          "description": "两黄旗主帅，率兵二百九十七名由额赫库揄、额勒约索二处进兵，其军律中增一款。"
+        },
+        {
+          "entity_name": "昂金",
+          "entity_type": "person",
+          "description": "武巴海麾下副将之一。"
+        },
+        {
+          "entity_name": "謨默里",
+          "entity_type": "person",
+          "description": "武巴海麾下副将之一。"
+        },
+        {
+          "entity_name": "叟塞",
+          "entity_type": "person",
+          "description": "武巴海麾下副将之一。"
+        },
+        {
+          "entity_name": "鄂屯",
+          "entity_type": "person",
+          "description": "武巴海麾下副将之一。"
+        },
+        {
+          "entity_name": "伊里布",
+          "entity_type": "person",
+          "description": "武巴海麾下副将之一。"
+        },
+        {
+          "entity_name": "蒙格",
+          "entity_type": "person",
+          "description": "武巴海麾下副将之一。"
+        },
+        {
+          "entity_name": "多濟里",
+          "entity_type": "person",
+          "description": "两红旗主帅，率兵三百零五名由雅兰、锡琳、瑚叶三处进兵。"
+        },
+        {
+          "entity_name": "方金",
+          "entity_type": "person",
+          "description": "多济里麾下副将之一。"
+        },
+        {
+          "entity_name": "布爾薩海",
+          "entity_type": "person",
+          "description": "多济里麾下副将之一。"
+        },
+        {
+          "entity_name": "雅爾堪",
+          "entity_type": "person",
+          "description": "多济里麾下副将之一。"
+        },
+        {
+          "entity_name": "聶努克",
+          "entity_type": "person",
+          "description": "多济里麾下副将之一。"
+        },
+        {
+          "entity_name": "瑚什",
+          "entity_type": "person",
+          "description": "多济里麾下副将之一。"
+        },
+        {
+          "entity_name": "扎福尼",
+          "entity_type": "person",
+          "description": "两蓝旗主帅，率兵二百九十八名由阿库里、尼满二处进兵。"
+        },
+        {
+          "entity_name": "特穆祿",
+          "entity_type": "person",
+          "description": "扎福尼麾下副将之一。"
+        },
+        {
+          "entity_name": "諾穆齊",
+          "entity_type": "person",
+          "description": "扎福尼麾下副将之一。"
+        },
+        {
+          "entity_name": "多蘭",
+          "entity_type": "person",
+          "description": "扎福尼麾下副将之一。"
+        },
+        {
+          "entity_name": "托密善",
+          "entity_type": "person",
+          "description": "扎福尼麾下副将之一。"
+        },
+        {
+          "entity_name": "塞格",
+          "entity_type": "person",
+          "description": "扎福尼麾下副将之一。"
+        },
+        {
+          "entity_name": "武什塔",
+          "entity_type": "person",
+          "description": "两白旗主帅，率兵三百三十七名由诺啰、阿万二处进兵，后与诸将奏报俘获数目。"
+        },
+        {
+          "entity_name": "瑭糾",
+          "entity_type": "person",
+          "description": "武什塔麾下副将之一。"
+        },
+        {
+          "entity_name": "和勒多",
+          "entity_type": "person",
+          "description": "武什塔麾下副将之一。"
+        },
+        {
+          "entity_name": "拜斯哈爾",
+          "entity_type": "person",
+          "description": "武什塔麾下副将之一。"
+        },
+        {
+          "entity_name": "瑚新泰",
+          "entity_type": "person",
+          "description": "武什塔麾下副将之一。"
+        },
+        {
+          "entity_name": "滿岱",
+          "entity_type": "person",
+          "description": "武什塔麾下副将之一。"
+        },
+        {
+          "entity_name": "宜爾海",
+          "entity_type": "person",
+          "description": "武什塔麾下副将之一。"
+        },
+        {
+          "entity_name": "巴海",
+          "entity_type": "person",
+          "description": "乌扎拉部的征服者。"
+        },
+        {
+          "entity_name": "塞亨布克沙",
+          "entity_type": "person",
+          "description": "与招伊兄弟等现居宁古塔之人。"
+        },
+        {
+          "entity_name": "兩黃旗",
+          "entity_type": "organization",
+          "description": "八旗之一，与两红旗、两蓝旗、两白旗分四路进兵，由武巴海为帅。"
+        },
+        {
+          "entity_name": "兩紅旗",
+          "entity_type": "organization",
+          "description": "八旗之一，由多济里为帅进兵。"
+        },
+        {
+          "entity_name": "兩藍旗",
+          "entity_type": "organization",
+          "description": "八旗之一，由扎福尼为帅进兵。"
+        },
+        {
+          "entity_name": "兩白旗",
+          "entity_type": "organization",
+          "description": "八旗之一，由武什塔为帅进兵。"
+        },
+        {
+          "entity_name": "烏扎拉部",
+          "entity_type": "organization",
+          "description": "被巴海征服的部族。"
+        },
+        {
+          "entity_name": "甯古塔",
+          "entity_type": "location",
+          "description": "塞亨布克沙等人现居之地。"
+        },
+        {
+          "entity_name": "吉林通志",
+          "entity_type": "content",
+          "description": "记载此次发兵征讨及俘获情况的志书，卷七。"
+        },
+        {
+          "entity_name": "開國方略",
+          "entity_type": "content",
+          "description": "记载武什塔等奏报俘获数目的文献。"
+        }
+      ],
+      "relations": [
+        {
+          "src_id": "武巴海",
+          "tgt_id": "兩黃旗",
+          "keywords": "统帅,隶属",
+          "description": "武巴海为两黄旗主帅，率该旗兵进兵。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "多濟里",
+          "tgt_id": "兩紅旗",
+          "keywords": "统帅,隶属",
+          "description": "多济里为两红旗主帅，率该旗兵进兵。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "扎福尼",
+          "tgt_id": "兩藍旗",
+          "keywords": "统帅,隶属",
+          "description": "扎福尼为两蓝旗主帅，率该旗兵进兵。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武什塔",
+          "tgt_id": "兩白旗",
+          "keywords": "统帅,隶属",
+          "description": "武什塔为两白旗主帅，率该旗兵进兵。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "昂金",
+          "tgt_id": "武巴海",
+          "keywords": "副将,辅佐",
+          "description": "昂金为武巴海麾下副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "謨默里",
+          "tgt_id": "武巴海",
+          "keywords": "副将,辅佐",
+          "description": "謨默里为武巴海麾下副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "叟塞",
+          "tgt_id": "武巴海",
+          "keywords": "副将,辅佐",
+          "description": "叟塞为武巴海麾下副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "鄂屯",
+          "tgt_id": "武巴海",
+          "keywords": "副将,辅佐",
+          "description": "鄂屯为武巴海麾下副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "伊里布",
+          "tgt_id": "武巴海",
+          "keywords": "副将,辅佐",
+          "description": "伊里布为武巴海麾下副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "蒙格",
+          "tgt_id": "武巴海",
+          "keywords": "副将,辅佐",
+          "description": "蒙格为武巴海麾下副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "方金",
+          "tgt_id": "多濟里",
+          "keywords": "副将,辅佐",
+          "description": "方金为多济里麾下副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "布爾薩海",
+          "tgt_id": "多濟里",
+          "keywords": "副将,辅佐",
+          "description": "布尔萨海为多济里麾下副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "雅爾堪",
+          "tgt_id": "多濟里",
+          "keywords": "副将,辅佐",
+          "description": "雅尔堪为多济里麾下副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "聶努克",
+          "tgt_id": "多濟里",
+          "keywords": "副将,辅佐",
+          "description": "聂努克为多济里麾下副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "瑚什",
+          "tgt_id": "多濟里",
+          "keywords": "副将,辅佐",
+          "description": "瑚什为多济里麾下副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "特穆祿",
+          "tgt_id": "扎福尼",
+          "keywords": "副将,辅佐",
+          "description": "特穆禄为扎福尼麾下副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "諾穆齊",
+          "tgt_id": "扎福尼",
+          "keywords": "副将,辅佐",
+          "description": "诺穆齐为扎福尼麾下副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "多蘭",
+          "tgt_id": "扎福尼",
+          "keywords": "副将,辅佐",
+          "description": "多兰为扎福尼麾下副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "托密善",
+          "tgt_id": "扎福尼",
+          "keywords": "副将,辅佐",
+          "description": "托密善为扎福尼麾下副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "塞格",
+          "tgt_id": "扎福尼",
+          "keywords": "副将,辅佐",
+          "description": "塞格为扎福尼麾下副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "瑭糾",
+          "tgt_id": "武什塔",
+          "keywords": "副将,辅佐",
+          "description": "瑭纠为武什塔麾下副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "和勒多",
+          "tgt_id": "武什塔",
+          "keywords": "副将,辅佐",
+          "description": "和勒多为武什塔麾下副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "拜斯哈爾",
+          "tgt_id": "武什塔",
+          "keywords": "副将,辅佐",
+          "description": "拜斯哈尔为武什塔麾下副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "瑚新泰",
+          "tgt_id": "武什塔",
+          "keywords": "副将,辅佐",
+          "description": "瑚新泰为武什塔麾下副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "滿岱",
+          "tgt_id": "武什塔",
+          "keywords": "副将,辅佐",
+          "description": "满岱为武什塔麾下副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "宜爾海",
+          "tgt_id": "武什塔",
+          "keywords": "副将,辅佐",
+          "description": "宜尔海为武什塔麾下副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "巴海",
+          "tgt_id": "烏扎拉部",
+          "keywords": "征服",
+          "description": "巴海为乌扎拉部的征服者。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "塞亨布克沙",
+          "tgt_id": "甯古塔",
+          "keywords": "居住",
+          "description": "塞亨布克沙等人现居宁古塔。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武什塔",
+          "tgt_id": "開國方略",
+          "keywords": "记载",
+          "description": "开国方略记载了武什塔等奏报俘获数目之事。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林通志",
+          "tgt_id": "武巴海",
+          "keywords": "记载",
+          "description": "吉林通志卷七记载了武巴海等发兵征讨之事。",
+          "weight": 1.0
+        }
+      ]
+    }
+  }
+}

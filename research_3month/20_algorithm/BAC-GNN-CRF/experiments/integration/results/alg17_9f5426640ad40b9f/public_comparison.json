@@ -1,0 +1,507 @@
+{
+  "publication_kind": "public_projection",
+  "original_filename": "comparison.json",
+  "original_sha256": "429bc26ae4be92a6a48cafd97c3416bc652f9104bdb82d894c2b37a9a460313f",
+  "raw_pages_included": false,
+  "raw_llm_prompts_or_responses_included": false,
+  "data": {
+    "source_id": "jilin_tongzhi_0018_p0289-chunk-000",
+    "file_path": "0018_p0289.txt",
+    "source_sha256": "d122788748a668590fb74d13f5d211a70c0d4549aa1298247d951562f08f7fb5",
+    "status": "BOTH_NATIVE_ARMS_PASS",
+    "A": {
+      "entities": [
+        {
+          "entity_name": "崇德元年",
+          "entity_type": "event",
+          "description": "清朝年号纪年，文中用于记载五月征瓦尔喀俄屯昂金等事件的时间。"
+        },
+        {
+          "entity_name": "瓦尔喀",
+          "entity_type": "location",
+          "description": "地名，文中记载崇德元年五月征瓦尔喀俄屯昂金，获人丁牛马皮张甚多。"
+        },
+        {
+          "entity_name": "俄屯昂金",
+          "entity_type": "location",
+          "description": "瓦尔喀地区地名，崇德元年五月被征讨，获人丁牛马皮张甚多。"
+        },
+        {
+          "entity_name": "叶赫",
+          "entity_type": "location",
+          "description": "地名，崇德二年闰四月乙卯，太宗在此狩猎。"
+        },
+        {
+          "entity_name": "锡特库",
+          "entity_type": "person",
+          "description": "甲喇章京，奉命执信牌前往追剿喀木尼堪部逃人叶雷，因功被叙。"
+        },
+        {
+          "entity_name": "喀木尼堪部",
+          "entity_type": "organization",
+          "description": "部族，其逃人叶雷被追剿，锡特库等因追剿之功被叙。"
+        },
+        {
+          "entity_name": "叶雷",
+          "entity_type": "person",
+          "description": "喀木尼堪部逃人，曾与舍尔特库、巴古奈、土古奈等被招服来献，后盗科尔沁部马匹而逃。"
+        },
+        {
+          "entity_name": "天聪十年",
+          "entity_type": "event",
+          "description": "清朝年号纪年，文中追叙锡特库等追剿叶雷之功时提及。"
+        },
+        {
+          "entity_name": "吉林通志",
+          "entity_type": "content",
+          "description": "志书，文中标注为卷七，记载上述征讨、狩猎、追剿等事迹。"
+        },
+        {
+          "entity_name": "太宗",
+          "entity_type": "person",
+          "description": "清朝皇帝，命阿赖达尔汉率外藩蒙古诸贝勒兵往追茂明安部下逃人。"
+        },
+        {
+          "entity_name": "阿赖达尔汉",
+          "entity_type": "person",
+          "description": "受太宗之命率外藩蒙古诸贝勒兵往追茂明安部下逃人。"
+        },
+        {
+          "entity_name": "茂明安部",
+          "entity_type": "organization",
+          "description": "部族，其部下逃人被阿赖达尔汉率兵追捕。"
+        },
+        {
+          "entity_name": "使鹿部",
+          "entity_type": "organization",
+          "description": "部族，位于喀木尼堪地方，叶雷等属之。"
+        },
+        {
+          "entity_name": "舍尔特库",
+          "entity_type": "person",
+          "description": "与叶雷等一同被招服来献之人。"
+        },
+        {
+          "entity_name": "巴古奈",
+          "entity_type": "person",
+          "description": "与叶雷等一同被招服来献之人。"
+        },
+        {
+          "entity_name": "土古奈",
+          "entity_type": "person",
+          "description": "与叶雷等一同被招服来献之人。"
+        },
+        {
+          "entity_name": "科尔沁部",
+          "entity_type": "organization",
+          "description": "部族，叶雷等曾盗其马匹而逃。"
+        },
+        {
+          "entity_name": "天聪八年",
+          "entity_type": "event",
+          "description": "清朝年号纪年，文中记载秋七月占巴拉等率兵来朝及逃人事。"
+        },
+        {
+          "entity_name": "占巴拉",
+          "entity_type": "person",
+          "description": "天聪八年秋七月与弟塞尔固楞率兵来朝，部下马八百匹被逃人盗走。"
+        },
+        {
+          "entity_name": "塞尔固楞",
+          "entity_type": "person",
+          "description": "占巴拉之弟，天聪八年秋七月随兄率兵来朝。"
+        },
+        {
+          "entity_name": "秉图王",
+          "entity_type": "person",
+          "description": "部族首领，其部下十七人追击逃人，被逃人还击杀三人、夺马十七匹。"
+        },
+        {
+          "entity_name": "伊图王",
+          "entity_type": "person",
+          "description": "部族首领，与秉图王等所属有散处及出外探捕者被逃人所杀。"
+        },
+        {
+          "entity_name": "哈坦巴图鲁",
+          "entity_type": "person",
+          "description": "勒都齐贝勒，与伊图王等相关联的部族首领。"
+        },
+        {
+          "entity_name": "勒都齐贝勒",
+          "entity_type": "person",
+          "description": "即哈坦巴图鲁，部族首领。"
+        },
+        {
+          "entity_name": "郭尔罗斯部",
+          "entity_type": "organization",
+          "description": "部族，其部长等所属有四五家散处及出外探捕者被逃人所杀。"
+        },
+        {
+          "entity_name": "兴京",
+          "entity_type": "location",
+          "description": "地名，设有守将扈什塔。"
+        },
+        {
+          "entity_name": "扈什塔",
+          "entity_type": "person",
+          "description": "兴京守将，将逃人杀掠之事入告，朝廷遂遣锡特库往追。"
+        }
+      ],
+      "relations": [
+        {
+          "src_id": "崇德元年",
+          "tgt_id": "瓦尔喀",
+          "keywords": "时间,征讨",
+          "description": "崇德元年五月，清军征讨瓦尔喀地区。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "瓦尔喀",
+          "tgt_id": "俄屯昂金",
+          "keywords": "包含,征讨",
+          "description": "俄屯昂金位于瓦尔喀，崇德元年五月被征讨，获人丁牛马皮张甚多。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "崇德二年",
+          "tgt_id": "叶赫",
+          "keywords": "时间,狩猎",
+          "description": "崇德二年闰四月乙卯，太宗在叶赫狩猎。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "太宗",
+          "tgt_id": "叶赫",
+          "keywords": "狩猎",
+          "description": "太宗于崇德二年闰四月乙卯在叶赫狩猎。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "锡特库",
+          "tgt_id": "喀木尼堪部",
+          "keywords": "追剿",
+          "description": "锡特库等追剿喀木尼堪部逃人叶雷，因功被叙。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "锡特库",
+          "tgt_id": "叶雷",
+          "keywords": "追剿",
+          "description": "锡特库执信牌往追喀木尼堪部逃人叶雷。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "叶雷",
+          "tgt_id": "喀木尼堪部",
+          "keywords": "隶属,逃人",
+          "description": "叶雷为喀木尼堪部逃人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "太宗",
+          "tgt_id": "阿赖达尔汉",
+          "keywords": "命令",
+          "description": "太宗命阿赖达尔汉率外藩蒙古诸贝勒兵往追茂明安部下逃人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "阿赖达尔汉",
+          "tgt_id": "茂明安部",
+          "keywords": "追捕",
+          "description": "阿赖达尔汉率兵往追茂明安部下逃人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "叶雷",
+          "tgt_id": "使鹿部",
+          "keywords": "隶属",
+          "description": "叶雷等属使鹿部喀木尼堪地方。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "叶雷",
+          "tgt_id": "舍尔特库",
+          "keywords": "同被招服",
+          "description": "叶雷与舍尔特库等一同被招服来献。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "叶雷",
+          "tgt_id": "巴古奈",
+          "keywords": "同被招服",
+          "description": "叶雷与巴古奈等一同被招服来献。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "叶雷",
+          "tgt_id": "土古奈",
+          "keywords": "同被招服",
+          "description": "叶雷与土古奈等一同被招服来献。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "叶雷",
+          "tgt_id": "科尔沁部",
+          "keywords": "盗马",
+          "description": "叶雷等盗科尔沁部马匹而逃。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "占巴拉",
+          "tgt_id": "塞尔固楞",
+          "keywords": "兄弟,率兵来朝",
+          "description": "占巴拉与弟塞尔固楞率兵来朝。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "天聪八年",
+          "tgt_id": "占巴拉",
+          "keywords": "时间,来朝",
+          "description": "天聪八年秋七月，占巴拉率兵来朝。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "秉图王",
+          "tgt_id": "叶雷",
+          "keywords": "追击",
+          "description": "秉图王部下十七人追击逃人，被逃人还击杀三人、夺马十七匹。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "伊图王",
+          "tgt_id": "叶雷",
+          "keywords": "被杀掠",
+          "description": "伊图王等所属散处及出外探捕者被逃人所杀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "哈坦巴图鲁",
+          "tgt_id": "勒都齐贝勒",
+          "keywords": "同一人",
+          "description": "哈坦巴图鲁即勒都齐贝勒。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "郭尔罗斯部",
+          "tgt_id": "叶雷",
+          "keywords": "被杀掠",
+          "description": "郭尔罗斯部所属四五家散处及出外探捕者被逃人所杀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "扈什塔",
+          "tgt_id": "兴京",
+          "keywords": "守将",
+          "description": "扈什塔为兴京守将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "扈什塔",
+          "tgt_id": "锡特库",
+          "keywords": "入告,遣往",
+          "description": "扈什塔入告逃人杀掠之事，朝廷遣锡特库执信牌往追。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林通志",
+          "tgt_id": "锡特库",
+          "keywords": "记载",
+          "description": "吉林通志卷七记载锡特库等追剿叶雷之功。",
+          "weight": 1.0
+        }
+      ]
+    },
+    "B": {
+      "entities": [
+        {
+          "entity_name": "瓦爾喀",
+          "entity_type": "location",
+          "description": "征伐对象，崇德元年五月征瓦爾喀俄屯昂金，四月征瓦爾喀多濟里扈習。"
+        },
+        {
+          "entity_name": "多濟里",
+          "entity_type": "person",
+          "description": "瓦爾喀部人，四月被征伐，扈習還。"
+        },
+        {
+          "entity_name": "葉赫",
+          "entity_type": "location",
+          "description": "崇德二年閏四月乙卯，太宗在此地狩猎。"
+        },
+        {
+          "entity_name": "錫特庫",
+          "entity_type": "person",
+          "description": "甲喇章京，奉命执信牌追剿喀木尼堪部逃人葉雷，因功被叙。"
+        },
+        {
+          "entity_name": "喀木尼堪",
+          "entity_type": "organization",
+          "description": "使鹿部，逃人葉雷所属部族。"
+        },
+        {
+          "entity_name": "葉雷",
+          "entity_type": "person",
+          "description": "喀木尼堪部逃人，曾与舍尔特库、巴古奈、土古奈等被招服来献，后盗科尔沁部马匹逃走。"
+        },
+        {
+          "entity_name": "太宗",
+          "entity_type": "person",
+          "description": "命阿赖达尔汉率外藩蒙古诸贝勒兵往追茂明安部下逃人。"
+        },
+        {
+          "entity_name": "阿賴達爾漢",
+          "entity_type": "person",
+          "description": "奉太宗之命率外藩蒙古诸贝勒兵往追茂明安部下逃人。"
+        },
+        {
+          "entity_name": "茂明安",
+          "entity_type": "organization",
+          "description": "部下逃人，被阿赖达尔汉率兵追捕。"
+        },
+        {
+          "entity_name": "土古奈",
+          "entity_type": "person",
+          "description": "喀木尼堪部人，与叶雷等被招服来献。"
+        },
+        {
+          "entity_name": "塞爾固楞",
+          "entity_type": "person",
+          "description": "秉之弟，率兵来朝。"
+        },
+        {
+          "entity_name": "固穆",
+          "entity_type": "person",
+          "description": "即果尔，所属有四五家散处及出外探捕约五十人皆被逃人杀害。"
+        },
+        {
+          "entity_name": "哈坦巴圖魯",
+          "entity_type": "person",
+          "description": "勒都齐贝勒，与木巴二人皆果尔所属。"
+        },
+        {
+          "entity_name": "勒都齊",
+          "entity_type": "person",
+          "description": "贝勒，与哈坦巴图鲁同属果尔。"
+        },
+        {
+          "entity_name": "木巴",
+          "entity_type": "person",
+          "description": "与哈坦巴图鲁二人皆果尔所属。"
+        },
+        {
+          "entity_name": "秉圖王",
+          "entity_type": "person",
+          "description": "部下十七人追击逃人，被逃人还击杀三人并夺马十七匹。"
+        },
+        {
+          "entity_name": "興京",
+          "entity_type": "location",
+          "description": "守将扈什塔在此入告逃人事件。"
+        },
+        {
+          "entity_name": "扈什塔",
+          "entity_type": "person",
+          "description": "兴京守将，入告逃人事件。"
+        },
+        {
+          "entity_name": "甲喇章京",
+          "entity_type": "other",
+          "description": "官职名，锡特库任此职。"
+        }
+      ],
+      "relations": [
+        {
+          "src_id": "太宗",
+          "tgt_id": "阿賴達爾漢",
+          "keywords": "命令,派遣",
+          "description": "太宗命阿赖达尔汉率外藩蒙古诸贝勒兵往追茂明安部下逃人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "阿賴達爾漢",
+          "tgt_id": "茂明安",
+          "keywords": "追捕",
+          "description": "阿赖达尔汉率兵追捕茂明安部下逃人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "錫特庫",
+          "tgt_id": "葉雷",
+          "keywords": "追剿",
+          "description": "锡特库奉命追剿喀木尼堪部逃人叶雷。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "葉雷",
+          "tgt_id": "喀木尼堪",
+          "keywords": "所属",
+          "description": "叶雷为喀木尼堪部逃人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "錫特庫",
+          "tgt_id": "甲喇章京",
+          "keywords": "担任",
+          "description": "锡特库任甲喇章京之职。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "扈什塔",
+          "tgt_id": "興京",
+          "keywords": "守卫",
+          "description": "扈什塔为兴京守将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "扈什塔",
+          "tgt_id": "錫特庫",
+          "keywords": "入告,派遣",
+          "description": "扈什塔入告后，遣甲喇章京锡特库执信牌往追。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "太宗",
+          "tgt_id": "葉赫",
+          "keywords": "狩猎",
+          "description": "崇德二年闰四月乙卯，太宗猎于叶赫。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "塞爾固楞",
+          "tgt_id": "秉圖王",
+          "keywords": "兄弟",
+          "description": "塞尔固楞为秉之弟。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "固穆",
+          "tgt_id": "哈坦巴圖魯",
+          "keywords": "所属",
+          "description": "哈坦巴图鲁为果尔(固穆)所属。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "固穆",
+          "tgt_id": "木巴",
+          "keywords": "所属",
+          "description": "木巴为果尔(固穆)所属。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "秉圖王",
+          "tgt_id": "葉雷",
+          "keywords": "追击,交战",
+          "description": "秉图王部下十七人追击逃人，被逃人还击杀三人并夺马十七匹。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "土古奈",
+          "tgt_id": "葉雷",
+          "keywords": "同被招服",
+          "description": "土古奈与叶雷等一同被招服来献。",
+          "weight": 1.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "publication_kind": "public_projection",
+  "original_filename": "schema_guided.json",
+  "original_sha256": "f38a630697235b464206deb7ecd3e00329934eb9fe7ab93fdad23a9cd4609419",
+  "raw_pages_included": false,
+  "raw_llm_prompts_or_responses_included": false,
+  "data": {
+    "source_id": "jilin_tongzhi_0018_p0287-chunk-000",
+    "file_path": "0018_p0287.txt",
+    "source_sha256": "d182660caf9daca88ddb19ff13488192155b78d6c1915239dbf3bf9230d16f80",
+    "status": "PASS",
+    "C": {
+      "entities": [
+        {
+          "entity_name": "葉赫",
+          "entity_type": "place",
+          "description": "葉赫地，辛亥年皇帝出獵所至之地。"
+        },
+        {
+          "entity_name": "呼爾哈",
+          "entity_type": "ethnicgroup",
+          "description": "呼爾哈所屬之黑龍江濱頭目羌圖禮瑪爾罕率六姓六十七人來朝貢貂皮。"
+        },
+        {
+          "entity_name": "羌圖禮瑪爾罕",
+          "entity_type": "person",
+          "description": "呼爾哈所屬之黑龍江濱頭目，八年二月率六姓六十七人來朝貢貂皮六百六十八張。"
+        },
+        {
+          "entity_name": "吉思哈",
+          "entity_type": "person",
+          "description": "八年五月與武巴海還至甯古塔，遣人奏捷。"
+        },
+        {
+          "entity_name": "武巴海",
+          "entity_type": "person",
+          "description": "多次奉遣出征瓦爾喀，曾與吉思哈還至甯古塔奏捷，又與荆古爾岱率兵往征瓦爾喀並招降其部人。"
+        },
+        {
+          "entity_name": "甯古塔",
+          "entity_type": "place",
+          "description": "吉思哈、武巴海還至甯古塔並遣人奏捷之地，亦為武巴海等遣噶爾珠奏報之處。"
+        },
+        {
+          "entity_name": "使犬部",
+          "entity_type": "ethnicgroup",
+          "description": "蓋靑屯頭目僧格率五十人來朝貢貂皮，其索瑣科亦來朝。"
+        },
+        {
+          "entity_name": "蓋靑屯",
+          "entity_type": "place",
+          "description": "使犬部所屬屯，頭目為僧格。"
+        },
+        {
+          "entity_name": "僧格",
+          "entity_type": "person",
+          "description": "使犬部蓋靑屯頭目，十一月率五十人來朝貢貂皮。"
+        },
+        {
+          "entity_name": "荆古爾岱",
+          "entity_type": "person",
+          "description": "奉遣與武巴海率每旗將領、每牛衆甲兵往征瓦爾喀，後自甯古塔遣噶爾珠奏報收撫瓦爾喀壯丁。"
+        },
+        {
+          "entity_name": "瓦爾喀",
+          "entity_type": "ethnicgroup",
+          "description": "被武巴海、荆古爾岱等征討與招降的部族，收撫壯丁五百六十人、婦女幼穉五百九十。"
+        },
+        {
+          "entity_name": "索瑣科",
+          "entity_type": "person",
+          "description": "使犬部人，九年正月來朝。"
+        },
+        {
+          "entity_name": "噶爾珠",
+          "entity_type": "person",
+          "description": "武巴海、荆古爾岱自甯古塔遣其奏報收撫瓦爾喀壯丁、婦女幼穉之數。"
+        },
+        {
+          "entity_name": "塞紐克",
+          "entity_type": "person",
+          "description": "六月丙戌奉遣與沙努喀等章京八員率每牛衆兵一名往迎所降戶口。"
+        },
+        {
+          "entity_name": "沙努喀",
+          "entity_type": "person",
+          "description": "六月丙戌與塞紐克等章京八員率兵往迎所降戶口。"
+        },
+        {
+          "entity_name": "克徹尼",
+          "entity_type": "person",
+          "description": "六月丙戌與塞紐克等章京八員率兵往迎所降戶口。"
+        },
+        {
+          "entity_name": "郎格穆爾泰",
+          "entity_type": "person",
+          "description": "六月丙戌與塞紐克等章京八員率兵往迎所降戶口。"
+        },
+        {
+          "entity_name": "佟阿圖",
+          "entity_type": "person",
+          "description": "六月丙戌與塞紐克等章京八員率兵往迎所降戶口。"
+        },
+        {
+          "entity_name": "昂金",
+          "entity_type": "person",
+          "description": "六月丙戌與塞紐克等章京八員率兵往迎所降戶口。"
+        },
+        {
+          "entity_name": "禮部",
+          "entity_type": "organization",
+          "description": "奉命諸臣出迎招降之瓦爾喀部人並大宴賞賜之機構。"
+        },
+        {
+          "entity_name": "章京",
+          "entity_type": "officialposition",
+          "description": "塞紐克、沙努喀等八員所任之職官。"
+        }
+      ],
+      "relations": [
+        {
+          "src_id": "羌圖禮瑪爾罕",
+          "tgt_id": "呼爾哈",
+          "keywords": "AFFILIATED_WITH",
+          "description": "羌圖禮瑪爾罕為呼爾哈所屬之黑龍江濱頭目。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "僧格",
+          "tgt_id": "使犬部",
+          "keywords": "AFFILIATED_WITH",
+          "description": "僧格為使犬部蓋靑屯頭目。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "僧格",
+          "tgt_id": "蓋靑屯",
+          "keywords": "AFFILIATED_WITH",
+          "description": "僧格為蓋靑屯頭目。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "蓋靑屯",
+          "tgt_id": "使犬部",
+          "keywords": "AFFILIATED_WITH",
+          "description": "蓋靑屯屬使犬部。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "索瑣科",
+          "tgt_id": "使犬部",
+          "keywords": "AFFILIATED_WITH",
+          "description": "索瑣科為使犬部人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "瓦爾喀",
+          "keywords": "PARTICIPATES_IN",
+          "description": "武巴海奉遣率兵往征瓦爾喀並招降其部人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "荆古爾岱",
+          "tgt_id": "瓦爾喀",
+          "keywords": "PARTICIPATES_IN",
+          "description": "荆古爾岱奉遣率兵往征瓦爾喀並招降其部人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉思哈",
+          "tgt_id": "甯古塔",
+          "keywords": "LOCATED_IN",
+          "description": "吉思哈還至甯古塔並遣人奏捷。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "甯古塔",
+          "keywords": "LOCATED_IN",
+          "description": "武巴海還至甯古塔並遣人奏捷。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "噶爾珠",
+          "tgt_id": "甯古塔",
+          "keywords": "LOCATED_IN",
+          "description": "噶爾珠自甯古塔奏報收撫瓦爾喀之數。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "塞紐克",
+          "tgt_id": "章京",
+          "keywords": "HOLDS_OFFICE",
+          "description": "塞紐克為章京八員之一。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙努喀",
+          "tgt_id": "章京",
+          "keywords": "HOLDS_OFFICE",
+          "description": "沙努喀為章京八員之一。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "克徹尼",
+          "tgt_id": "章京",
+          "keywords": "HOLDS_OFFICE",
+          "description": "克徹尼為章京八員之一。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "郎格穆爾泰",
+          "tgt_id": "章京",
+          "keywords": "HOLDS_OFFICE",
+          "description": "郎格穆爾泰為章京八員之一。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "佟阿圖",
+          "tgt_id": "章京",
+          "keywords": "HOLDS_OFFICE",
+          "description": "佟阿圖為章京八員之一。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "昂金",
+          "tgt_id": "章京",
+          "keywords": "HOLDS_OFFICE",
+          "description": "昂金為章京八員之一。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "禮部",
+          "tgt_id": "瓦爾喀",
+          "keywords": "PARTICIPATES_IN",
+          "description": "禮部諸臣奉命出迎招降之瓦爾喀部人並大宴賞賜。",
+          "weight": 1.0
+        }
+      ]
+    }
+  }
+}

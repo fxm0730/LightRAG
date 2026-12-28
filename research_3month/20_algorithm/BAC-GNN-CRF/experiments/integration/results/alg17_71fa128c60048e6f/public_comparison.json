@@ -1,0 +1,321 @@
+{
+  "publication_kind": "public_projection",
+  "original_filename": "comparison.json",
+  "original_sha256": "9e35ee738da059cb2721bc9170c7663c20aa39066b000e831722c293470d627e",
+  "raw_pages_included": false,
+  "raw_llm_prompts_or_responses_included": false,
+  "data": {
+    "source_id": "jilin_tongzhi_0018_p0069-chunk-000",
+    "file_path": "0018_p0069.txt",
+    "source_sha256": "24b2b08e4915574fb2dd279841cc7a725dcfa342fbd686f4b0ac96be8bb4f617",
+    "status": "BOTH_NATIVE_ARMS_PASS",
+    "A": {
+      "entities": [
+        {
+          "entity_name": "松花江",
+          "entity_type": "location",
+          "description": "中国东北地区的重要河流，文中涉及运船、运粮及与黑龙江交汇处的水路运输事宜。"
+        },
+        {
+          "entity_name": "烏拉",
+          "entity_type": "location",
+          "description": "清代东北地区城镇，文中涉及造船、驻兵、输輓及副都统驻守等事宜。"
+        },
+        {
+          "entity_name": "黑龍江",
+          "entity_type": "location",
+          "description": "中国东北地区河流，文中涉及与松花江交汇处及兵食运输。"
+        },
+        {
+          "entity_name": "薩布素",
+          "entity_type": "person",
+          "description": "清代将领，曾奏报兵食事宜，奉命量发官兵船艘前来进取。"
+        },
+        {
+          "entity_name": "盛京",
+          "entity_type": "location",
+          "description": "清代陪都，文中涉及从盛京发米运往乌拉。"
+        },
+        {
+          "entity_name": "甯古塔",
+          "entity_type": "location",
+          "description": "清代东北地区驻地，文中涉及甯古塔兵贫乏及甯古塔将军殷图。"
+        },
+        {
+          "entity_name": "吉林",
+          "entity_type": "location",
+          "description": "清代东北地区地名，文中涉及两江交汇处顺流而往及吉林通志。"
+        },
+        {
+          "entity_name": "殷圖",
+          "entity_type": "person",
+          "description": "清代甯古塔将军，奉上谕负责教化兵民、操练武备。"
+        },
+        {
+          "entity_name": "巴海",
+          "entity_type": "person",
+          "description": "清代官员，文中被指暴戾贪污、不恤士卒。"
+        },
+        {
+          "entity_name": "佟寶",
+          "entity_type": "person",
+          "description": "清代盛京副都统，被认为堪用之人，熟悉乌拉地方情形。"
+        },
+        {
+          "entity_name": "羅刹",
+          "entity_type": "organization",
+          "description": "文中指逼近边境的敌对势力，需加操练以修武备。"
+        },
+        {
+          "entity_name": "烏拉副都統",
+          "entity_type": "organization",
+          "description": "清代乌拉地区官职，文中涉及运船运粮及筑仓收贮事宜是否交与其办理。"
+        },
+        {
+          "entity_name": "吉林通志",
+          "entity_type": "content",
+          "description": "记载吉林地方历史的志书，文中引述其卷一内容。"
+        },
+        {
+          "entity_name": "新滿洲",
+          "entity_type": "organization",
+          "description": "文中指求主来归的满洲部众，理应抚绥慰劳、施以教化。"
+        }
+      ],
+      "relations": [
+        {
+          "src_id": "薩布素",
+          "tgt_id": "松花江",
+          "keywords": "兵食运输,水路",
+          "description": "薩布素等奉命从驻兵之所顺流而来，于松花江与黑龙江交汇处迎取所需。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "薩布素",
+          "tgt_id": "黑龍江",
+          "keywords": "兵食运输,水路",
+          "description": "薩布素等从驻兵之所顺流而来，于黑龙江与松花江交汇处迎取兵食。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "烏拉",
+          "tgt_id": "松花江",
+          "keywords": "造船,运输",
+          "description": "文中议于乌拉造大船五十艘，用于松花江及黑龙江水路运输。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "盛京",
+          "tgt_id": "烏拉",
+          "keywords": "运米,输輓",
+          "description": "文中议以盛京所发米计口运往乌拉。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "甯古塔",
+          "tgt_id": "烏拉",
+          "keywords": "兵力,输輓",
+          "description": "甯古塔兵贫乏，出征者半任输輓，恐致困苦。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "殷圖",
+          "tgt_id": "甯古塔",
+          "keywords": "任职,将军",
+          "description": "殷图被简任为甯古塔将军，负责教化兵民、操练武备。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "巴海",
+          "tgt_id": "甯古塔",
+          "keywords": "失所,不恤士卒",
+          "description": "巴海暴戾贪污、不恤士卒，遂至失所。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "佟寶",
+          "tgt_id": "烏拉",
+          "keywords": "熟悉地方情形",
+          "description": "佟宝在乌拉将及一载，必能洞悉彼处地方情形。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "佟寶",
+          "tgt_id": "盛京",
+          "keywords": "副都统",
+          "description": "佟宝为盛京副都统，是堪用之人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "殷圖",
+          "tgt_id": "羅刹",
+          "keywords": "操练武备",
+          "description": "我兵逼近罗刹，须时加操练以修武备。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "新滿洲",
+          "tgt_id": "殷圖",
+          "keywords": "抚绥教化",
+          "description": "新满洲求主来归，理应抚绥慰劳、施以教化。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林通志",
+          "tgt_id": "吉林",
+          "keywords": "记载",
+          "description": "吉林通志记载吉林地方历史，文中引述其卷一内容。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "烏拉副都統",
+          "tgt_id": "烏拉",
+          "keywords": "驻守,官职",
+          "description": "文中议运船运粮及筑仓收贮事宜是否交与留镇乌拉的副都统。",
+          "weight": 1.0
+        }
+      ]
+    },
+    "B": {
+      "entities": [
+        {
+          "entity_name": "松花江",
+          "entity_type": "location",
+          "description": "文中提及的江河，是運船運送糧食及與黑龍江交匯處相關的水路。"
+        },
+        {
+          "entity_name": "烏拉",
+          "entity_type": "location",
+          "description": "文中提及的地點，設有副都統，並計劃在此造大船五十艘，烏拉甯古塔兵皆貧乏。"
+        },
+        {
+          "entity_name": "薩布素",
+          "entity_type": "person",
+          "description": "曾上奏明年六月前兵食事宜，並被要求量發官兵船艘前來進取。"
+        },
+        {
+          "entity_name": "黑龍江",
+          "entity_type": "location",
+          "description": "文中提及的江河，與松花江交匯，是運糧及駐兵相關的水路。"
+        },
+        {
+          "entity_name": "盛京",
+          "entity_type": "location",
+          "description": "文中提及的地點，所發米可計口運往烏拉，並設有副都統佟寶。"
+        },
+        {
+          "entity_name": "吉林",
+          "entity_type": "location",
+          "description": "文中提及的地點，位於黑龍松花兩江交匯處順流而往的方向。"
+        },
+        {
+          "entity_name": "甯古塔",
+          "entity_type": "location",
+          "description": "文中提及的地點，設有將軍殷圖，甯古塔兵皆貧乏。"
+        },
+        {
+          "entity_name": "殷圖",
+          "entity_type": "person",
+          "description": "被任命為甯古塔將軍，受上諭囑咐敷布教化、愛養兵丁、操練武備。"
+        },
+        {
+          "entity_name": "巴海",
+          "entity_type": "person",
+          "description": "文中提及的官員，暴戾貪污，不恤士卒，遂至失所。"
+        },
+        {
+          "entity_name": "佟寶",
+          "entity_type": "person",
+          "description": "盛京副都統，被認為是堪用之人，在烏喇將及一載，熟悉彼處地方情形。"
+        },
+        {
+          "entity_name": "烏喇",
+          "entity_type": "location",
+          "description": "文中提及的地點，佟寶在此將及一載，熟悉彼處地方情形。"
+        },
+        {
+          "entity_name": "羅刹",
+          "entity_type": "organization",
+          "description": "文中提及的勢力，我兵逼近羅刹，須時加操練以修武備。"
+        },
+        {
+          "entity_name": "新滿洲",
+          "entity_type": "organization",
+          "description": "文中提及的群體，皆求主來歸，理應撫綏慰勞、施以教化。"
+        }
+      ],
+      "relations": [
+        {
+          "src_id": "薩布素",
+          "tgt_id": "松花江",
+          "keywords": "運糧,水路",
+          "description": "薩布素等被要求於松花江交匯處迎取六月後所需運糧。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "薩布素",
+          "tgt_id": "黑龍江",
+          "keywords": "運糧,水路",
+          "description": "薩布素等被要求於黑龍江松花江交匯處迎取所需運糧。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "烏拉",
+          "tgt_id": "松花江",
+          "keywords": "運船,造大船",
+          "description": "計劃於烏拉造大船五十艘，用於松花江運送糧食。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "盛京",
+          "tgt_id": "烏拉",
+          "keywords": "運米",
+          "description": "盛京所發米計口運往烏拉。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "殷圖",
+          "tgt_id": "甯古塔",
+          "keywords": "任職,將軍",
+          "description": "殷圖被任命為甯古塔將軍。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "佟寶",
+          "tgt_id": "盛京",
+          "keywords": "任職,副都統",
+          "description": "佟寶任盛京副都統。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "佟寶",
+          "tgt_id": "烏喇",
+          "keywords": "任職,熟悉情形",
+          "description": "佟寶在烏喇將及一載，熟悉彼處地方情形。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "巴海",
+          "tgt_id": "新滿洲",
+          "keywords": "不恤士卒,失所",
+          "description": "巴海暴戾貪污不恤士卒，遂至失所，新滿洲皆求主來歸。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林",
+          "tgt_id": "黑龍江",
+          "keywords": "水路,順流",
+          "description": "黑龍松花兩江交匯處自吉林順流而往。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林",
+          "tgt_id": "松花江",
+          "keywords": "水路,順流",
+          "description": "黑龍松花兩江交匯處自吉林順流而往。",
+          "weight": 1.0
+        }
+      ]
+    }
+  }
+}

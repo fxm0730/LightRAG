@@ -1,0 +1,137 @@
+{
+  "publication_kind": "public_projection",
+  "original_filename": "schema_guided.json",
+  "original_sha256": "6b0f9343c837084d59c6242a4a62040dc158f9965d18ab946ef6f620b544dc98",
+  "raw_pages_included": false,
+  "raw_llm_prompts_or_responses_included": false,
+  "data": {
+    "source_id": "jilin_tongzhi_0018_p0061-chunk-000",
+    "file_path": "0018_p0061.txt",
+    "source_sha256": "6ec679b58653c02d59015fdb8c6167804ebe45ada50061720df581c7eeaae1b8",
+    "status": "PASS",
+    "C": {
+      "entities": [
+        {
+          "entity_name": "蒙阿圖",
+          "entity_type": "person",
+          "description": "奉派率官八员、兵三百人前往征讨瓦尔喀的大臣。"
+        },
+        {
+          "entity_name": "瓦爾喀",
+          "entity_type": "ethnicgroup",
+          "description": "被征讨的族群，其归附之众被编为民户，所产貂皮等物被携还。"
+        },
+        {
+          "entity_name": "葉赫",
+          "entity_type": "place",
+          "description": "六年十二月庚寅举行狩猎的地点。"
+        },
+        {
+          "entity_name": "貝勒",
+          "entity_type": "officialposition",
+          "description": "被谕令不得冒认猎人所射之兽、不得强夺猎人猎物、不得纵容厮卒盗取马绊韝屜等物的贵族。"
+        },
+        {
+          "entity_name": "吉思哈",
+          "entity_type": "person",
+          "description": "七年十一月奉命与武巴海率官兵征讨瓦尔喀部的大臣。"
+        },
+        {
+          "entity_name": "武巴海",
+          "entity_type": "person",
+          "description": "七年十一月奉命与吉思哈率官兵征讨瓦尔喀部的大臣。"
+        },
+        {
+          "entity_name": "瓦爾喀部",
+          "entity_type": "ethnicgroup",
+          "description": "七年十一月由吉思哈、武巴海率官兵征讨的部族。"
+        },
+        {
+          "entity_name": "甯古塔",
+          "entity_type": "place",
+          "description": "其人员被分为三份，二分留守、一分随征的处所之一。"
+        },
+        {
+          "entity_name": "拉發",
+          "entity_type": "place",
+          "description": "其人员被分为三份，二分留守、一分随征的处所之一。"
+        },
+        {
+          "entity_name": "烏扎拉部落",
+          "entity_type": "ethnicgroup",
+          "description": "被编户的部落，其编户人等参与随征。"
+        },
+        {
+          "entity_name": "吉林通志",
+          "entity_type": "document",
+          "description": "记载上述谕令与征讨事宜的文献，此处为卷一。"
+        }
+      ],
+      "relations": [
+        {
+          "src_id": "蒙阿圖",
+          "tgt_id": "瓦爾喀",
+          "keywords": "PARTICIPATES_IN",
+          "description": "蒙阿圖率官八员、兵三百人前往征讨瓦尔喀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉思哈",
+          "tgt_id": "瓦爾喀部",
+          "keywords": "PARTICIPATES_IN",
+          "description": "吉思哈奉命率官兵征讨瓦尔喀部。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "瓦爾喀部",
+          "keywords": "PARTICIPATES_IN",
+          "description": "武巴海奉命率官兵征讨瓦尔喀部。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉思哈",
+          "tgt_id": "武巴海",
+          "keywords": "AFFILIATED_WITH",
+          "description": "吉思哈与武巴海同受命率官兵征讨瓦尔喀部。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "貝勒",
+          "tgt_id": "葉赫",
+          "keywords": "LOCATED_IN",
+          "description": "谕诸贝勒之事发生于叶赫狩猎之时。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "甯古塔",
+          "tgt_id": "烏扎拉部落",
+          "keywords": "LOCATED_IN",
+          "description": "甯古塔、拉发二处人员与乌扎拉部落编户人等一同被分派留守与随征。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "拉發",
+          "tgt_id": "烏扎拉部落",
+          "keywords": "LOCATED_IN",
+          "description": "甯古塔、拉发二处人员与乌扎拉部落编户人等一同被分派留守与随征。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林通志",
+          "tgt_id": "蒙阿圖",
+          "keywords": "RECORDED_IN",
+          "description": "吉林通志卷一记载了蒙阿圖率兵征讨瓦尔喀及所颁谕令。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林通志",
+          "tgt_id": "吉思哈",
+          "keywords": "RECORDED_IN",
+          "description": "吉林通志卷一记载了命吉思哈、武巴海率官兵征讨瓦尔喀部之事。",
+          "weight": 1.0
+        }
+      ]
+    }
+  }
+}

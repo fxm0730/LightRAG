@@ -1,0 +1,509 @@
+{
+  "publication_kind": "public_projection",
+  "original_filename": "schema_guided.json",
+  "original_sha256": "960eab0607de80e285e8fe52d940ff2616a6782fbb3d34af364d18a2693ff56e",
+  "raw_pages_included": false,
+  "raw_llm_prompts_or_responses_included": false,
+  "data": {
+    "source_id": "jilin_tongzhi_0018_p0288-chunk-000",
+    "file_path": "0018_p0288.txt",
+    "source_sha256": "3c99e7310852557058fde2b256a2e2caa3068c4b292ad1b117739ba310cf9071",
+    "status": "PASS",
+    "C": {
+      "entities": [
+        {
+          "entity_name": "武巴海",
+          "entity_type": "person",
+          "description": "两黄旗主帅，率兵二百九十七名由额赫库揄、额勒约索二处进兵，其军律内增一款。"
+        },
+        {
+          "entity_name": "昂金",
+          "entity_type": "person",
+          "description": "武巴海所率两黄旗一路的副将之一。"
+        },
+        {
+          "entity_name": "謨默里",
+          "entity_type": "person",
+          "description": "武巴海所率两黄旗一路的副将之一。"
+        },
+        {
+          "entity_name": "叟塞",
+          "entity_type": "person",
+          "description": "武巴海所率两黄旗一路的副将之一。"
+        },
+        {
+          "entity_name": "鄂屯",
+          "entity_type": "person",
+          "description": "武巴海所率两黄旗一路的副将之一。"
+        },
+        {
+          "entity_name": "伊里布",
+          "entity_type": "person",
+          "description": "武巴海所率两黄旗一路的副将之一。"
+        },
+        {
+          "entity_name": "蒙格",
+          "entity_type": "person",
+          "description": "武巴海所率两黄旗一路的副将之一。"
+        },
+        {
+          "entity_name": "多濟里",
+          "entity_type": "person",
+          "description": "两红旗主帅，率兵三百零五名由雅兰、锡琳、瑚叶三处进兵。"
+        },
+        {
+          "entity_name": "方金",
+          "entity_type": "person",
+          "description": "多济里所率两红旗一路的副将之一。"
+        },
+        {
+          "entity_name": "布爾薩海",
+          "entity_type": "person",
+          "description": "多济里所率两红旗一路的副将之一。"
+        },
+        {
+          "entity_name": "雅爾堪",
+          "entity_type": "person",
+          "description": "多济里所率两红旗一路的副将之一。"
+        },
+        {
+          "entity_name": "聶努克",
+          "entity_type": "person",
+          "description": "多济里所率两红旗一路的副将之一。"
+        },
+        {
+          "entity_name": "瑚什",
+          "entity_type": "person",
+          "description": "多济里所率两红旗一路的副将之一。"
+        },
+        {
+          "entity_name": "扎福尼",
+          "entity_type": "person",
+          "description": "两蓝旗主帅，率兵二百九十八名由阿库里、尼满二处进兵。"
+        },
+        {
+          "entity_name": "特穆祿",
+          "entity_type": "person",
+          "description": "扎福尼所率两蓝旗一路的副将之一。"
+        },
+        {
+          "entity_name": "諾穆齊",
+          "entity_type": "person",
+          "description": "扎福尼所率两蓝旗一路的副将之一。"
+        },
+        {
+          "entity_name": "多蘭",
+          "entity_type": "person",
+          "description": "扎福尼所率两蓝旗一路的副将之一。"
+        },
+        {
+          "entity_name": "托密善",
+          "entity_type": "person",
+          "description": "扎福尼所率两蓝旗一路的副将之一。"
+        },
+        {
+          "entity_name": "塞格",
+          "entity_type": "person",
+          "description": "扎福尼所率两蓝旗一路的副将之一。"
+        },
+        {
+          "entity_name": "武什塔",
+          "entity_type": "person",
+          "description": "两白旗主帅，率兵三百三十七名由诺啰、阿万二处进兵，其军律内增一款，并于十年三月奏报俘获数目。"
+        },
+        {
+          "entity_name": "瑭糾",
+          "entity_type": "person",
+          "description": "武什塔所率两白旗一路的副将之一。"
+        },
+        {
+          "entity_name": "和勒多",
+          "entity_type": "person",
+          "description": "武什塔所率两白旗一路的副将之一。"
+        },
+        {
+          "entity_name": "拜斯哈爾",
+          "entity_type": "person",
+          "description": "武什塔所率两白旗一路的副将之一。"
+        },
+        {
+          "entity_name": "瑚新泰",
+          "entity_type": "person",
+          "description": "武什塔所率两白旗一路的副将之一。"
+        },
+        {
+          "entity_name": "滿岱",
+          "entity_type": "person",
+          "description": "武什塔所率两白旗一路的副将之一。"
+        },
+        {
+          "entity_name": "宜爾海",
+          "entity_type": "person",
+          "description": "武什塔所率两白旗一路的副将之一。"
+        },
+        {
+          "entity_name": "巴海",
+          "entity_type": "person",
+          "description": "文中被称为征服者。"
+        },
+        {
+          "entity_name": "塞亨布克沙",
+          "entity_type": "person",
+          "description": "与招伊兄弟等现居宁古塔者，被巴海征服。"
+        },
+        {
+          "entity_name": "招伊兄弟",
+          "entity_type": "person",
+          "description": "与塞亨布克沙等现居宁古塔者，被巴海征服。"
+        },
+        {
+          "entity_name": "烏扎拉部",
+          "entity_type": "ethnicgroup",
+          "description": "武巴海、武什塔军律内增一款所涉及的部族。"
+        },
+        {
+          "entity_name": "甯古塔",
+          "entity_type": "place",
+          "description": "招伊兄弟、塞亨布克沙等现居之地。"
+        },
+        {
+          "entity_name": "吉林通志",
+          "entity_type": "document",
+          "description": "记载此次分八旗四路进兵及俘获数目的文献，卷七。"
+        },
+        {
+          "entity_name": "開國方略",
+          "entity_type": "document",
+          "description": "记载十年三月武什塔等奏言俘获数目的文献。"
+        },
+        {
+          "entity_name": "額赫庫揄",
+          "entity_type": "place",
+          "description": "两黄旗一路进兵所经之处。"
+        },
+        {
+          "entity_name": "額勒約索",
+          "entity_type": "place",
+          "description": "两黄旗一路进兵所经之处。"
+        },
+        {
+          "entity_name": "雅蘭",
+          "entity_type": "place",
+          "description": "两红旗一路进兵所经之处。"
+        },
+        {
+          "entity_name": "錫琳",
+          "entity_type": "place",
+          "description": "两红旗一路进兵所经之处。"
+        },
+        {
+          "entity_name": "瑚葉",
+          "entity_type": "place",
+          "description": "两红旗一路进兵所经之处。"
+        },
+        {
+          "entity_name": "阿庫里",
+          "entity_type": "place",
+          "description": "两蓝旗一路进兵所经之处。"
+        },
+        {
+          "entity_name": "尼滿",
+          "entity_type": "place",
+          "description": "两蓝旗一路进兵所经之处。"
+        },
+        {
+          "entity_name": "諾囉",
+          "entity_type": "place",
+          "description": "两白旗一路进兵所经之处。"
+        },
+        {
+          "entity_name": "阿萬",
+          "entity_type": "place",
+          "description": "两白旗一路进兵所经之处。"
+        }
+      ],
+      "relations": [
+        {
+          "src_id": "武巴海",
+          "tgt_id": "昂金",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "武巴海为两黄旗一路主帅，昂金为其副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "謨默里",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "武巴海为两黄旗一路主帅，謨默里为其副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "叟塞",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "武巴海为两黄旗一路主帅，叟塞为其副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "鄂屯",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "武巴海为两黄旗一路主帅，鄂屯为其副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "伊里布",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "武巴海为两黄旗一路主帅，伊里布为其副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "蒙格",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "武巴海为两黄旗一路主帅，蒙格为其副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "多濟里",
+          "tgt_id": "方金",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "多济里为两红旗一路主帅，方金为其副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "多濟里",
+          "tgt_id": "布爾薩海",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "多济里为两红旗一路主帅，布尔萨海为其副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "多濟里",
+          "tgt_id": "雅爾堪",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "多济里为两红旗一路主帅，雅尔堪为其副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "多濟里",
+          "tgt_id": "聶努克",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "多济里为两红旗一路主帅，聶努克为其副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "多濟里",
+          "tgt_id": "瑚什",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "多济里为两红旗一路主帅，瑚什为其副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "扎福尼",
+          "tgt_id": "特穆祿",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "扎福尼为两蓝旗一路主帅，特穆祿为其副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "扎福尼",
+          "tgt_id": "諾穆齊",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "扎福尼为两蓝旗一路主帅，諾穆齊为其副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "扎福尼",
+          "tgt_id": "多蘭",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "扎福尼为两蓝旗一路主帅，多蘭为其副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "扎福尼",
+          "tgt_id": "托密善",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "扎福尼为两蓝旗一路主帅，托密善为其副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "扎福尼",
+          "tgt_id": "塞格",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "扎福尼为两蓝旗一路主帅，塞格为其副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武什塔",
+          "tgt_id": "瑭糾",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "武什塔为两白旗一路主帅，瑭糾为其副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武什塔",
+          "tgt_id": "和勒多",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "武什塔为两白旗一路主帅，和勒多为其副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武什塔",
+          "tgt_id": "拜斯哈爾",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "武什塔为两白旗一路主帅，拜斯哈尔为其副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武什塔",
+          "tgt_id": "瑚新泰",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "武什塔为两白旗一路主帅，瑚新泰为其副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武什塔",
+          "tgt_id": "滿岱",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "武什塔为两白旗一路主帅，滿岱为其副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武什塔",
+          "tgt_id": "宜爾海",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "武什塔为两白旗一路主帅，宜尔海为其副将。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "額赫庫揄",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "武巴海率兵由额赫库揄进兵。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "額勒約索",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "武巴海率兵由额勒约索进兵。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "多濟里",
+          "tgt_id": "雅蘭",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "多济里率兵由雅兰进兵。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "多濟里",
+          "tgt_id": "錫琳",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "多济里率兵由锡琳进兵。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "多濟里",
+          "tgt_id": "瑚葉",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "多济里率兵由瑚叶进兵。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "扎福尼",
+          "tgt_id": "阿庫里",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "扎福尼率兵由阿库里进兵。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "扎福尼",
+          "tgt_id": "尼滿",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "扎福尼率兵由尼满进兵。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武什塔",
+          "tgt_id": "諾囉",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "武什塔率兵由诺啰进兵。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武什塔",
+          "tgt_id": "阿萬",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "武什塔率兵由阿万进兵。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "烏扎拉部",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "武巴海军律内增一款涉及乌扎拉部。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武什塔",
+          "tgt_id": "烏扎拉部",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "武什塔军律内增一款涉及乌扎拉部。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "巴海",
+          "tgt_id": "塞亨布克沙",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "巴海征服塞亨布克沙等人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "巴海",
+          "tgt_id": "招伊兄弟",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "巴海征服招伊兄弟等人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "塞亨布克沙",
+          "tgt_id": "甯古塔",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "塞亨布克沙现居宁古塔。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "招伊兄弟",
+          "tgt_id": "甯古塔",
+          "keywords": "UNMAPPED_RELATION",
+          "description": "招伊兄弟现居宁古塔。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "吉林通志",
+          "keywords": "RECORDED_IN",
+          "description": "武巴海分路进兵之事记载于吉林通志卷七。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武什塔",
+          "tgt_id": "吉林通志",
+          "keywords": "RECORDED_IN",
+          "description": "武什塔分路进兵之事记载于吉林通志卷七。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武什塔",
+          "tgt_id": "開國方略",
+          "keywords": "RECORDED_IN",
+          "description": "武什塔等十年三月奏言俘获数目记载于开国方略。",
+          "weight": 1.0
+        }
+      ]
+    }
+  }
+}

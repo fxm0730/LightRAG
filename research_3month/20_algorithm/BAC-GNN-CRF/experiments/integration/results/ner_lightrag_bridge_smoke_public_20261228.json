@@ -1,0 +1,40 @@
+{
+  "publication_kind": "public_projection",
+  "original_filename": "ner_lightrag_bridge_20261228_111321_255398.json",
+  "original_sha256": "eb007846f5b6d877857a26cd2be0604b75bbf558d092bef1ac7df8504e5d5247",
+  "raw_pages_included": false,
+  "raw_llm_prompts_or_responses_included": false,
+  "data": {
+    "schema_version": "NER_LIGHTRAG_BRIDGE_V1",
+    "validation": "BRIDGE_SMOKE_PASS",
+    "source_kind": "synthetic_smoke_test",
+    "source_sha256": "0b5ef6e7147fae6ad0ffedd78396a879fd9791a63ed3c8ef9d8e1142610eef54",
+    "candidates": [
+      {
+        "candidate_id": "NER-001",
+        "entity_name": "奉天",
+        "ner_type": "LOC",
+        "start": 0,
+        "end": 2,
+        "evidence": "奉天",
+        "model": "NER-04",
+        "confidence": null,
+        "status": "UNVERIFIED_CANDIDATE"
+      },
+      {
+        "candidate_id": "NER-002",
+        "entity_name": "吉",
+        "ner_type": "LOC",
+        "start": 5,
+        "end": 6,
+        "evidence": "吉",
+        "model": "NER-04",
+        "confidence": null,
+        "status": "UNVERIFIED_CANDIDATE"
+      }
+    ],
+    "relation_status": "PENDING_EXTRACTION",
+    "schema_mapping_status": "PENDING",
+    "approved_for_graph_insert": false
+  }
+}

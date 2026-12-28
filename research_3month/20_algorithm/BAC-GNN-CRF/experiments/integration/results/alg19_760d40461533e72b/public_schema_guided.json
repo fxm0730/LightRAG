@@ -1,0 +1,207 @@
+{
+  "publication_kind": "public_projection",
+  "original_filename": "schema_guided.json",
+  "original_sha256": "9f5d0bf0c8e36a3ea383bdaf7fe5654866c90e50f491f6a02b64176bf25362e0",
+  "raw_pages_included": false,
+  "raw_llm_prompts_or_responses_included": false,
+  "data": {
+    "source_id": "jilin_tongzhi_0018_p0069-chunk-000",
+    "file_path": "0018_p0069.txt",
+    "source_sha256": "24b2b08e4915574fb2dd279841cc7a725dcfa342fbd686f4b0ac96be8bb4f617",
+    "status": "PASS",
+    "C": {
+      "entities": [
+        {
+          "entity_name": "松花江",
+          "entity_type": "place",
+          "description": "文中所述河流，与黑龍江交汇，是運船運米及兵食輸送的水路通道。"
+        },
+        {
+          "entity_name": "烏拉",
+          "entity_type": "place",
+          "description": "文中所述地点，設有副都統，並計劃在此造大船五十艘，甯古塔兵與烏拉錫特庫所屬獵戶參與輸輓。"
+        },
+        {
+          "entity_name": "薩布素",
+          "entity_type": "person",
+          "description": "曾上奏明年六月前兵食安排，並被要求於明春冰解後量發官兵船艘前來進取。"
+        },
+        {
+          "entity_name": "黑龍江",
+          "entity_type": "place",
+          "description": "文中所述河流，與松花江交匯，交匯處為運米迎取之地。"
+        },
+        {
+          "entity_name": "盛京",
+          "entity_type": "place",
+          "description": "文中所述地点，所發米可計口運往烏拉，並設有副都統佟寶。"
+        },
+        {
+          "entity_name": "甯古塔",
+          "entity_type": "place",
+          "description": "文中所述地点，設有將軍殷圖，其兵貧乏，出征者半。"
+        },
+        {
+          "entity_name": "吉林",
+          "entity_type": "place",
+          "description": "文中所述地点，位於黑龍、松花兩江交匯處順流而往之處。"
+        },
+        {
+          "entity_name": "殷圖",
+          "entity_type": "person",
+          "description": "被任命為甯古塔將軍，受上諭囑咐敷布教化、愛養兵丁、操練武備。"
+        },
+        {
+          "entity_name": "巴海",
+          "entity_type": "person",
+          "description": "文中被指為暴戾貪污、不恤士卒，遂至失所。"
+        },
+        {
+          "entity_name": "佟寶",
+          "entity_type": "person",
+          "description": "盛京副都統，被評為堪用之人，在烏拉將及一載，熟悉地方情形。"
+        },
+        {
+          "entity_name": "甯古塔將軍",
+          "entity_type": "officialposition",
+          "description": "殷圖所任之職，上諭中提及南方各省人不願往甯古塔任此職。"
+        },
+        {
+          "entity_name": "副都統",
+          "entity_type": "officialposition",
+          "description": "烏拉與盛京所設職官，佟寶任盛京副都統。"
+        },
+        {
+          "entity_name": "烏拉錫特庫",
+          "entity_type": "socialgroup",
+          "description": "所屬八家獵戶被令停獵一年以輸輓。"
+        },
+        {
+          "entity_name": "新滿洲",
+          "entity_type": "ethnicgroup",
+          "description": "文中所述求主來歸之人群，理應撫綏慰勞、施以教化。"
+        },
+        {
+          "entity_name": "羅刹",
+          "entity_type": "ethnicgroup",
+          "description": "文中所述我兵逼近之對象，須時加操練以修武備。"
+        },
+        {
+          "entity_name": "蒙古",
+          "entity_type": "ethnicgroup",
+          "description": "薩布素等所留蒙古錫伯米之來源族群。"
+        },
+        {
+          "entity_name": "錫伯",
+          "entity_type": "ethnicgroup",
+          "description": "薩布素等所留蒙古錫伯米之來源族群。"
+        },
+        {
+          "entity_name": "吉林通志",
+          "entity_type": "document",
+          "description": "文中出現之文獻題名，標註為卷一。"
+        }
+      ],
+      "relations": [
+        {
+          "src_id": "松花江",
+          "tgt_id": "黑龍江",
+          "keywords": "LOCATED_IN",
+          "description": "松花江與黑龍江交匯，交匯處為運米迎取之地。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "薩布素",
+          "tgt_id": "烏拉",
+          "keywords": "LOCATED_IN",
+          "description": "薩布素等所留米糧及駐兵之所與烏拉相關，並計劃於烏拉造大船。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "盛京",
+          "tgt_id": "烏拉",
+          "keywords": "LOCATED_IN",
+          "description": "盛京所發米計口運往烏拉。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林",
+          "tgt_id": "松花江",
+          "keywords": "LOCATED_IN",
+          "description": "自吉林順流而往黑龍、松花兩江交匯處。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "殷圖",
+          "tgt_id": "甯古塔將軍",
+          "keywords": "HOLDS_OFFICE",
+          "description": "殷圖被簡任為甯古塔將軍。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "佟寶",
+          "tgt_id": "副都統",
+          "keywords": "HOLDS_OFFICE",
+          "description": "佟寶任盛京副都統。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "佟寶",
+          "tgt_id": "盛京",
+          "keywords": "LOCATED_IN",
+          "description": "佟寶為盛京副都統，在烏拉將及一載。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "殷圖",
+          "tgt_id": "甯古塔",
+          "keywords": "LOCATED_IN",
+          "description": "殷圖任甯古塔將軍，甯古塔兵貧乏。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "烏拉錫特庫",
+          "tgt_id": "烏拉",
+          "keywords": "LOCATED_IN",
+          "description": "烏拉錫特庫所屬八家獵戶停獵一年以輸輓。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "新滿洲",
+          "tgt_id": "殷圖",
+          "keywords": "AFFILIATED_WITH",
+          "description": "新滿洲求主來歸，殷圖受命撫綏慰勞、施以教化。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "羅刹",
+          "tgt_id": "甯古塔",
+          "keywords": "LOCATED_IN",
+          "description": "我兵逼近羅刹，須時加操練以修武備。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "蒙古",
+          "tgt_id": "薩布素",
+          "keywords": "AFFILIATED_WITH",
+          "description": "薩布素等所留蒙古錫伯米。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "錫伯",
+          "tgt_id": "薩布素",
+          "keywords": "AFFILIATED_WITH",
+          "description": "薩布素等所留蒙古錫伯米。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林通志",
+          "tgt_id": "吉林",
+          "keywords": "HAS_SOURCE_REGION",
+          "description": "吉林通志題名所示來源地域為吉林。",
+          "weight": 1.0
+        }
+      ]
+    }
+  }
+}

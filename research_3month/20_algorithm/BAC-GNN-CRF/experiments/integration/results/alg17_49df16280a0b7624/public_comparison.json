@@ -1,0 +1,237 @@
+{
+  "publication_kind": "public_projection",
+  "original_filename": "comparison.json",
+  "original_sha256": "f83f39d145a0f110bb1e098aff88145a3a3cdd5e05c0f73854472ba88689dedf",
+  "raw_pages_included": false,
+  "raw_llm_prompts_or_responses_included": false,
+  "data": {
+    "source_id": "jilin_tongzhi_0018_p0061-chunk-000",
+    "file_path": "0018_p0061.txt",
+    "source_sha256": "6ec679b58653c02d59015fdb8c6167804ebe45ada50061720df581c7eeaae1b8",
+    "status": "BOTH_NATIVE_ARMS_PASS",
+    "A": {
+      "entities": [
+        {
+          "entity_name": "蒙阿圖",
+          "entity_type": "person",
+          "description": "大臣，奉命率官八员、兵三百人往征瓦尔喀。"
+        },
+        {
+          "entity_name": "瓦爾喀",
+          "entity_type": "location",
+          "description": "被征讨的部落地区，其归附之众被编为民户，所产貂皮等物被携还。"
+        },
+        {
+          "entity_name": "葉赫",
+          "entity_type": "location",
+          "description": "六年十二月庚寅进行狩猎的地点。"
+        },
+        {
+          "entity_name": "吉林通志",
+          "entity_type": "content",
+          "description": "记载相关史事的志书，此处为卷一。"
+        },
+        {
+          "entity_name": "吉思哈",
+          "entity_type": "person",
+          "description": "大臣，奉命与武巴海率官兵征瓦尔喀部。"
+        },
+        {
+          "entity_name": "武巴海",
+          "entity_type": "person",
+          "description": "大臣，奉命与吉思哈率官兵征瓦尔喀部。"
+        },
+        {
+          "entity_name": "瓦爾喀部",
+          "entity_type": "organization",
+          "description": "被吉思哈、武巴海率官兵征讨的部落。"
+        },
+        {
+          "entity_name": "甯古塔",
+          "entity_type": "location",
+          "description": "与拉发二处人可编为三队，二分留守、一分随征。"
+        },
+        {
+          "entity_name": "拉發",
+          "entity_type": "location",
+          "description": "与甯古塔二处人可编为三队，二分留守、一分随征。"
+        },
+        {
+          "entity_name": "烏扎拉部落",
+          "entity_type": "organization",
+          "description": "其编户人等随征。"
+        }
+      ],
+      "relations": [
+        {
+          "src_id": "蒙阿圖",
+          "tgt_id": "瓦爾喀",
+          "keywords": "率兵征讨",
+          "description": "蒙阿圖率官八员、兵三百人往征瓦尔喀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉思哈",
+          "tgt_id": "瓦爾喀部",
+          "keywords": "率兵征讨",
+          "description": "吉思哈奉命率官兵征瓦尔喀部。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "瓦爾喀部",
+          "keywords": "率兵征讨",
+          "description": "武巴海奉命率官兵征瓦尔喀部。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉思哈",
+          "tgt_id": "武巴海",
+          "keywords": "共同领兵",
+          "description": "吉思哈与武巴海共同奉命率官兵征瓦尔喀部。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林通志",
+          "tgt_id": "葉赫",
+          "keywords": "记载",
+          "description": "吉林通志卷一记载了在叶赫狩猎等史事。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "甯古塔",
+          "tgt_id": "拉發",
+          "keywords": "同处编队",
+          "description": "甯古塔与拉发二处人可编为三队，二分留守、一分随征。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "烏扎拉部落",
+          "tgt_id": "甯古塔",
+          "keywords": "随征",
+          "description": "乌扎拉部落编户人等随甯古塔、拉发所编队伍出征。",
+          "weight": 1.0
+        }
+      ]
+    },
+    "B": {
+      "entities": [
+        {
+          "entity_name": "蒙阿圖",
+          "entity_type": "person",
+          "description": "奉命率領官員八員、兵三百人前往征討瓦爾喀的大臣。"
+        },
+        {
+          "entity_name": "瓦爾喀",
+          "entity_type": "organization",
+          "description": "被征討的部族，其歸附之眾被編為民戶，並被要求攜還所產貂皮及一切諸物。"
+        },
+        {
+          "entity_name": "葉赫",
+          "entity_type": "location",
+          "description": "六年十二月庚寅舉行狩獵的地點。"
+        },
+        {
+          "entity_name": "吉林通志",
+          "entity_type": "content",
+          "description": "記載上述征討與諭令內容的志書，標明為卷一。"
+        },
+        {
+          "entity_name": "吉思哈",
+          "entity_type": "person",
+          "description": "七年十一月奉命與武巴海率官兵征討瓦爾喀部的大臣。"
+        },
+        {
+          "entity_name": "武巴海",
+          "entity_type": "person",
+          "description": "七年十一月奉命與吉思哈率官兵征討瓦爾喀部的大臣。"
+        },
+        {
+          "entity_name": "瓦爾喀部",
+          "entity_type": "organization",
+          "description": "七年十一月由吉思哈、武巴海率官兵征討的部族。"
+        },
+        {
+          "entity_name": "甯古塔",
+          "entity_type": "location",
+          "description": "被提及可與拉發二處人分為三、以二分留守一分隨征的地方。"
+        },
+        {
+          "entity_name": "拉發",
+          "entity_type": "location",
+          "description": "被提及可與甯古塔二處人分為三、以二分留守一分隨征的地方。"
+        },
+        {
+          "entity_name": "烏扎拉部落",
+          "entity_type": "organization",
+          "description": "被提及編戶人等隨征的部落。"
+        }
+      ],
+      "relations": [
+        {
+          "src_id": "蒙阿圖",
+          "tgt_id": "瓦爾喀",
+          "keywords": "率兵征討",
+          "description": "蒙阿圖率官八員、兵三百人前往征討瓦爾喀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉思哈",
+          "tgt_id": "瓦爾喀部",
+          "keywords": "率兵征討",
+          "description": "吉思哈奉命率官兵征討瓦爾喀部。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "瓦爾喀部",
+          "keywords": "率兵征討",
+          "description": "武巴海奉命率官兵征討瓦爾喀部。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉思哈",
+          "tgt_id": "武巴海",
+          "keywords": "共同領兵",
+          "description": "吉思哈與武巴海同受命率官兵征討瓦爾喀部。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林通志",
+          "tgt_id": "蒙阿圖",
+          "keywords": "記載",
+          "description": "吉林通志卷一記載了蒙阿圖率兵征討瓦爾喀及相關諭令。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林通志",
+          "tgt_id": "吉思哈",
+          "keywords": "記載",
+          "description": "吉林通志卷一記載了吉思哈奉命征討瓦爾喀部及相關諭令。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林通志",
+          "tgt_id": "葉赫",
+          "keywords": "記載",
+          "description": "吉林通志卷一記載了六年十二月庚寅獵於葉赫之事。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "甯古塔",
+          "tgt_id": "拉發",
+          "keywords": "並列分兵",
+          "description": "甯古塔與拉發二處人可分為三，以二分留守、一分隨征。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "甯古塔",
+          "tgt_id": "烏扎拉部落",
+          "keywords": "隨征",
+          "description": "甯古塔、拉發二處人中一分隨征烏扎拉部落編戶人等。",
+          "weight": 1.0
+        }
+      ]
+    }
+  }
+}

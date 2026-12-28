@@ -1,0 +1,181 @@
+{
+  "publication_kind": "public_projection",
+  "original_filename": "schema_guided.json",
+  "original_sha256": "9473113d7ed3644ece790b9d12a8209c68cc2d4919c4cfc3f254e0a5f64fb1c4",
+  "raw_pages_included": false,
+  "raw_llm_prompts_or_responses_included": false,
+  "data": {
+    "source_id": "jilin_tongzhi_0018_p0066-chunk-000",
+    "file_path": "0018_p0066.txt",
+    "source_sha256": "5900691c6a02f67a7d32e0343f828df29b16069899170d88c71839b350265945",
+    "status": "PASS",
+    "C": {
+      "entities": [
+        {
+          "entity_name": "甯古塔",
+          "entity_type": "place",
+          "description": "清代东北流放人犯的安置地点之一，文中与乌喇并称，为流徙人犯所处苦寒之地。"
+        },
+        {
+          "entity_name": "烏喇",
+          "entity_type": "place",
+          "description": "清代东北流放人犯的安置地点，文中称人犯在此既无房屋栖身又无资力耕种，且困于差徭。"
+        },
+        {
+          "entity_name": "遼陽",
+          "entity_type": "place",
+          "description": "文中建议将流徙人犯改发安置的地点，称其地尚有田土可以资生、室庐可以安处。"
+        },
+        {
+          "entity_name": "吉林",
+          "entity_type": "place",
+          "description": "皇帝巡幸并询访民隐的地方，文中提及兵丁役重差繁、劳苦至极。"
+        },
+        {
+          "entity_name": "京師",
+          "entity_type": "place",
+          "description": "皇帝返回之处，文中称皇帝自京师复为思绎差徭之事。"
+        },
+        {
+          "entity_name": "甯古塔將軍",
+          "entity_type": "officialposition",
+          "description": "清代驻守甯古塔的将军职官，文中皇帝谕令甯古塔将军巴海等人革除无益差徭。"
+        },
+        {
+          "entity_name": "副都統",
+          "entity_type": "officialposition",
+          "description": "清代八旗职官，文中与甯古塔将军一同受谕，萨布素、瓦礼祜任此职。"
+        },
+        {
+          "entity_name": "巴海",
+          "entity_type": "person",
+          "description": "任甯古塔将军，与副都统萨布素、瓦礼祜一同受皇帝谕令。"
+        },
+        {
+          "entity_name": "薩布素",
+          "entity_type": "person",
+          "description": "任副都统，与甯古塔将军巴海、副都统瓦礼祜一同受皇帝谕令。"
+        },
+        {
+          "entity_name": "瓦禮祜",
+          "entity_type": "person",
+          "description": "任副都统，与甯古塔将军巴海、副都统萨布素一同受皇帝谕令。"
+        },
+        {
+          "entity_name": "大學士",
+          "entity_type": "officialposition",
+          "description": "清代中枢职官，文中皇帝谕大学士等流徙甯古塔乌喇人犯之苦。"
+        },
+        {
+          "entity_name": "流徙甯古塔烏喇人犯",
+          "entity_type": "socialgroup",
+          "description": "被流放至甯古塔、乌喇的罪犯群体，文中称其无房屋栖身、无资力耕种、困于差徭，且南人脆弱难耐苦寒。"
+        },
+        {
+          "entity_name": "兵丁",
+          "entity_type": "socialgroup",
+          "description": "吉林地方驻防士兵群体，文中称其役重差繁、劳苦至极。"
+        },
+        {
+          "entity_name": "差徭",
+          "entity_type": "institutionalsystem",
+          "description": "官府征派的差役劳役制度，文中称流徙人犯与兵丁均受其困，皇帝谕令革除各种无益差徭。"
+        },
+        {
+          "entity_name": "緝獲盜探人官兵",
+          "entity_type": "socialgroup",
+          "description": "缉捕盗探的官兵群体，文中议定其缉获盗探者按所获多寡议叙，并议处分妄行拘执者。"
+        },
+        {
+          "entity_name": "議敘",
+          "entity_type": "institutionalsystem",
+          "description": "清代对有功官兵议定奖叙的制度，文中用于缉获盗探人官兵按所获多寡议叙。"
+        },
+        {
+          "entity_name": "吉林通志",
+          "entity_type": "document",
+          "description": "记载上述谕旨内容的方志文献，文中标注卷八。"
+        }
+      ],
+      "relations": [
+        {
+          "src_id": "巴海",
+          "tgt_id": "甯古塔將軍",
+          "keywords": "HOLDS_OFFICE",
+          "description": "巴海担任甯古塔将军一职。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "薩布素",
+          "tgt_id": "副都統",
+          "keywords": "HOLDS_OFFICE",
+          "description": "萨布素担任副都统一职。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "瓦禮祜",
+          "tgt_id": "副都統",
+          "keywords": "HOLDS_OFFICE",
+          "description": "瓦礼祜担任副都统一职。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "流徙甯古塔烏喇人犯",
+          "tgt_id": "甯古塔",
+          "keywords": "DISTRIBUTED_IN",
+          "description": "流徙人犯被安置于甯古塔。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "流徙甯古塔烏喇人犯",
+          "tgt_id": "烏喇",
+          "keywords": "DISTRIBUTED_IN",
+          "description": "流徙人犯被安置于乌喇。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "流徙甯古塔烏喇人犯",
+          "tgt_id": "遼陽",
+          "keywords": "DISTRIBUTED_IN",
+          "description": "文中建议将流徙人犯改发辽阳诸处安置。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "流徙甯古塔烏喇人犯",
+          "tgt_id": "差徭",
+          "keywords": "FOLLOWS_INSTITUTION",
+          "description": "流徙人犯困于差徭，受差役劳役之苦。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "兵丁",
+          "tgt_id": "差徭",
+          "keywords": "FOLLOWS_INSTITUTION",
+          "description": "兵丁役重差繁，受差徭之苦。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "兵丁",
+          "tgt_id": "吉林",
+          "keywords": "LOCATED_IN",
+          "description": "皇帝巡幸吉林地方时询访兵丁役重差繁之情。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "緝獲盜探人官兵",
+          "tgt_id": "議敘",
+          "keywords": "FOLLOWS_INSTITUTION",
+          "description": "缉获盗探人官兵按所获多寡议叙。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林通志",
+          "tgt_id": "流徙甯古塔烏喇人犯",
+          "keywords": "RECORDED_IN",
+          "description": "吉林通志记载了流徙甯古塔乌喇人犯之苦的谕旨内容。",
+          "weight": 1.0
+        }
+      ]
+    }
+  }
+}

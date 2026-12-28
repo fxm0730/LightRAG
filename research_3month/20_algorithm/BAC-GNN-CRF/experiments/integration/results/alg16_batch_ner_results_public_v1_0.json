@@ -1,0 +1,2482 @@
+{
+  "publication_kind": "public_projection",
+  "original_filename": "alg16_batch_ner_results_v1_0.json",
+  "original_sha256": "adab0b706f02a78f25c1bd1ad0ca53dc0d04e4f185d2d23b8cb8a2287a3acf06",
+  "raw_pages_included": false,
+  "raw_llm_prompts_or_responses_included": false,
+  "data": {
+    "status": "BATCH_NER_PASS",
+    "page_results": [
+      {
+        "source_id": "jilin_tongzhi_0018_p0040-chunk-000",
+        "file_path": "0018_p0040.txt",
+        "source_kind": "jilin_tongzhi_pilot_page",
+        "source_sha256": "872e9152870eec89ac4d209d2b67d7d60ba764308f8c006b3fe44bcc1e1b4f20",
+        "offset_convention": "0-based,end-exclusive",
+        "approved_for_graph_insert": false,
+        "candidates": [
+          {
+            "candidate_id": "P01-NER-001",
+            "entity_name": "吉林",
+            "ner_type": "ORG",
+            "start": 94,
+            "end": 96,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P01-NER-002",
+            "entity_name": "吉林",
+            "ner_type": "ORG",
+            "start": 166,
+            "end": 168,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P01-NER-003",
+            "entity_name": "盛京",
+            "ner_type": "LOC",
+            "start": 175,
+            "end": 177,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P01-NER-004",
+            "entity_name": "奉天",
+            "ner_type": "LOC",
+            "start": 178,
+            "end": 180,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P01-NER-005",
+            "entity_name": "伊通州",
+            "ner_type": "LOC",
+            "start": 189,
+            "end": 192,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P01-NER-006",
+            "entity_name": "敦化",
+            "ner_type": "LOC",
+            "start": 192,
+            "end": 194,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P01-NER-007",
+            "entity_name": "長春府",
+            "ner_type": "LOC",
+            "start": 203,
+            "end": 206,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P01-NER-008",
+            "entity_name": "農安",
+            "ner_type": "LOC",
+            "start": 209,
+            "end": 211,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P01-NER-009",
+            "entity_name": "長春",
+            "ner_type": "LOC",
+            "start": 240,
+            "end": 242,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P01-NER-010",
+            "entity_name": "伯都",
+            "ner_type": "PER",
+            "start": 279,
+            "end": 281,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P01-NER-011",
+            "entity_name": "通考",
+            "ner_type": "BOO",
+            "start": 375,
+            "end": 377,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P01-NER-012",
+            "entity_name": "奉天",
+            "ner_type": "LOC",
+            "start": 377,
+            "end": 379,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P01-NER-013",
+            "entity_name": "錦州",
+            "ner_type": "LOC",
+            "start": 379,
+            "end": 381,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P01-NER-014",
+            "entity_name": "副都",
+            "ner_type": "JOB",
+            "start": 436,
+            "end": 438,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          }
+        ]
+      },
+      {
+        "source_id": "jilin_tongzhi_0018_p0061-chunk-000",
+        "file_path": "0018_p0061.txt",
+        "source_kind": "jilin_tongzhi_pilot_page",
+        "source_sha256": "6ec679b58653c02d59015fdb8c6167804ebe45ada50061720df581c7eeaae1b8",
+        "offset_convention": "0-based,end-exclusive",
+        "approved_for_graph_insert": false,
+        "candidates": [
+          {
+            "candidate_id": "P02-NER-001",
+            "entity_name": "蒙阿圖",
+            "ner_type": "PER",
+            "start": 74,
+            "end": 77,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P02-NER-002",
+            "entity_name": "瓦爾喀",
+            "ner_type": "ORG",
+            "start": 87,
+            "end": 90,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P02-NER-005",
+            "entity_name": "大臣",
+            "ner_type": "JOB",
+            "start": 251,
+            "end": 253,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P02-NER-006",
+            "entity_name": "吉思哈",
+            "ner_type": "PER",
+            "start": 253,
+            "end": 256,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P02-NER-007",
+            "entity_name": "武巴海",
+            "ner_type": "PER",
+            "start": 256,
+            "end": 259,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P02-NER-008",
+            "entity_name": "瓦爾",
+            "ner_type": "ORG",
+            "start": 263,
+            "end": 265,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P02-NER-009",
+            "entity_name": "烏",
+            "ner_type": "ORG",
+            "start": 444,
+            "end": 445,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          }
+        ]
+      },
+      {
+        "source_id": "jilin_tongzhi_0018_p0066-chunk-000",
+        "file_path": "0018_p0066.txt",
+        "source_kind": "jilin_tongzhi_pilot_page",
+        "source_sha256": "5900691c6a02f67a7d32e0343f828df29b16069899170d88c71839b350265945",
+        "offset_convention": "0-based,end-exclusive",
+        "approved_for_graph_insert": false,
+        "candidates": [
+          {
+            "candidate_id": "P03-NER-003",
+            "entity_name": "遼陽",
+            "ner_type": "LOC",
+            "start": 271,
+            "end": 273,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P03-NER-004",
+            "entity_name": "烏喇",
+            "ner_type": "LOC",
+            "start": 308,
+            "end": 310,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P03-NER-005",
+            "entity_name": "甯古塔將軍",
+            "ner_type": "JOB",
+            "start": 322,
+            "end": 327,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P03-NER-006",
+            "entity_name": "巴海",
+            "ner_type": "PER",
+            "start": 327,
+            "end": 329,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P03-NER-007",
+            "entity_name": "副都統",
+            "ner_type": "JOB",
+            "start": 329,
+            "end": 332,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P03-NER-008",
+            "entity_name": "薩布素",
+            "ner_type": "PER",
+            "start": 332,
+            "end": 335,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P03-NER-009",
+            "entity_name": "瓦禮祜",
+            "ner_type": "PER",
+            "start": 335,
+            "end": 338,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          }
+        ]
+      },
+      {
+        "source_id": "jilin_tongzhi_0018_p0069-chunk-000",
+        "file_path": "0018_p0069.txt",
+        "source_kind": "jilin_tongzhi_pilot_page",
+        "source_sha256": "24b2b08e4915574fb2dd279841cc7a725dcfa342fbd686f4b0ac96be8bb4f617",
+        "offset_convention": "0-based,end-exclusive",
+        "approved_for_graph_insert": false,
+        "candidates": [
+          {
+            "candidate_id": "P04-NER-001",
+            "entity_name": "烏",
+            "ner_type": "LOC",
+            "start": 91,
+            "end": 92,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P04-NER-002",
+            "entity_name": "副都",
+            "ner_type": "JOB",
+            "start": 94,
+            "end": 96,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P04-NER-003",
+            "entity_name": "薩布素",
+            "ner_type": "PER",
+            "start": 107,
+            "end": 110,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P04-NER-004",
+            "entity_name": "松",
+            "ner_type": "LOC",
+            "start": 142,
+            "end": 143,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P04-NER-005",
+            "entity_name": "烏拉",
+            "ner_type": "LOC",
+            "start": 156,
+            "end": 158,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P04-NER-006",
+            "entity_name": "薩布素",
+            "ner_type": "PER",
+            "start": 166,
+            "end": 169,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P04-NER-007",
+            "entity_name": "盛京",
+            "ner_type": "LOC",
+            "start": 180,
+            "end": 182,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P04-NER-008",
+            "entity_name": "烏",
+            "ner_type": "LOC",
+            "start": 189,
+            "end": 190,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P04-NER-009",
+            "entity_name": "烏",
+            "ner_type": "ORG",
+            "start": 216,
+            "end": 217,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P04-NER-010",
+            "entity_name": "黑龍",
+            "ner_type": "ORG",
+            "start": 241,
+            "end": 243,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P04-NER-011",
+            "entity_name": "松",
+            "ner_type": "LOC",
+            "start": 244,
+            "end": 245,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P04-NER-012",
+            "entity_name": "吉林",
+            "ner_type": "LOC",
+            "start": 252,
+            "end": 254,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P04-NER-013",
+            "entity_name": "薩布素",
+            "ner_type": "PER",
+            "start": 258,
+            "end": 261,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P04-NER-014",
+            "entity_name": "薩布素",
+            "ner_type": "PER",
+            "start": 301,
+            "end": 304,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P04-NER-015",
+            "entity_name": "將軍",
+            "ner_type": "JOB",
+            "start": 326,
+            "end": 328,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P04-NER-016",
+            "entity_name": "殷圖",
+            "ner_type": "PER",
+            "start": 328,
+            "end": 330,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P04-NER-017",
+            "entity_name": "甯古塔",
+            "ner_type": "LOC",
+            "start": 340,
+            "end": 343,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P04-NER-018",
+            "entity_name": "將軍",
+            "ner_type": "JOB",
+            "start": 360,
+            "end": 362,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P04-NER-019",
+            "entity_name": "巴海",
+            "ner_type": "PER",
+            "start": 421,
+            "end": 423,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P04-NER-023",
+            "entity_name": "佟寶",
+            "ner_type": "PER",
+            "start": 465,
+            "end": 467,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P04-NER-024",
+            "entity_name": "烏喇",
+            "ner_type": "LOC",
+            "start": 474,
+            "end": 476,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P04-NER-025",
+            "entity_name": "佟寶",
+            "ner_type": "PER",
+            "start": 496,
+            "end": 498,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          }
+        ]
+      },
+      {
+        "source_id": "jilin_tongzhi_0018_p0286-chunk-000",
+        "file_path": "0018_p0286.txt",
+        "source_kind": "jilin_tongzhi_pilot_page",
+        "source_sha256": "7e071b8282dc8b0ecb297ac372c23087d4369837a1eb07fc17cb400ccaf9f0b1",
+        "offset_convention": "0-based,end-exclusive",
+        "approved_for_graph_insert": false,
+        "candidates": [
+          {
+            "candidate_id": "P05-NER-001",
+            "entity_name": "蒙阿圖",
+            "ner_type": "PER",
+            "start": 74,
+            "end": 77,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P05-NER-002",
+            "entity_name": "瓦爾喀",
+            "ner_type": "ORG",
+            "start": 87,
+            "end": 90,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P05-NER-003",
+            "entity_name": "蒙阿圖",
+            "ner_type": "PER",
+            "start": 97,
+            "end": 100,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P05-NER-004",
+            "entity_name": "薩達蘭",
+            "ner_type": "PER",
+            "start": 145,
+            "end": 148,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P05-NER-005",
+            "entity_name": "瓦",
+            "ner_type": "PER",
+            "start": 153,
+            "end": 154,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P05-NER-006",
+            "entity_name": "頭目",
+            "ner_type": "JOB",
+            "start": 173,
+            "end": 175,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P05-NER-007",
+            "entity_name": "額克",
+            "ner_type": "PER",
+            "start": 175,
+            "end": 177,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P05-NER-008",
+            "entity_name": "星格",
+            "ner_type": "PER",
+            "start": 178,
+            "end": 180,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P05-NER-009",
+            "entity_name": "黑",
+            "ner_type": "ORG",
+            "start": 186,
+            "end": 187,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P05-NER-010",
+            "entity_name": "納",
+            "ner_type": "PER",
+            "start": 208,
+            "end": 209,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P05-NER-011",
+            "entity_name": "康柱",
+            "ner_type": "PER",
+            "start": 212,
+            "end": 214,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P05-NER-012",
+            "entity_name": "大月",
+            "ner_type": "ORG",
+            "start": 220,
+            "end": 222,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P05-NER-013",
+            "entity_name": "烏扎",
+            "ner_type": "ORG",
+            "start": 292,
+            "end": 294,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P05-NER-014",
+            "entity_name": "大臣",
+            "ner_type": "JOB",
+            "start": 305,
+            "end": 307,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P05-NER-015",
+            "entity_name": "武巴海",
+            "ner_type": "PER",
+            "start": 307,
+            "end": 310,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P05-NER-016",
+            "entity_name": "烏扎",
+            "ner_type": "ORG",
+            "start": 313,
+            "end": 315,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P05-NER-017",
+            "entity_name": "武巴海",
+            "ner_type": "PER",
+            "start": 317,
+            "end": 320,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P05-NER-018",
+            "entity_name": "吉思哈",
+            "ner_type": "PER",
+            "start": 397,
+            "end": 400,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P05-NER-019",
+            "entity_name": "武巴海",
+            "ner_type": "PER",
+            "start": 400,
+            "end": 403,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P05-NER-020",
+            "entity_name": "朝鮮",
+            "ner_type": "ORG",
+            "start": 404,
+            "end": 406,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P05-NER-021",
+            "entity_name": "瓦爾",
+            "ner_type": "ORG",
+            "start": 409,
+            "end": 411,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P05-NER-022",
+            "entity_name": "東華錄",
+            "ner_type": "BOO",
+            "start": 412,
+            "end": 415,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P05-NER-023",
+            "entity_name": "喀部",
+            "ner_type": "ORG",
+            "start": 417,
+            "end": 419,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          }
+        ]
+      },
+      {
+        "source_id": "jilin_tongzhi_0018_p0287-chunk-000",
+        "file_path": "0018_p0287.txt",
+        "source_kind": "jilin_tongzhi_pilot_page",
+        "source_sha256": "d182660caf9daca88ddb19ff13488192155b78d6c1915239dbf3bf9230d16f80",
+        "offset_convention": "0-based,end-exclusive",
+        "approved_for_graph_insert": false,
+        "candidates": [
+          {
+            "candidate_id": "P06-NER-001",
+            "entity_name": "葉赫",
+            "ner_type": "ORG",
+            "start": 80,
+            "end": 82,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P06-NER-002",
+            "entity_name": "頭目",
+            "ner_type": "JOB",
+            "start": 100,
+            "end": 102,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P06-NER-003",
+            "entity_name": "羌",
+            "ner_type": "PER",
+            "start": 102,
+            "end": 103,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P06-NER-004",
+            "entity_name": "吉思哈",
+            "ner_type": "PER",
+            "start": 140,
+            "end": 143,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P06-NER-005",
+            "entity_name": "武巴海",
+            "ner_type": "PER",
+            "start": 143,
+            "end": 146,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P06-NER-010",
+            "entity_name": "僧格",
+            "ner_type": "PER",
+            "start": 193,
+            "end": 195,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P06-NER-011",
+            "entity_name": "大臣",
+            "ner_type": "JOB",
+            "start": 216,
+            "end": 218,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P06-NER-012",
+            "entity_name": "武巴海",
+            "ner_type": "PER",
+            "start": 218,
+            "end": 221,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P06-NER-013",
+            "entity_name": "瓦爾喀",
+            "ner_type": "ORG",
+            "start": 250,
+            "end": 253,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P06-NER-014",
+            "entity_name": "索瑣科",
+            "ner_type": "PER",
+            "start": 265,
+            "end": 268,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P06-NER-015",
+            "entity_name": "武巴海",
+            "ner_type": "PER",
+            "start": 275,
+            "end": 278,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P06-NER-016",
+            "entity_name": "古爾岱",
+            "ner_type": "PER",
+            "start": 279,
+            "end": 282,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P06-NER-017",
+            "entity_name": "噶爾珠",
+            "ner_type": "PER",
+            "start": 288,
+            "end": 291,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P06-NER-018",
+            "entity_name": "瓦",
+            "ner_type": "ORG",
+            "start": 296,
+            "end": 297,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P06-NER-019",
+            "entity_name": "塞紐克",
+            "ner_type": "PER",
+            "start": 320,
+            "end": 323,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P06-NER-020",
+            "entity_name": "佟\n",
+            "ner_type": "PER",
+            "start": 334,
+            "end": 336,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P06-NER-021",
+            "entity_name": "武巴海",
+            "ner_type": "PER",
+            "start": 363,
+            "end": 366,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P06-NER-022",
+            "entity_name": "瓦爾喀",
+            "ner_type": "ORG",
+            "start": 375,
+            "end": 378,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          }
+        ]
+      },
+      {
+        "source_id": "jilin_tongzhi_0018_p0288-chunk-000",
+        "file_path": "0018_p0288.txt",
+        "source_kind": "jilin_tongzhi_pilot_page",
+        "source_sha256": "3c99e7310852557058fde2b256a2e2caa3068c4b292ad1b117739ba310cf9071",
+        "offset_convention": "0-based,end-exclusive",
+        "approved_for_graph_insert": false,
+        "candidates": [
+          {
+            "candidate_id": "P07-NER-001",
+            "entity_name": "武巴海",
+            "ner_type": "PER",
+            "start": 113,
+            "end": 116,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P07-NER-002",
+            "entity_name": "昂金",
+            "ner_type": "PER",
+            "start": 119,
+            "end": 121,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P07-NER-003",
+            "entity_name": "伊里布",
+            "ner_type": "PER",
+            "start": 128,
+            "end": 131,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P07-NER-006",
+            "entity_name": "兩紅",
+            "ner_type": "ORG",
+            "start": 167,
+            "end": 169,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P07-NER-007",
+            "entity_name": "多濟里",
+            "ner_type": "PER",
+            "start": 170,
+            "end": 173,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P07-NER-008",
+            "entity_name": "方金",
+            "ner_type": "PER",
+            "start": 177,
+            "end": 179,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P07-NER-009",
+            "entity_name": "聶努克",
+            "ner_type": "PER",
+            "start": 186,
+            "end": 189,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P07-NER-010",
+            "entity_name": "瑚什",
+            "ner_type": "PER",
+            "start": 189,
+            "end": 191,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P07-NER-011",
+            "entity_name": "雅",
+            "ner_type": "LOC",
+            "start": 201,
+            "end": 202,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P07-NER-012",
+            "entity_name": "扎福尼",
+            "ner_type": "PER",
+            "start": 225,
+            "end": 228,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P07-NER-013",
+            "entity_name": "特穆祿",
+            "ner_type": "PER",
+            "start": 231,
+            "end": 234,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P07-NER-014",
+            "entity_name": "諾穆齊",
+            "ner_type": "PER",
+            "start": 234,
+            "end": 237,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P07-NER-015",
+            "entity_name": "塞格",
+            "ner_type": "PER",
+            "start": 243,
+            "end": 245,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P07-NER-016",
+            "entity_name": "兩白",
+            "ner_type": "ORG",
+            "start": 275,
+            "end": 277,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P07-NER-017",
+            "entity_name": "通志",
+            "ner_type": "BOO",
+            "start": 283,
+            "end": 285,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P07-NER-018",
+            "entity_name": "卷",
+            "ner_type": "BOO",
+            "start": 285,
+            "end": 286,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P07-NER-019",
+            "entity_name": "塔",
+            "ner_type": "PER",
+            "start": 290,
+            "end": 291,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P07-NER-020",
+            "entity_name": "瑭",
+            "ner_type": "PER",
+            "start": 294,
+            "end": 295,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P07-NER-021",
+            "entity_name": "和",
+            "ner_type": "PER",
+            "start": 296,
+            "end": 297,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P07-NER-022",
+            "entity_name": "瑚新",
+            "ner_type": "PER",
+            "start": 303,
+            "end": 305,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P07-NER-023",
+            "entity_name": "滿岱",
+            "ner_type": "PER",
+            "start": 306,
+            "end": 308,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P07-NER-024",
+            "entity_name": "武巴海",
+            "ner_type": "PER",
+            "start": 381,
+            "end": 384,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P07-NER-025",
+            "entity_name": "武什塔",
+            "ner_type": "PER",
+            "start": 384,
+            "end": 387,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P07-NER-026",
+            "entity_name": "烏",
+            "ner_type": "ORG",
+            "start": 395,
+            "end": 396,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P07-NER-027",
+            "entity_name": "巴海",
+            "ner_type": "PER",
+            "start": 400,
+            "end": 402,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P07-NER-028",
+            "entity_name": "塞亨布克沙",
+            "ner_type": "PER",
+            "start": 410,
+            "end": 415,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P07-NER-029",
+            "entity_name": "甯",
+            "ner_type": "LOC",
+            "start": 419,
+            "end": 420,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P07-NER-030",
+            "entity_name": "武什塔",
+            "ner_type": "PER",
+            "start": 437,
+            "end": 440,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          }
+        ]
+      },
+      {
+        "source_id": "jilin_tongzhi_0018_p0289-chunk-000",
+        "file_path": "0018_p0289.txt",
+        "source_kind": "jilin_tongzhi_pilot_page",
+        "source_sha256": "d122788748a668590fb74d13f5d211a70c0d4549aa1298247d951562f08f7fb5",
+        "offset_convention": "0-based,end-exclusive",
+        "approved_for_graph_insert": false,
+        "candidates": [
+          {
+            "candidate_id": "P08-NER-001",
+            "entity_name": "瓦爾",
+            "ner_type": "ORG",
+            "start": 87,
+            "end": 89,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P08-NER-002",
+            "entity_name": "多濟里",
+            "ner_type": "PER",
+            "start": 90,
+            "end": 93,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P08-NER-005",
+            "entity_name": "葉赫",
+            "ner_type": "LOC",
+            "start": 171,
+            "end": 173,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P08-NER-006",
+            "entity_name": "錫特庫",
+            "ner_type": "PER",
+            "start": 181,
+            "end": 184,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P08-NER-007",
+            "entity_name": "喀木",
+            "ner_type": "ORG",
+            "start": 187,
+            "end": 189,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P08-NER-008",
+            "entity_name": "葉雷",
+            "ner_type": "PER",
+            "start": 194,
+            "end": 196,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P08-NER-011",
+            "entity_name": "卷",
+            "ner_type": "BOO",
+            "start": 209,
+            "end": 210,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P08-NER-012",
+            "entity_name": "太宗",
+            "ner_type": "PER",
+            "start": 214,
+            "end": 216,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P08-NER-013",
+            "entity_name": "阿賴達爾漢",
+            "ner_type": "PER",
+            "start": 217,
+            "end": 222,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P08-NER-014",
+            "entity_name": "茂明安",
+            "ner_type": "PER",
+            "start": 233,
+            "end": 236,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P08-NER-015",
+            "entity_name": "喀木尼堪",
+            "ner_type": "PER",
+            "start": 245,
+            "end": 249,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P08-NER-016",
+            "entity_name": "葉雷",
+            "ner_type": "PER",
+            "start": 253,
+            "end": 255,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P08-NER-019",
+            "entity_name": "土古奈",
+            "ner_type": "PER",
+            "start": 263,
+            "end": 266,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P08-NER-020",
+            "entity_name": "葉雷",
+            "ner_type": "PER",
+            "start": 269,
+            "end": 271,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P08-NER-021",
+            "entity_name": "秉\n",
+            "ner_type": "PER",
+            "start": 301,
+            "end": 303,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P08-NER-022",
+            "entity_name": "塞爾固楞",
+            "ner_type": "PER",
+            "start": 304,
+            "end": 308,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P08-NER-023",
+            "entity_name": "洪\n",
+            "ner_type": "PER",
+            "start": 314,
+            "end": 316,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P08-NER-030",
+            "entity_name": "固穆",
+            "ner_type": "PER",
+            "start": 340,
+            "end": 342,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P08-NER-033",
+            "entity_name": "哈坦",
+            "ner_type": "PER",
+            "start": 346,
+            "end": 348,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P08-NER-034",
+            "entity_name": "巴圖魯",
+            "ner_type": "PER",
+            "start": 348,
+            "end": 351,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P08-NER-035",
+            "entity_name": "勒都齊",
+            "ner_type": "PER",
+            "start": 352,
+            "end": 355,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P08-NER-036",
+            "entity_name": "木巴",
+            "ner_type": "PER",
+            "start": 358,
+            "end": 360,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P08-NER-037",
+            "entity_name": "秉圖王",
+            "ner_type": "PER",
+            "start": 398,
+            "end": 401,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P08-NER-038",
+            "entity_name": "興京",
+            "ner_type": "LOC",
+            "start": 427,
+            "end": 429,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P08-NER-039",
+            "entity_name": "守將",
+            "ner_type": "JOB",
+            "start": 429,
+            "end": 431,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P08-NER-040",
+            "entity_name": "扈什塔",
+            "ner_type": "PER",
+            "start": 431,
+            "end": 434,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P08-NER-041",
+            "entity_name": "甲喇章京",
+            "ner_type": "JOB",
+            "start": 437,
+            "end": 441,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P08-NER-042",
+            "entity_name": "錫特庫",
+            "ner_type": "PER",
+            "start": 441,
+            "end": 444,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          }
+        ]
+      },
+      {
+        "source_id": "jilin_tongzhi_0018_p0290-chunk-000",
+        "file_path": "0018_p0290.txt",
+        "source_kind": "jilin_tongzhi_pilot_page",
+        "source_sha256": "ce36c5013f4d3fa3e73c269a66b8c74f3ee9a9f6d00d26f2605b81c2a8ecf9d6",
+        "offset_convention": "0-based,end-exclusive",
+        "approved_for_graph_insert": false,
+        "candidates": [
+          {
+            "candidate_id": "P09-NER-001",
+            "entity_name": "甯古塔",
+            "ner_type": "ORG",
+            "start": 71,
+            "end": 74,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-004",
+            "entity_name": "武巴海",
+            "ner_type": "PER",
+            "start": 78,
+            "end": 81,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-005",
+            "entity_name": "甯古塔",
+            "ner_type": "ORG",
+            "start": 82,
+            "end": 85,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-006",
+            "entity_name": "正\n黃旗",
+            "ner_type": "JOB",
+            "start": 90,
+            "end": 94,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-007",
+            "entity_name": "牛衆章京",
+            "ner_type": "JOB",
+            "start": 94,
+            "end": 98,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-008",
+            "entity_name": "噶爾糾",
+            "ner_type": "PER",
+            "start": 98,
+            "end": 101,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-009",
+            "entity_name": "卦",
+            "ner_type": "PER",
+            "start": 105,
+            "end": 106,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-010",
+            "entity_name": "蒙古衙門",
+            "ner_type": "JOB",
+            "start": 119,
+            "end": 123,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-011",
+            "entity_name": "撥什庫",
+            "ner_type": "JOB",
+            "start": 123,
+            "end": 126,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-012",
+            "entity_name": "土謝圖親王",
+            "ner_type": "JOB",
+            "start": 138,
+            "end": 143,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-013",
+            "entity_name": "巴達哩",
+            "ner_type": "PER",
+            "start": 143,
+            "end": 146,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-014",
+            "entity_name": "卓哩克圖",
+            "ner_type": "PER",
+            "start": 146,
+            "end": 150,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-017",
+            "entity_name": "錫特庫",
+            "ner_type": "PER",
+            "start": 166,
+            "end": 169,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-018",
+            "entity_name": "烏",
+            "ner_type": "LOC",
+            "start": 190,
+            "end": 191,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-019",
+            "entity_name": "武巴海",
+            "ner_type": "PER",
+            "start": 197,
+            "end": 200,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-020",
+            "entity_name": "溫",
+            "ner_type": "LOC",
+            "start": 208,
+            "end": 209,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-021",
+            "entity_name": "葉雷",
+            "ner_type": "PER",
+            "start": 239,
+            "end": 241,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-022",
+            "entity_name": "葉\n雷",
+            "ner_type": "PER",
+            "start": 258,
+            "end": 261,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-023",
+            "entity_name": "吉林通志",
+            "ner_type": "BOO",
+            "start": 268,
+            "end": 272,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-024",
+            "entity_name": "管旗大臣",
+            "ner_type": "JOB",
+            "start": 278,
+            "end": 282,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-025",
+            "entity_name": "瓦爾喀",
+            "ner_type": "ORG",
+            "start": 304,
+            "end": 307,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-026",
+            "entity_name": "太宗",
+            "ner_type": "PER",
+            "start": 318,
+            "end": 320,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-027",
+            "entity_name": "朝鮮",
+            "ner_type": "ORG",
+            "start": 321,
+            "end": 323,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-028",
+            "entity_name": "奈曼",
+            "ner_type": "ORG",
+            "start": 336,
+            "end": 338,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-029",
+            "entity_name": "瓦爾喀",
+            "ner_type": "ORG",
+            "start": 350,
+            "end": 353,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-030",
+            "entity_name": "蒙古衙門承政",
+            "ner_type": "JOB",
+            "start": 354,
+            "end": 360,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-031",
+            "entity_name": "尼堪",
+            "ner_type": "PER",
+            "start": 360,
+            "end": 362,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-032",
+            "entity_name": "甲喇章京",
+            "ner_type": "JOB",
+            "start": 363,
+            "end": 367,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-033",
+            "entity_name": "吉思哈",
+            "ner_type": "PER",
+            "start": 367,
+            "end": 370,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-034",
+            "entity_name": "牛录章京",
+            "ner_type": "JOB",
+            "start": 370,
+            "end": 374,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-035",
+            "entity_name": "葉克舒",
+            "ner_type": "PER",
+            "start": 374,
+            "end": 377,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-036",
+            "entity_name": "會甯",
+            "ner_type": "LOC",
+            "start": 391,
+            "end": 393,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-037",
+            "entity_name": "朝鮮",
+            "ner_type": "ORG",
+            "start": 395,
+            "end": 397,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-040",
+            "entity_name": "蒙古",
+            "ner_type": "ORG",
+            "start": 422,
+            "end": 424,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P09-NER-041",
+            "entity_name": "恩古",
+            "ner_type": "PER",
+            "start": 455,
+            "end": 457,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          }
+        ]
+      },
+      {
+        "source_id": "jilin_tongzhi_0018_p0293-chunk-000",
+        "file_path": "0018_p0293.txt",
+        "source_kind": "jilin_tongzhi_pilot_page",
+        "source_sha256": "5eab71ba595f0e90fb48a675467b6060a6cf9a7858d5281c6fc99e58d478e9b7",
+        "offset_convention": "0-based,end-exclusive",
+        "approved_for_graph_insert": false,
+        "candidates": [
+          {
+            "candidate_id": "P10-NER-003",
+            "entity_name": "瓦爾喀",
+            "ner_type": "ORG",
+            "start": 86,
+            "end": 89,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P10-NER-004",
+            "entity_name": "薩爾",
+            "ner_type": "PER",
+            "start": 97,
+            "end": 99,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P10-NER-005",
+            "entity_name": "英古",
+            "ner_type": "PER",
+            "start": 100,
+            "end": 102,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P10-NER-006",
+            "entity_name": "瓦爾喀",
+            "ner_type": "ORG",
+            "start": 114,
+            "end": 117,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P10-NER-007",
+            "entity_name": "薩爾",
+            "ner_type": "PER",
+            "start": 121,
+            "end": 123,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P10-NER-008",
+            "entity_name": "英古",
+            "ner_type": "PER",
+            "start": 124,
+            "end": 126,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P10-NER-009",
+            "entity_name": "嘉哈禪",
+            "ner_type": "PER",
+            "start": 129,
+            "end": 132,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P10-NER-010",
+            "entity_name": "戶部",
+            "ner_type": "JOB",
+            "start": 144,
+            "end": 146,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P10-NER-011",
+            "entity_name": "耶布丹",
+            "ner_type": "PER",
+            "start": 148,
+            "end": 151,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P10-NER-012",
+            "entity_name": "盛京",
+            "ner_type": "LOC",
+            "start": 154,
+            "end": 156,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P10-NER-013",
+            "entity_name": "錦州",
+            "ner_type": "LOC",
+            "start": 157,
+            "end": 159,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P10-NER-014",
+            "entity_name": "薩爾糾",
+            "ner_type": "PER",
+            "start": 163,
+            "end": 166,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P10-NER-015",
+            "entity_name": "羌",
+            "ner_type": "PER",
+            "start": 253,
+            "end": 254,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P10-NER-016",
+            "entity_name": "輝",
+            "ner_type": "LOC",
+            "start": 263,
+            "end": 264,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P10-NER-017",
+            "entity_name": "朱吉喇",
+            "ner_type": "PER",
+            "start": 277,
+            "end": 280,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P10-NER-018",
+            "entity_name": "賴達庫",
+            "ner_type": "PER",
+            "start": 286,
+            "end": 289,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P10-NER-019",
+            "entity_name": "嘉哈禪",
+            "ner_type": "PER",
+            "start": 290,
+            "end": 293,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P10-NER-020",
+            "entity_name": "奇喇",
+            "ner_type": "PER",
+            "start": 295,
+            "end": 297,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P10-NER-021",
+            "entity_name": "達松",
+            "ner_type": "PER",
+            "start": 301,
+            "end": 303,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P10-NER-022",
+            "entity_name": "阿託和訥",
+            "ner_type": "PER",
+            "start": 303,
+            "end": 307,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P10-NER-023",
+            "entity_name": "松",
+            "ner_type": "LOC",
+            "start": 359,
+            "end": 360,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P10-NER-024",
+            "entity_name": "\n太宗",
+            "ner_type": "PER",
+            "start": 379,
+            "end": 382,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P10-NER-025",
+            "entity_name": "沙爾琥達",
+            "ner_type": "PER",
+            "start": 383,
+            "end": 387,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P10-NER-026",
+            "entity_name": "珠瑪喇",
+            "ner_type": "PER",
+            "start": 387,
+            "end": 390,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P10-NER-027",
+            "entity_name": "松",
+            "ner_type": "LOC",
+            "start": 395,
+            "end": 396,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P10-NER-030",
+            "entity_name": "喀爾",
+            "ner_type": "ORG",
+            "start": 418,
+            "end": 420,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          }
+        ]
+      },
+      {
+        "source_id": "jilin_tongzhi_0018_p0294-chunk-000",
+        "file_path": "0018_p0294.txt",
+        "source_kind": "jilin_tongzhi_pilot_page",
+        "source_sha256": "b04488958304b7bf27960ac9746d77a814c6a46e37900c8570314667863448ce",
+        "offset_convention": "0-based,end-exclusive",
+        "approved_for_graph_insert": false,
+        "candidates": [
+          {
+            "candidate_id": "P11-NER-001",
+            "entity_name": "松",
+            "ner_type": "LOC",
+            "start": 73,
+            "end": 74,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P11-NER-002",
+            "entity_name": "賴達庫",
+            "ner_type": "PER",
+            "start": 130,
+            "end": 133,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P11-NER-003",
+            "entity_name": "東華錄",
+            "ner_type": "BOO",
+            "start": 144,
+            "end": 147,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P11-NER-004",
+            "entity_name": "世祖章皇",
+            "ner_type": "PER",
+            "start": 157,
+            "end": 161,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P11-NER-005",
+            "entity_name": "東華錄",
+            "ner_type": "BOO",
+            "start": 174,
+            "end": 177,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P11-NER-006",
+            "entity_name": "甲喇章京",
+            "ner_type": "JOB",
+            "start": 179,
+            "end": 183,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P11-NER-007",
+            "entity_name": "沙爾琥達",
+            "ner_type": "PER",
+            "start": 183,
+            "end": 187,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P11-NER-008",
+            "entity_name": "庫爾喀",
+            "ner_type": "ORG",
+            "start": 190,
+            "end": 193,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P11-NER-011",
+            "entity_name": "海色",
+            "ner_type": "PER",
+            "start": 207,
+            "end": 209,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P11-NER-014",
+            "entity_name": "烏",
+            "ner_type": "LOC",
+            "start": 217,
+            "end": 218,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P11-NER-015",
+            "entity_name": "扎拉村",
+            "ner_type": "LOC",
+            "start": 224,
+            "end": 227,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P11-NER-016",
+            "entity_name": "甯古塔",
+            "ner_type": "LOC",
+            "start": 238,
+            "end": 241,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P11-NER-017",
+            "entity_name": "昂邦章京",
+            "ner_type": "JOB",
+            "start": 242,
+            "end": 246,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P11-NER-018",
+            "entity_name": "副都統",
+            "ner_type": "JOB",
+            "start": 246,
+            "end": 249,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P11-NER-019",
+            "entity_name": "甯古塔",
+            "ner_type": "LOC",
+            "start": 266,
+            "end": 269,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P11-NER-020",
+            "entity_name": "昂邦章京",
+            "ner_type": "JOB",
+            "start": 269,
+            "end": 273,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P11-NER-021",
+            "entity_name": "沙爾琥達",
+            "ner_type": "PER",
+            "start": 273,
+            "end": 277,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P11-NER-024",
+            "entity_name": "\n同",
+            "ner_type": "LOC",
+            "start": 281,
+            "end": 283,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P11-NER-025",
+            "entity_name": "昂邦章京",
+            "ner_type": "JOB",
+            "start": 304,
+            "end": 308,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P11-NER-026",
+            "entity_name": "沙爾琥\n達",
+            "ner_type": "PER",
+            "start": 308,
+            "end": 313,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P11-NER-027",
+            "entity_name": "羅刹",
+            "ner_type": "ORG",
+            "start": 317,
+            "end": 319,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P11-NER-028",
+            "entity_name": "東華錄",
+            "ner_type": "BOO",
+            "start": 340,
+            "end": 343,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P11-NER-029",
+            "entity_name": "沙爾琥達",
+            "ner_type": "PER",
+            "start": 357,
+            "end": 361,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P11-NER-030",
+            "entity_name": "巴海",
+            "ner_type": "PER",
+            "start": 365,
+            "end": 367,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P11-NER-031",
+            "entity_name": "甯古塔將軍",
+            "ner_type": "JOB",
+            "start": 368,
+            "end": 373,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P11-NER-032",
+            "entity_name": "總管",
+            "ner_type": "JOB",
+            "start": 400,
+            "end": 402,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P11-NER-033",
+            "entity_name": "巴海",
+            "ner_type": "PER",
+            "start": 402,
+            "end": 404,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          },
+          {
+            "candidate_id": "P11-NER-034",
+            "entity_name": "羅刹",
+            "ner_type": "ORG",
+            "start": 424,
+            "end": 426,
+            "model": "NER-04",
+            "confidence": null,
+            "status": "UNVERIFIED_CANDIDATE"
+          }
+        ]
+      }
+    ]
+  }
+}

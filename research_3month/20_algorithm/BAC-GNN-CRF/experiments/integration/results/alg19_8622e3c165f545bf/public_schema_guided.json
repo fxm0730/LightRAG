@@ -1,0 +1,266 @@
+{
+  "publication_kind": "public_projection",
+  "original_filename": "schema_guided.json",
+  "original_sha256": "0410ea5140457a48582561059692e1611fb9aca41df2c7ebd3942b6096f7ca47",
+  "raw_pages_included": false,
+  "raw_llm_prompts_or_responses_included": false,
+  "data": {
+    "source_id": "jilin_tongzhi_0018_p0294-chunk-000",
+    "file_path": "0018_p0294.txt",
+    "source_sha256": "b04488958304b7bf27960ac9746d77a814c6a46e37900c8570314667863448ce",
+    "status": "PASS",
+    "C": {
+      "entities": [
+        {
+          "entity_name": "松阿里江",
+          "entity_type": "place",
+          "description": "原文记载日自松阿里江旋师，是清军回师所经的江河。"
+        },
+        {
+          "entity_name": "庫爾喀部",
+          "entity_type": "socialgroup",
+          "description": "原文记载库尔喀部赖达库等及炎楮库雅喇氏二十六户来贡，并曾被甲喇章京沙尔琥达率师征讨。"
+        },
+        {
+          "entity_name": "賴達庫",
+          "entity_type": "person",
+          "description": "库尔喀部人，原文记载其与炎楮库雅喇氏二十六户来贡。"
+        },
+        {
+          "entity_name": "東華錄",
+          "entity_type": "document",
+          "description": "原文多次标注的文献，记载顺治年间命沙尔琥达征库尔喀、沙尔琥达等奏击败罗刹兵获人口甲仗等事。"
+        },
+        {
+          "entity_name": "世祖章皇帝",
+          "entity_type": "person",
+          "description": "原文记载世祖章皇帝顺治元年甲申春正月甲午，为顺治朝皇帝。"
+        },
+        {
+          "entity_name": "甲喇章京",
+          "entity_type": "officialposition",
+          "description": "原文记载命甲喇章京沙尔琥达率师征库尔喀，为沙尔琥达所任官职。"
+        },
+        {
+          "entity_name": "沙爾琥達",
+          "entity_type": "person",
+          "description": "原文记载其以甲喇章京率师征库尔喀，后任镇守甯古塔昂邦章京，败罗刹于尚坚鸟黑，奏击败罗刹兵获人口甲仗，顺治十六年卒。"
+        },
+        {
+          "entity_name": "甯古塔",
+          "entity_type": "place",
+          "description": "原文记载九年驻守甯古塔章京海色率部击罗刹，十年始於甯古塔设昂邦章京副都统镇守，沙尔琥达、巴海等先后镇守其地。"
+        },
+        {
+          "entity_name": "海色",
+          "entity_type": "person",
+          "description": "原文记载顺治九年驻守甯古塔章京海色率所部击罗刹，战于乌扎拉村。"
+        },
+        {
+          "entity_name": "羅刹",
+          "entity_type": "socialgroup",
+          "description": "原文记载海色率部击罗刹战于乌扎拉村，沙尔琥达败罗刹于尚坚鸟黑，巴海等侦闻罗刹贼众。"
+        },
+        {
+          "entity_name": "烏扎拉村",
+          "entity_type": "place",
+          "description": "原文记载海色率所部击罗刹战于乌扎拉村，为交战地点。"
+        },
+        {
+          "entity_name": "昂邦章京",
+          "entity_type": "officialposition",
+          "description": "原文记载十年始於甯古塔设昂邦章京副都统镇守，沙尔琥达曾任镇守甯古塔昂邦章京。"
+        },
+        {
+          "entity_name": "副都統",
+          "entity_type": "officialposition",
+          "description": "原文记载十年始於甯古塔设昂邦章京副都统镇守。"
+        },
+        {
+          "entity_name": "尙堅鳥黑",
+          "entity_type": "place",
+          "description": "原文记载顺治十四年镇守甯古塔昂邦章京沙尔琥达败罗刹于尚坚鸟黑。"
+        },
+        {
+          "entity_name": "巴海",
+          "entity_type": "person",
+          "description": "原文记载沙尔琥达卒后以其子巴海为甯古塔将军，十七年镇守甯古塔总管巴海等奏率兵至萨哈连松噶里两江合处侦闻罗刹贼众。"
+        },
+        {
+          "entity_name": "甯古塔將軍",
+          "entity_type": "officialposition",
+          "description": "原文记载顺治十六年以巴海为甯古塔将军。"
+        },
+        {
+          "entity_name": "總管",
+          "entity_type": "officialposition",
+          "description": "原文记载顺治十七年镇守甯古塔总管巴海等奏率兵至萨哈连松噶里两江合处。"
+        },
+        {
+          "entity_name": "薩哈連松噶里兩江合處",
+          "entity_type": "place",
+          "description": "原文记载巴海等率兵至萨哈连松噶里两江合处侦闻罗刹贼众。"
+        },
+        {
+          "entity_name": "朔方備乘",
+          "entity_type": "document",
+          "description": "原文标注的文献，记载海色击罗刹战于乌扎拉村、沙尔琥达卒以巴海为甯古塔将军等事。"
+        },
+        {
+          "entity_name": "吉林通志",
+          "entity_type": "document",
+          "description": "原文标注的文献，卷七记载甯古塔设昂邦章京副都统镇守及沙尔琥达败罗刹等事。"
+        }
+      ],
+      "relations": [
+        {
+          "src_id": "沙爾琥達",
+          "tgt_id": "甲喇章京",
+          "keywords": "HOLDS_OFFICE",
+          "description": "原文记载命甲喇章京沙尔琥达率师征库尔喀，沙尔琥达担任甲喇章京。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達",
+          "tgt_id": "昂邦章京",
+          "keywords": "HOLDS_OFFICE",
+          "description": "原文记载镇守甯古塔昂邦章京沙尔琥达败罗刹于尚坚鸟黑，沙尔琥达担任昂邦章京。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "巴海",
+          "tgt_id": "甯古塔將軍",
+          "keywords": "HOLDS_OFFICE",
+          "description": "原文记载沙尔琥达卒以其子巴海为甯古塔将军。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "巴海",
+          "tgt_id": "總管",
+          "keywords": "HOLDS_OFFICE",
+          "description": "原文记载镇守甯古塔总管巴海等奏率兵至萨哈连松噶里两江合处。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "海色",
+          "tgt_id": "甯古塔",
+          "keywords": "LOCATED_IN",
+          "description": "原文记载驻守甯古塔章京海色率所部击罗刹，海色驻守于甯古塔。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達",
+          "tgt_id": "甯古塔",
+          "keywords": "LOCATED_IN",
+          "description": "原文记载镇守甯古塔昂邦章京沙尔琥达败罗刹，沙尔琥达镇守甯古塔。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "巴海",
+          "tgt_id": "甯古塔",
+          "keywords": "LOCATED_IN",
+          "description": "原文记载镇守甯古塔总管巴海等奏率兵至萨哈连松噶里两江合处，巴海镇守甯古塔。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "巴海",
+          "tgt_id": "沙爾琥達",
+          "keywords": "HAS_PARENT",
+          "description": "原文记载沙尔琥达卒以其子巴海为甯古塔将军，巴海为沙尔琥达之子。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "海色",
+          "tgt_id": "羅刹",
+          "keywords": "PARTICIPATES_IN",
+          "description": "原文记载海色率所部击罗刹战于乌扎拉村，海色部与罗刹交战。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達",
+          "tgt_id": "羅刹",
+          "keywords": "PARTICIPATES_IN",
+          "description": "原文记载沙尔琥达败罗刹于尚坚鸟黑并奏击败罗刹兵获其人口甲仗等物。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "巴海",
+          "tgt_id": "羅刹",
+          "keywords": "PARTICIPATES_IN",
+          "description": "原文记载巴海等率兵至萨哈连松噶里两江合处侦闻罗刹贼众。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "烏扎拉村",
+          "tgt_id": "甯古塔",
+          "keywords": "LOCATED_IN",
+          "description": "原文记载海色率所部击罗刹战于乌扎拉村，乌扎拉村为甯古塔相关战事发生地。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "尙堅鳥黑",
+          "tgt_id": "甯古塔",
+          "keywords": "LOCATED_IN",
+          "description": "原文记载镇守甯古塔昂邦章京沙尔琥达败罗刹于尚坚鸟黑，尚坚鸟黑为甯古塔相关战事发生地。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "薩哈連松噶里兩江合處",
+          "tgt_id": "甯古塔",
+          "keywords": "LOCATED_IN",
+          "description": "原文记载镇守甯古塔总管巴海等率兵至萨哈连松噶里两江合处，该处为甯古塔镇守兵所至之地。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "賴達庫",
+          "tgt_id": "庫爾喀部",
+          "keywords": "AFFILIATED_WITH",
+          "description": "原文记载库尔喀部赖达库等来贡，赖达库隶属库尔喀部。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "庫爾喀部",
+          "tgt_id": "東華錄",
+          "keywords": "RECORDED_IN",
+          "description": "原文东华录标注处记载库尔喀部赖达库等及炎楮库雅喇氏二十六户来贡。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "沙爾琥達",
+          "tgt_id": "東華錄",
+          "keywords": "RECORDED_IN",
+          "description": "原文东华录标注处记载命甲喇章京沙尔琥达率师征库尔喀及沙尔琥达等奏击败罗刹兵获人口甲仗等物。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "海色",
+          "tgt_id": "朔方備乘",
+          "keywords": "RECORDED_IN",
+          "description": "原文朔方备乘标注处记载驻守甯古塔章京海色率所部击罗刹战于乌扎拉村。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "巴海",
+          "tgt_id": "朔方備乘",
+          "keywords": "RECORDED_IN",
+          "description": "原文朔方备乘标注处记载沙尔琥达卒以其子巴海为甯古塔将军。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "甯古塔",
+          "tgt_id": "吉林通志",
+          "keywords": "RECORDED_IN",
+          "description": "原文吉林通志卷七标注处记载甯古塔设昂邦章京副都统镇守及沙尔琥达败罗刹等事。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "世祖章皇帝",
+          "tgt_id": "東華錄",
+          "keywords": "RECORDED_IN",
+          "description": "原文东华录标注处记载世祖章皇帝顺治元年甲申春正月甲午。",
+          "weight": 1.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "task": "ALG-15.4-16.2-preparation",
+  "schema_path": "/mnt/d/xiangmu/东北民族古代方志知识图谱/5.Schema设计/古代方志文献知识图谱_Schema.xlsx",
+  "schema_exists": true,
+  "constraint_status": "pending_semantic_review",
+  "sample_origin": "/mnt/d/xiangmu/LightRAG-main/results/audit_v74_military/run05_relation_type_constraints/关系类型约束重点核验清单.csv",
+  "sample_count": 10,
+  "samples": [
+    {
+      "sample_id": "PILOT-001",
+      "source_id": "jilin_tongzhi_0018_p0293-chunk-000",
+      "file_path": "0018_p0293.txt",
+      "candidate_evidence": "太宗命沙尔琥达率将士往征松阿里江之呼尔哈部。",
+      "original_csv_row": "294",
+      "source_verified": false,
+      "gold_standard": false
+    },
+    {
+      "sample_id": "PILOT-002",
+      "source_id": "jilin_tongzhi_0018_p0294-chunk-000",
+      "file_path": "0018_p0294.txt",
+      "candidate_evidence": "原文记载章京海色率所部与罗刹交战于乌扎拉村。",
+      "original_csv_row": "1452",
+      "source_verified": false,
+      "gold_standard": false
+    },
+    {
+      "sample_id": "PILOT-003",
+      "source_id": "jilin_tongzhi_0018_p0040-chunk-000<SEP>jilin_tongzhi_0018_p0294-chunk-000",
+      "file_path": "0018_p0040.txt<SEP>0018_p0294.txt",
+      "candidate_evidence": "原文载甯古塔为专城驻守之地，由副都统全制其地。<SEP>原文记载顺治十年於甯古塔设副都统与昂邦章京同镇守。",
+      "original_csv_row": "1936",
+      "source_verified": false,
+      "gold_standard": false
+    },
+    {
+      "sample_id": "PILOT-004",
+      "source_id": "jilin_tongzhi_0018_p0061-chunk-000<SEP>jilin_tongzhi_0018_p0286-chunk-000",
+      "file_path": "0018_p0061.txt<SEP>0018_p0286.txt",
+      "candidate_evidence": "原文在征瓦尔喀谕令中提及宁古塔、拉发二处人分守征之事，与领兵大臣蒙阿圖的军事部署相关。<SEP>蒙阿圖自甯古塔遣人奏報。",
+      "original_csv_row": "1938",
+      "source_verified": false,
+      "gold_standard": false
+    },
+    {
+      "sample_id": "PILOT-005",
+      "source_id": "jilin_tongzhi_0018_p0066-chunk-000<SEP>jilin_tongzhi_0018_p0069-chunk-000<SEP>jilin_tongzhi_0018_p0288-chunk-000",
+      "file_path": "0018_p0066.txt<SEP>0018_p0069.txt<SEP>0018_p0288.txt",
+      "candidate_evidence": "原文称甯古塔将军巴海，表明巴海隶属于甯古塔将军之职守。<SEP>原文在谕甯古塔将军殷图时提及巴海暴戾贪污不恤士卒，巴海事迹与甯古塔相关。<SEP>原文記巴海招伊兄弟塞亨、布克沙等之現居甯古塔者。",
+      "original_csv_row": "1943",
+      "source_verified": false,
+      "gold_standard": false
+    },
+    {
+      "sample_id": "PILOT-006",
+      "source_id": "jilin_tongzhi_0018_p0287-chunk-000",
+      "file_path": "0018_p0287.txt",
+      "candidate_evidence": "原文记吉思哈、武巴海还至甯古塔，表明其到达甯古塔。",
+      "original_csv_row": "1955",
+      "source_verified": false,
+      "gold_standard": false
+    },
+    {
+      "sample_id": "PILOT-007",
+      "source_id": "jilin_tongzhi_0018_p0287-chunk-000<SEP>jilin_tongzhi_0018_p0290-chunk-000",
+      "file_path": "0018_p0287.txt<SEP>0018_p0290.txt",
+      "candidate_evidence": "原文记吉思哈、武巴海还至甯古塔，表明其到达甯古塔。<SEP>原文称武巴海为甯古塔会同守将，并率甯古塔兵追缉逃人。",
+      "original_csv_row": "1956",
+      "source_verified": false,
+      "gold_standard": false
+    },
+    {
+      "sample_id": "PILOT-008",
+      "source_id": "jilin_tongzhi_0018_p0289-chunk-000",
+      "file_path": "0018_p0289.txt",
+      "candidate_evidence": "原文記載崇德二年閏四月乙卯狩獵於葉赫。",
+      "original_csv_row": "2216",
+      "source_verified": false,
+      "gold_standard": false
+    },
+    {
+      "sample_id": "PILOT-009",
+      "source_id": "jilin_tongzhi_0018_p0286-chunk-000",
+      "file_path": "0018_p0286.txt",
+      "candidate_evidence": "征瓦爾喀事件针对瓦爾喀部族。",
+      "original_csv_row": "2305",
+      "source_verified": false,
+      "gold_standard": false
+    },
+    {
+      "sample_id": "PILOT-010",
+      "source_id": "jilin_tongzhi_0018_p0288-chunk-000",
+      "file_path": "0018_p0288.txt",
+      "candidate_evidence": "原文記載十月癸未復發兵征討，武巴海爲兩黃旗主帥率兵進取。",
+      "original_csv_row": "2330",
+      "source_verified": false,
+      "gold_standard": false
+    }
+  ],
+  "formal_graph_modified": false,
+  "test_set_used": false
+}

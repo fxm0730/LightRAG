@@ -1,0 +1,443 @@
+{
+  "publication_kind": "public_projection",
+  "original_filename": "comparison.json",
+  "original_sha256": "7add9033277e85889755ec3dff774b27d714e92d712bde16a2d5bf64f47231dc",
+  "raw_pages_included": false,
+  "raw_llm_prompts_or_responses_included": false,
+  "data": {
+    "source_id": "jilin_tongzhi_0018_p0286-chunk-000",
+    "file_path": "0018_p0286.txt",
+    "source_sha256": "7e071b8282dc8b0ecb297ac372c23087d4369837a1eb07fc17cb400ccaf9f0b1",
+    "status": "BOTH_NATIVE_ARMS_PASS",
+    "A": {
+      "entities": [
+        {
+          "entity_name": "蒙阿圖",
+          "entity_type": "person",
+          "description": "奉命率官八员、兵三百人征讨瓦尔喀部的大臣，后自宁古塔遣人奏报俘降男女二千余人并凯旋。"
+        },
+        {
+          "entity_name": "瓦尔喀部",
+          "entity_type": "organization",
+          "description": "被征讨的部族，蒙阿图率兵征讨该部，俘降男女二千余人。"
+        },
+        {
+          "entity_name": "宁古塔",
+          "entity_type": "location",
+          "description": "蒙阿图遣人奏报俘降男女二千余人的地点。"
+        },
+        {
+          "entity_name": "诺啰路呼尔哈部",
+          "entity_type": "organization",
+          "description": "其萨达兰、伊扣、扎济喇、瓦尔禅四头目来朝贡貂狐猞猁猎水獭皮。"
+        },
+        {
+          "entity_name": "萨达兰",
+          "entity_type": "person",
+          "description": "诺啰路呼尔哈部头目，来朝贡貂狐猞猁猎水獭皮。"
+        },
+        {
+          "entity_name": "伊扣",
+          "entity_type": "person",
+          "description": "诺啰路呼尔哈部头目，来朝贡貂狐猞猁猎水獭皮。"
+        },
+        {
+          "entity_name": "扎济喇",
+          "entity_type": "person",
+          "description": "诺啰路呼尔哈部头目，来朝贡貂狐猞猁猎水獭皮。"
+        },
+        {
+          "entity_name": "瓦尔禅",
+          "entity_type": "person",
+          "description": "诺啰路呼尔哈部头目，来朝贡貂狐猞猁猎水獭皮。"
+        },
+        {
+          "entity_name": "额克星格",
+          "entity_type": "person",
+          "description": "头目，携家来归。"
+        },
+        {
+          "entity_name": "黑龙江",
+          "entity_type": "location",
+          "description": "伊扎纳、萨克提、伽期纳、鄂哩喀、康柱五头目来朝的地点。"
+        },
+        {
+          "entity_name": "伊扎纳",
+          "entity_type": "person",
+          "description": "黑龙江头目，来朝。"
+        },
+        {
+          "entity_name": "萨克提",
+          "entity_type": "person",
+          "description": "黑龙江头目，来朝。"
+        },
+        {
+          "entity_name": "伽期纳",
+          "entity_type": "person",
+          "description": "黑龙江头目，来朝。"
+        },
+        {
+          "entity_name": "鄂哩喀",
+          "entity_type": "person",
+          "description": "黑龙江头目，来朝。"
+        },
+        {
+          "entity_name": "康柱",
+          "entity_type": "person",
+          "description": "黑龙江头目，来朝。"
+        },
+        {
+          "entity_name": "托思科",
+          "entity_type": "person",
+          "description": "部头目，来朝贡貂狐猞猁獠等皮。"
+        },
+        {
+          "entity_name": "羌图礼",
+          "entity_type": "person",
+          "description": "部头目，来朝贡貂狐猞猁獠等皮。"
+        },
+        {
+          "entity_name": "恰克谟",
+          "entity_type": "person",
+          "description": "部头目，来朝贡貂狐猞猁獠等皮。"
+        },
+        {
+          "entity_name": "察球",
+          "entity_type": "person",
+          "description": "部头目，来朝贡貂狐猞猁獠等皮。"
+        },
+        {
+          "entity_name": "叶赫地",
+          "entity_type": "location",
+          "description": "皇帝行猎所至之地。"
+        },
+        {
+          "entity_name": "乌扎拉部",
+          "entity_type": "organization",
+          "description": "被武巴海率兵征讨的部族。"
+        },
+        {
+          "entity_name": "武巴海",
+          "entity_type": "person",
+          "description": "奉命率兵征乌扎拉部的大臣，分八旗兵为四路并趋渥赫河，斩三百三十八人、俘五百余人。"
+        },
+        {
+          "entity_name": "渥赫河",
+          "entity_type": "location",
+          "description": "武巴海分兵四路并趋之地，斩三百三十八人、俘五百余人。"
+        },
+        {
+          "entity_name": "吉思哈",
+          "entity_type": "person",
+          "description": "奉命与武巴海征讨朝鲜接壤之瓦尔喀部的大臣。"
+        },
+        {
+          "entity_name": "朝鲜",
+          "entity_type": "location",
+          "description": "与瓦尔喀部接壤的国家。"
+        },
+        {
+          "entity_name": "吉林通志",
+          "entity_type": "content",
+          "description": "记载上述征讨、朝贡、行猎等史事的志书，卷七。"
+        }
+      ],
+      "relations": [
+        {
+          "src_id": "蒙阿圖",
+          "tgt_id": "瓦尔喀部",
+          "keywords": "征讨",
+          "description": "蒙阿图奉命率官八员、兵三百人征讨瓦尔喀部。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "蒙阿圖",
+          "tgt_id": "宁古塔",
+          "keywords": "遣人奏报",
+          "description": "蒙阿图自宁古塔遣人奏报俘降男女二千余人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "萨达兰",
+          "tgt_id": "诺啰路呼尔哈部",
+          "keywords": "隶属",
+          "description": "萨达兰为诺啰路呼尔哈部头目。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "伊扣",
+          "tgt_id": "诺啰路呼尔哈部",
+          "keywords": "隶属",
+          "description": "伊扣为诺啰路呼尔哈部头目。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "扎济喇",
+          "tgt_id": "诺啰路呼尔哈部",
+          "keywords": "隶属",
+          "description": "扎济喇为诺啰路呼尔哈部头目。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "瓦尔禅",
+          "tgt_id": "诺啰路呼尔哈部",
+          "keywords": "隶属",
+          "description": "瓦尔禅为诺啰路呼尔哈部头目。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "伊扎纳",
+          "tgt_id": "黑龙江",
+          "keywords": "隶属",
+          "description": "伊扎纳为黑龙江头目。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "萨克提",
+          "tgt_id": "黑龙江",
+          "keywords": "隶属",
+          "description": "萨克提为黑龙江头目。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "伽期纳",
+          "tgt_id": "黑龙江",
+          "keywords": "隶属",
+          "description": "伽期纳为黑龙江头目。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "鄂哩喀",
+          "tgt_id": "黑龙江",
+          "keywords": "隶属",
+          "description": "鄂哩喀为黑龙江头目。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "康柱",
+          "tgt_id": "黑龙江",
+          "keywords": "隶属",
+          "description": "康柱为黑龙江头目。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "乌扎拉部",
+          "keywords": "征讨",
+          "description": "武巴海奉命率兵征讨乌扎拉部。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "渥赫河",
+          "keywords": "分兵并趋",
+          "description": "武巴海分八旗兵为四路并趋渥赫河。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉思哈",
+          "tgt_id": "瓦尔喀部",
+          "keywords": "征讨",
+          "description": "吉思哈奉命征讨朝鲜接壤之瓦尔喀部。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "瓦尔喀部",
+          "keywords": "征讨",
+          "description": "武巴海奉命征讨朝鲜接壤之瓦尔喀部。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "瓦尔喀部",
+          "tgt_id": "朝鲜",
+          "keywords": "接壤",
+          "description": "瓦尔喀部与朝鲜接壤。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林通志",
+          "tgt_id": "蒙阿圖",
+          "keywords": "记载",
+          "description": "吉林通志卷七记载蒙阿图征讨瓦尔喀部等史事。",
+          "weight": 1.0
+        }
+      ]
+    },
+    "B": {
+      "entities": [
+        {
+          "entity_name": "蒙阿圖",
+          "entity_type": "person",
+          "description": "受命率領官員八員、兵三百人征討瓦爾喀，後自甯古塔遣人奏報俘降男女二千餘人，凱旋時行抱見禮並受諭獎。"
+        },
+        {
+          "entity_name": "瓦爾喀",
+          "entity_type": "organization",
+          "description": "被蒙阿圖率兵征討的部族，後又與朝鮮接壤，由吉思哈、武巴海前往征討。"
+        },
+        {
+          "entity_name": "甯古塔",
+          "entity_type": "location",
+          "description": "蒙阿圖遣人奏報俘降消息的地點。"
+        },
+        {
+          "entity_name": "薩達蘭",
+          "entity_type": "person",
+          "description": "諾囉路呼爾哈部頭目之一，與伊扣扎濟喇瓦爾禪等四頭目來朝貢貂狐猞猁獵水獺皮。"
+        },
+        {
+          "entity_name": "額克",
+          "entity_type": "person",
+          "description": "頭目，與星格攜家來歸。"
+        },
+        {
+          "entity_name": "星格",
+          "entity_type": "person",
+          "description": "頭目，與額克攜家來歸。"
+        },
+        {
+          "entity_name": "黑龍江",
+          "entity_type": "location",
+          "description": "伊扎納、薩克提伽期、納鄂哩喀、康柱五頭目來朝之地區。"
+        },
+        {
+          "entity_name": "康柱",
+          "entity_type": "person",
+          "description": "黑龍江五頭目之一，來朝貢。"
+        },
+        {
+          "entity_name": "大月部",
+          "entity_type": "organization",
+          "description": "托思科、羌圖禮、恰克謨、察球四頭目所屬部族，來朝貢貂狐猞猁獠等皮。"
+        },
+        {
+          "entity_name": "葉赫地",
+          "entity_type": "location",
+          "description": "開國六年十月駕至該地行獵。"
+        },
+        {
+          "entity_name": "烏扎拉部",
+          "entity_type": "organization",
+          "description": "開國七年正月被征討的部族，武巴海率兵征之。"
+        },
+        {
+          "entity_name": "武巴海",
+          "entity_type": "person",
+          "description": "大臣，率兵征烏扎拉部，分八旗兵為四路並趨渥赫河，斬三百三十八人、俘五百餘人；後又與吉思哈征朝鮮接壤之瓦爾喀部。"
+        },
+        {
+          "entity_name": "渥赫河",
+          "entity_type": "location",
+          "description": "武巴海征烏扎拉部時分兵並趨之地，於此斬三百三十八人。"
+        },
+        {
+          "entity_name": "吉思哈",
+          "entity_type": "person",
+          "description": "與武巴海一同被遣征朝鮮接壤之瓦爾喀部。"
+        },
+        {
+          "entity_name": "朝鮮",
+          "entity_type": "organization",
+          "description": "與瓦爾喀部接壤的政權。"
+        },
+        {
+          "entity_name": "東華錄",
+          "entity_type": "content",
+          "description": "記載瓦爾喀部相關內容的典籍。"
+        },
+        {
+          "entity_name": "虎爾哈",
+          "entity_type": "organization",
+          "description": "文中提及的部族名稱。"
+        }
+      ],
+      "relations": [
+        {
+          "src_id": "蒙阿圖",
+          "tgt_id": "瓦爾喀",
+          "keywords": "征討",
+          "description": "蒙阿圖受命率官八員、兵三百人往征瓦爾喀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "蒙阿圖",
+          "tgt_id": "甯古塔",
+          "keywords": "遣人奏報",
+          "description": "蒙阿圖自甯古塔遣人奏報俘降男女二千餘人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "薩達蘭",
+          "tgt_id": "瓦爾喀",
+          "keywords": "來朝貢",
+          "description": "薩達蘭作為諾囉路呼爾哈部頭目之一來朝貢貂狐猞猁獵水獺皮。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "額克",
+          "tgt_id": "星格",
+          "keywords": "攜家來歸",
+          "description": "額克與星格兩位頭目一同攜家來歸。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "康柱",
+          "tgt_id": "黑龍江",
+          "keywords": "來朝貢",
+          "description": "康柱作為黑龍江五頭目之一來朝貢。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "大月部",
+          "tgt_id": "康柱",
+          "keywords": "來朝貢",
+          "description": "大月部托思科等四頭目來朝貢貂狐猞猁獠等皮。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "烏扎拉部",
+          "keywords": "率兵征討",
+          "description": "武巴海率兵征烏扎拉部，分八旗兵為四路並趨渥赫河。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "渥赫河",
+          "keywords": "並趨",
+          "description": "武巴海分兵四路並趨渥赫河，斬三百三十八人、俘五百餘人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉思哈",
+          "tgt_id": "瓦爾喀",
+          "keywords": "征討",
+          "description": "吉思哈與武巴海被遣征朝鮮接壤之瓦爾喀部。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "瓦爾喀",
+          "keywords": "征討",
+          "description": "武巴海與吉思哈一同被遣征朝鮮接壤之瓦爾喀部。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "瓦爾喀",
+          "tgt_id": "朝鮮",
+          "keywords": "接壤",
+          "description": "瓦爾喀部與朝鮮接壤。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "東華錄",
+          "tgt_id": "瓦爾喀",
+          "keywords": "記載",
+          "description": "東華錄記載瓦爾喀部相關內容。",
+          "weight": 1.0
+        }
+      ]
+    }
+  }
+}

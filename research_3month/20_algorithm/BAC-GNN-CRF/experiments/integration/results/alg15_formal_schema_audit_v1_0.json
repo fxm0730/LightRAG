@@ -1,0 +1,204 @@
+{
+  "entity_mapping_equal": true,
+  "formal_entity_count": 15,
+  "formal_relation_count": 35,
+  "missing_relation_codes": [],
+  "extra_relation_codes": [],
+  "relation_name_conflicts": [],
+  "draft_status": "pending_semantic_review",
+  "semantic_approval": false,
+  "formal_entities": {
+    "人物": "Person",
+    "族群": "EthnicGroup",
+    "社会群体": "SocialGroup",
+    "组织机构": "Organization",
+    "地点": "Place",
+    "时间": "TimeEntity",
+    "节令": "CalendarFestival",
+    "历史事件": "HistoricalEvent",
+    "文化习俗": "CulturalPractice",
+    "制度": "InstitutionalSystem",
+    "职官": "OfficialPosition",
+    "信仰对象": "BeliefEntity",
+    "物质对象": "PhysicalThing",
+    "文献与作品": "Document",
+    "文献记载": "TextualRecord"
+  },
+  "formal_relations": {
+    "HAS_ETHNIC_AFFILIATION": {
+      "name": "族群归属",
+      "direction": "人物／社会群体 → 族群",
+      "definition": "文献明确记述的族属。"
+    },
+    "AFFILIATED_WITH": {
+      "name": "组织隶属",
+      "direction": "人物／组织机构 → 组织机构",
+      "definition": "成员归属或上下级组织关系。"
+    },
+    "HOLDS_OFFICE": {
+      "name": "担任职官",
+      "direction": "人物 → 制度与职官",
+      "definition": "人物担任某项官职。"
+    },
+    "HAS_NATIVE_PLACE": {
+      "name": "籍贯为",
+      "direction": "人物 → 地点",
+      "definition": "人物的籍贯，不与出生地、居住地混同。"
+    },
+    "HAS_PARENT": {
+      "name": "父母为",
+      "direction": "人物 → 人物",
+      "definition": "子女指向父亲或母亲，具体身份随关系保存。"
+    },
+    "HAS_SPOUSE": {
+      "name": "配偶为",
+      "direction": "人物 → 人物",
+      "definition": "文献明确记述的婚姻关系。"
+    },
+    "DISTRIBUTED_IN": {
+      "name": "分布于",
+      "direction": "族群／社会群体 → 地点",
+      "definition": "某一时期的居住或分布地域。"
+    },
+    "ADMINISTRATIVELY_WITHIN": {
+      "name": "行政隶属",
+      "direction": "地点 → 地点",
+      "definition": "历史行政区之间的隶属关系。"
+    },
+    "LOCATED_IN": {
+      "name": "位于",
+      "direction": "地点／组织机构／物质对象 → 地点",
+      "definition": "地理位置或所在地点。"
+    },
+    "PARTICIPATES_IN": {
+      "name": "参与",
+      "direction": "人物／族群／社会群体／组织机构 → 历史事件／文化习俗",
+      "definition": "实际参加某事件或文化实践。"
+    },
+    "OCCURS_AT": {
+      "name": "发生地点",
+      "direction": "历史事件 → 地点",
+      "definition": "具体事件的发生地。"
+    },
+    "OCCURS_DURING": {
+      "name": "发生时间",
+      "direction": "历史事件 → 时间与节令",
+      "definition": "具体事件的发生时间。"
+    },
+    "PRACTICES_CUSTOM": {
+      "name": "实行习俗",
+      "direction": "族群／社会群体／组织机构 → 文化习俗",
+      "definition": "文献记述某主体实行某种习俗。"
+    },
+    "CUSTOM_PRACTICED_IN": {
+      "name": "习俗适用地域",
+      "direction": "文化习俗 → 地点",
+      "definition": "有正文依据的习俗流行或实行地域。"
+    },
+    "ASSOCIATED_WITH_CALENDAR": {
+      "name": "关联节令",
+      "direction": "文化习俗 → 时间与节令",
+      "definition": "习俗与节日、日期或季节的联系。"
+    },
+    "APPLIES_DURING": {
+      "name": "适用时期",
+      "direction": "文化习俗／制度与职官 → 时间与节令",
+      "definition": "某种做法、制度或官职所适用的历史时期。"
+    },
+    "FOLLOWS_INSTITUTION": {
+      "name": "遵循制度",
+      "direction": "人物／社会群体／组织机构／文化习俗 → 制度与职官",
+      "definition": "明确遵循某种制度或规范。"
+    },
+    "USES_OBJECT": {
+      "name": "使用物品",
+      "direction": "文化习俗／历史事件 → 物质对象",
+      "definition": "活动中实际使用的物品，保留用途等限定。"
+    },
+    "WORSHIPS": {
+      "name": "祭祀对象",
+      "direction": "文化习俗 → 信仰对象／人物／社会群体",
+      "definition": "活动祭祀或祈请的对象，祖先不自动归为神灵。"
+    },
+    "INVOLVES_WORK": {
+      "name": "涉及作品",
+      "direction": "文化习俗 → 文献与作品",
+      "definition": "活动中唱诵、讲述、引用或使用的作品。"
+    },
+    "PRODUCES": {
+      "name": "出产",
+      "direction": "地点 → 物质对象",
+      "definition": "文献明确记述的地方物产。"
+    },
+    "MADE_OF": {
+      "name": "由材料制成",
+      "direction": "物质对象 → 物质对象",
+      "definition": "器物与其制作材料之间的关系。"
+    },
+    "HAS_COMPONENT_ACTIVITY": {
+      "name": "包含环节",
+      "direction": "文化习俗 → 文化习俗；历史事件 → 历史事件",
+      "definition": "活动或事件的组成关系，不表示实体类型的子类关系。"
+    },
+    "ETHNIC_ORIGIN_CLAIM": {
+      "name": "族群源出",
+      "direction": "族群 → 族群／社会群体／地点",
+      "definition": "文献提出的族群源流说法，保留其记述性质与出处。"
+    },
+    "CREATES_WORK": {
+      "name": "编撰或创作",
+      "direction": "人物／组织机构 → 文献与作品",
+      "definition": "编纂、撰写或创作关系，具体职责随关系保存。"
+    },
+    "CITES": {
+      "name": "引用",
+      "direction": "文献与作品 → 文献与作品",
+      "definition": "一部文献明确引用另一文献或作品。"
+    },
+    "EXCERPTED_IN": {
+      "name": "摘录见于",
+      "direction": "文献与作品 → 文献与作品",
+      "definition": "原文献的部分内容被收入另一文献或汇编。"
+    },
+    "EDITION_OF": {
+      "name": "版本属于",
+      "direction": "文献与作品 → 文献与作品",
+      "definition": "具体版本指向其所属作品，须有书目依据。"
+    },
+    "RECORDED_IN": {
+      "name": "记载于",
+      "direction": "被记述的实体 → 文献与作品",
+      "definition": "表示文献记述了该对象，不直接证明相关说法成立。"
+    },
+    "FROM_DOCUMENT": {
+      "name": "出自文献",
+      "direction": "文献记载 → 文献与作品",
+      "definition": "指明该条记载的直接来源及版本。"
+    },
+    "DESCRIBES": {
+      "name": "记述对象",
+      "direction": "文献记载 → 所述实体",
+      "definition": "指明该条记载具体描述的对象。"
+    },
+    "HAS_SOURCE_REGION": {
+      "name": "来源地域",
+      "direction": "文献记载 → 地点",
+      "definition": "文献题名或编排提供的来源地域背景。"
+    },
+    "HAS_APPLICABLE_PLACE": {
+      "name": "记载适用地域",
+      "direction": "文献记载 → 地点",
+      "definition": "原文明确支持的适用地域，与来源地域分开。"
+    },
+    "HAS_APPLICABLE_TIME": {
+      "name": "记载适用时间",
+      "direction": "文献记载 → 时间与节令",
+      "definition": "该条内容适用或描述的时间，不以版本年份代替。"
+    },
+    "CONCERNS_GROUP": {
+      "name": "记载涉及人群",
+      "direction": "文献记载 → 族群／社会群体",
+      "definition": "限定该条描述所针对的人群，不自动表示实际参与。"
+    }
+  }
+}

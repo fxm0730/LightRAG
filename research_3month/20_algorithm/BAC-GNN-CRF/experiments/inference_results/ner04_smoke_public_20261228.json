@@ -1,0 +1,42 @@
+{
+  "publication_kind": "public_projection",
+  "original_filename": "ner04_smoke_20261228_110911_589250.json",
+  "original_sha256": "8d98630440f9fe8fa79e2331f8e241efd4ecfba2e43c83321fc41ad12b3444d1",
+  "raw_pages_included": false,
+  "raw_llm_prompts_or_responses_included": false,
+  "data": {
+    "model": "NER-04",
+    "validation": "SMOKE_PASS",
+    "test_set_used": false,
+    "entities": [
+      {
+        "name": "奉天",
+        "type": "LOC",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "name": "吉",
+        "type": "LOC",
+        "start": 5,
+        "end": 6
+      }
+    ],
+    "bio_tags": [
+      "B-LOC",
+      "I-LOC",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  }
+}

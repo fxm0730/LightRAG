@@ -1,0 +1,536 @@
+{
+  "publication_kind": "public_projection",
+  "original_filename": "comparison.json",
+  "original_sha256": "fca4ea96e41f2af0f7b67fa01d0c6658639a149316dd360a6aee3b164691541b",
+  "raw_pages_included": false,
+  "raw_llm_prompts_or_responses_included": false,
+  "data": {
+    "source_id": "jilin_tongzhi_0018_p0040-chunk-000",
+    "file_path": "0018_p0040.txt",
+    "source_sha256": "872e9152870eec89ac4d209d2b67d7d60ba764308f8c006b3fe44bcc1e1b4f20",
+    "status": "BOTH_NATIVE_ARMS_PASS",
+    "A": {
+      "entities": [
+        {
+          "entity_name": "吉林通志圖例",
+          "entity_type": "content",
+          "description": "吉林通志中的图例部分，说明吉林地区舆图的绘制原则、分幅方式与比例尺，包括总图二幅、旧界图与新界图各一幅，以及各府、州、县、厅分图。"
+        },
+        {
+          "entity_name": "吉林",
+          "entity_type": "location",
+          "description": "幅员辽阔、方数千里，划分为十二个区域，设有吉林府、长春府、伯都讷、宾州、五常、双城、甯古塔、三姓、珲春等行政与驻防单位。"
+        },
+        {
+          "entity_name": "吉林府",
+          "entity_type": "location",
+          "description": "吉林将军治所所在地，地位如同盛京之奉天，为分图之首，下辖伊通州、敦化县。"
+        },
+        {
+          "entity_name": "盛京",
+          "entity_type": "location",
+          "description": "奉天所在地，吉林府将军治所与之类比。"
+        },
+        {
+          "entity_name": "奉天",
+          "entity_type": "location",
+          "description": "盛京的别称，吉林府将军治所与之类比。"
+        },
+        {
+          "entity_name": "伊通州",
+          "entity_type": "location",
+          "description": "吉林府所属州，设有分图。"
+        },
+        {
+          "entity_name": "敦化县",
+          "entity_type": "location",
+          "description": "吉林府所属县，设有分图。"
+        },
+        {
+          "entity_name": "长春府",
+          "entity_type": "location",
+          "description": "吉林地区府级单位，虽建府号而不置倚郭之县，图与州县同，下辖农安县。"
+        },
+        {
+          "entity_name": "农安县",
+          "entity_type": "location",
+          "description": "长春府所属县，设有分图。"
+        },
+        {
+          "entity_name": "伯都讷",
+          "entity_type": "location",
+          "description": "吉林地区厅级单位，不隶属于府，事皆专达分巡道，设有分图。"
+        },
+        {
+          "entity_name": "宾州",
+          "entity_type": "location",
+          "description": "吉林地区厅级单位，不隶属于府，设有分图。"
+        },
+        {
+          "entity_name": "五常",
+          "entity_type": "location",
+          "description": "吉林地区厅级单位，不隶属于府，设有分图。"
+        },
+        {
+          "entity_name": "双城",
+          "entity_type": "location",
+          "description": "吉林地区厅级单位，不隶属于府，设有分图。"
+        },
+        {
+          "entity_name": "分巡道",
+          "entity_type": "organization",
+          "description": "吉林地区行政机构，四厅不隶属于府而事皆专达分巡道。"
+        },
+        {
+          "entity_name": "阿勒楚喀",
+          "entity_type": "location",
+          "description": "吉林地区驻防单位，与府厅同地者载入各府厅之内。"
+        },
+        {
+          "entity_name": "甯古塔",
+          "entity_type": "location",
+          "description": "专城驻守之地，不隶属于府厅，设有分图，广袤千余里。"
+        },
+        {
+          "entity_name": "三姓",
+          "entity_type": "location",
+          "description": "专城驻守之地，不隶属于府厅，设有分图，广袤千余里。"
+        },
+        {
+          "entity_name": "珲春",
+          "entity_type": "location",
+          "description": "专城驻守之地，不隶属于府厅，设有分图，广袤千余里。"
+        },
+        {
+          "entity_name": "副都统",
+          "entity_type": "organization",
+          "description": "全制甯古塔、三姓、珲春等地，其体与州县同。"
+        },
+        {
+          "entity_name": "皇朝文獻通考",
+          "entity_type": "content",
+          "description": "文献典籍，载有奉天、锦州两府附载驻防之例，吉林伯都讷、阿勒楚喀驻防载入各府厅之内即依此例。"
+        },
+        {
+          "entity_name": "裴氏分率之义",
+          "entity_type": "concept",
+          "description": "舆图绘制中十里开方的分率原则，府图视州县应略。"
+        },
+        {
+          "entity_name": "直隶州",
+          "entity_type": "concept",
+          "description": "内地行政区划类型，吉林、长春虽建府号而不置倚郭之县，与所属各领疆土如内地之直隶州。"
+        }
+      ],
+      "relations": [
+        {
+          "src_id": "吉林通志圖例",
+          "tgt_id": "吉林",
+          "keywords": "描述对象,绘制说明",
+          "description": "吉林通志圖例说明吉林地区舆图的绘制原则与分幅方式。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林",
+          "tgt_id": "吉林府",
+          "keywords": "包含,行政隶属",
+          "description": "吉林地区设有吉林府，吉林府为吉林将军治所所在地。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林府",
+          "tgt_id": "盛京",
+          "keywords": "类比,地位相当",
+          "description": "吉林府将军治所地位如同盛京之奉天。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "盛京",
+          "tgt_id": "奉天",
+          "keywords": "别称",
+          "description": "盛京即奉天。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林府",
+          "tgt_id": "伊通州",
+          "keywords": "下辖,行政隶属",
+          "description": "伊通州为吉林府所属州，设有分图。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林府",
+          "tgt_id": "敦化县",
+          "keywords": "下辖,行政隶属",
+          "description": "敦化县为吉林府所属县，设有分图。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林",
+          "tgt_id": "长春府",
+          "keywords": "包含,行政隶属",
+          "description": "吉林地区设有长春府。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "长春府",
+          "tgt_id": "农安县",
+          "keywords": "下辖,行政隶属",
+          "description": "农安县为长春府所属县，设有分图。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林",
+          "tgt_id": "伯都讷",
+          "keywords": "包含,行政隶属",
+          "description": "伯都讷为吉林地区厅级单位，设有分图。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林",
+          "tgt_id": "宾州",
+          "keywords": "包含,行政隶属",
+          "description": "宾州为吉林地区厅级单位，设有分图。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林",
+          "tgt_id": "五常",
+          "keywords": "包含,行政隶属",
+          "description": "五常为吉林地区厅级单位，设有分图。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林",
+          "tgt_id": "双城",
+          "keywords": "包含,行政隶属",
+          "description": "双城为吉林地区厅级单位，设有分图。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "伯都讷",
+          "tgt_id": "分巡道",
+          "keywords": "专达,行政隶属",
+          "description": "伯都讷不隶属于府，事皆专达分巡道。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "宾州",
+          "tgt_id": "分巡道",
+          "keywords": "专达,行政隶属",
+          "description": "宾州不隶属于府，事皆专达分巡道。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "五常",
+          "tgt_id": "分巡道",
+          "keywords": "专达,行政隶属",
+          "description": "五常不隶属于府，事皆专达分巡道。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "双城",
+          "tgt_id": "分巡道",
+          "keywords": "专达,行政隶属",
+          "description": "双城不隶属于府，事皆专达分巡道。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "阿勒楚喀",
+          "tgt_id": "吉林府",
+          "keywords": "驻防载入",
+          "description": "阿勒楚喀驻防与府厅同地者载入各府厅之内。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林",
+          "tgt_id": "甯古塔",
+          "keywords": "包含,专城驻守",
+          "description": "甯古塔为专城驻守之地，不隶属于府厅，设有分图。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林",
+          "tgt_id": "三姓",
+          "keywords": "包含,专城驻守",
+          "description": "三姓为专城驻守之地，不隶属于府厅，设有分图。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林",
+          "tgt_id": "珲春",
+          "keywords": "包含,专城驻守",
+          "description": "珲春为专城驻守之地，不隶属于府厅，设有分图。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "副都统",
+          "tgt_id": "甯古塔",
+          "keywords": "全制,管辖",
+          "description": "副都统全制甯古塔之地。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "副都统",
+          "tgt_id": "三姓",
+          "keywords": "全制,管辖",
+          "description": "副都统全制三姓之地。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "副都统",
+          "tgt_id": "珲春",
+          "keywords": "全制,管辖",
+          "description": "副都统全制珲春之地。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林通志圖例",
+          "tgt_id": "皇朝文獻通考",
+          "keywords": "引用,依据",
+          "description": "吉林通志圖例依皇朝文獻通考奉天锦州两府附载驻防之例。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林通志圖例",
+          "tgt_id": "裴氏分率之义",
+          "keywords": "采用,绘图原则",
+          "description": "吉林通志圖例采用十里开方的裴氏分率之义。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林府",
+          "tgt_id": "直隶州",
+          "keywords": "类比",
+          "description": "吉林、长春虽建府号而不置倚郭之县，与所属各领疆土如内地之直隶州。",
+          "weight": 1.0
+        }
+      ]
+    },
+    "B": {
+      "entities": [
+        {
+          "entity_name": "吉林通志圖例",
+          "entity_type": "content",
+          "description": "《吉林通志》所附的图例说明，阐述吉林舆图的绘制原则、分幅方式与比例尺。"
+        },
+        {
+          "entity_name": "吉林",
+          "entity_type": "location",
+          "description": "幅员辽阔、方数千里，划分为十二个区，是舆图所绘的主体地域。"
+        },
+        {
+          "entity_name": "盛京",
+          "entity_type": "location",
+          "description": "与奉天相对应的旧称，吉林府将军治所被比作盛京之奉天。"
+        },
+        {
+          "entity_name": "奉天",
+          "entity_type": "location",
+          "description": "盛京的对应称谓，吉林府将军治所与之相类比。"
+        },
+        {
+          "entity_name": "吉林府",
+          "entity_type": "location",
+          "description": "吉林将军治所所在，为分图之首，其图与州县级图相同。"
+        },
+        {
+          "entity_name": "伊通州",
+          "entity_type": "location",
+          "description": "吉林府所属州，其分图列于吉林府图之后。"
+        },
+        {
+          "entity_name": "敦化縣",
+          "entity_type": "location",
+          "description": "吉林府所属县，其分图列于吉林府图之后。"
+        },
+        {
+          "entity_name": "長春府",
+          "entity_type": "location",
+          "description": "虽建府号而不置倚郭之县，其图与州县级图相同。"
+        },
+        {
+          "entity_name": "農安縣",
+          "entity_type": "location",
+          "description": "长春府所属县，其分图列于长春府图之后。"
+        },
+        {
+          "entity_name": "伯都訥",
+          "entity_type": "location",
+          "description": "吉林所属四处之一，各设分图一幅，每方十里。"
+        },
+        {
+          "entity_name": "賓州",
+          "entity_type": "location",
+          "description": "吉林所属四处之一，各设分图一幅，每方十里。"
+        },
+        {
+          "entity_name": "五常",
+          "entity_type": "location",
+          "description": "吉林所属四处之一，各设分图一幅，每方十里。"
+        },
+        {
+          "entity_name": "雙城",
+          "entity_type": "location",
+          "description": "吉林所属四处之一，各设分图一幅，每方十里。"
+        },
+        {
+          "entity_name": "阿勒楚喀",
+          "entity_type": "location",
+          "description": "吉林驻防之地，与府厅同地者载入各府厅之内。"
+        },
+        {
+          "entity_name": "甯古塔",
+          "entity_type": "location",
+          "description": "专城驻守、不属府厅之地，列于分图之后。"
+        },
+        {
+          "entity_name": "三姓",
+          "entity_type": "location",
+          "description": "专城驻守、不属府厅之地，列于分图之后。"
+        },
+        {
+          "entity_name": "琿春",
+          "entity_type": "location",
+          "description": "专城驻守、不属府厅之地，列于分图之后。"
+        },
+        {
+          "entity_name": "皇朝文獻通考",
+          "entity_type": "content",
+          "description": "记载奉天、锦州两府附载驻防之例的文献，为吉林舆图体例所援引。"
+        },
+        {
+          "entity_name": "錦州",
+          "entity_type": "location",
+          "description": "《皇朝文献通考》中与奉天并列、附载驻防之例的府。"
+        },
+        {
+          "entity_name": "副都統",
+          "entity_type": "other",
+          "description": "全制专城驻守之地的官职，其地无分城，体例与州县相同。"
+        }
+      ],
+      "relations": [
+        {
+          "src_id": "吉林通志圖例",
+          "tgt_id": "吉林",
+          "keywords": "描述对象,绘制舆图",
+          "description": "《吉林通志》图例说明吉林幅员辽阔、划分为十二区并别为之图附于书后。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林府",
+          "tgt_id": "盛京",
+          "keywords": "类比,治所对应",
+          "description": "吉林府将军治所被比作盛京之奉天。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林府",
+          "tgt_id": "奉天",
+          "keywords": "类比,治所对应",
+          "description": "吉林府将军治所被比作盛京之奉天。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林府",
+          "tgt_id": "伊通州",
+          "keywords": "管辖,所属",
+          "description": "伊通州为吉林府所属州，其分图列于吉林府图之后。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林府",
+          "tgt_id": "敦化縣",
+          "keywords": "管辖,所属",
+          "description": "敦化县为吉林府所属县，其分图列于吉林府图之后。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "長春府",
+          "tgt_id": "農安縣",
+          "keywords": "管辖,所属",
+          "description": "农安县为长春府所属县，其分图列于长春府图之后。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林",
+          "tgt_id": "伯都訥",
+          "keywords": "管辖,分图",
+          "description": "伯都讷为吉林所属四处之一，各设分图一幅。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林",
+          "tgt_id": "賓州",
+          "keywords": "管辖,分图",
+          "description": "宾州为吉林所属四处之一，各设分图一幅。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林",
+          "tgt_id": "五常",
+          "keywords": "管辖,分图",
+          "description": "五常为吉林所属四处之一，各设分图一幅。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林",
+          "tgt_id": "雙城",
+          "keywords": "管辖,分图",
+          "description": "双城为吉林所属四处之一，各设分图一幅。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林",
+          "tgt_id": "阿勒楚喀",
+          "keywords": "驻防,同地",
+          "description": "阿勒楚喀为吉林驻防之地，与府厅同地者载入各府厅之内。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林通志圖例",
+          "tgt_id": "皇朝文獻通考",
+          "keywords": "援引,体例依据",
+          "description": "图例援引《皇朝文献通考》中奉天、锦州两府附载驻防之例。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "皇朝文獻通考",
+          "tgt_id": "奉天",
+          "keywords": "记载,附载驻防",
+          "description": "《皇朝文献通考》记载奉天、锦州两府附载驻防之例。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "皇朝文獻通考",
+          "tgt_id": "錦州",
+          "keywords": "记载,附载驻防",
+          "description": "《皇朝文献通考》记载奉天、锦州两府附载驻防之例。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "副都統",
+          "tgt_id": "甯古塔",
+          "keywords": "驻守,全制其地",
+          "description": "副都统全制专城驻守之地，甯古塔为其一。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "副都統",
+          "tgt_id": "三姓",
+          "keywords": "驻守,全制其地",
+          "description": "副都统全制专城驻守之地，三姓为其一。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "副都統",
+          "tgt_id": "琿春",
+          "keywords": "驻守,全制其地",
+          "description": "副都统全制专城驻守之地，珲春为其一。",
+          "weight": 1.0
+        }
+      ]
+    }
+  }
+}

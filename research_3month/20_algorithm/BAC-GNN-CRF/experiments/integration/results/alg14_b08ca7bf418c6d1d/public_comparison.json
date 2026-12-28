@@ -1,0 +1,56 @@
+{
+  "publication_kind": "public_projection",
+  "original_filename": "comparison.json",
+  "original_sha256": "bcc9cb5a938ca837fde3238b61dd3467c847c3655fe3ff83d4df19190fcd8a63",
+  "raw_pages_included": false,
+  "raw_llm_prompts_or_responses_included": false,
+  "data": {
+    "status": "BOTH_NATIVE_ARMS_PASS",
+    "A": {
+      "entities": [
+        {
+          "entity_name": "奉天圍場",
+          "entity_type": "location",
+          "description": "奉天圍場是一處圍場，其地界與吉林圍場毗連。"
+        },
+        {
+          "entity_name": "吉林圍場",
+          "entity_type": "location",
+          "description": "吉林圍場是一處圍場，其地界與奉天圍場毗連。"
+        }
+      ],
+      "relations": [
+        {
+          "src_id": "奉天圍場",
+          "tgt_id": "吉林圍場",
+          "keywords": "地界毗連",
+          "description": "奉天圍場與吉林圍場的地界相互毗連。",
+          "weight": 1.0
+        }
+      ]
+    },
+    "B": {
+      "entities": [
+        {
+          "entity_name": "奉天圍場",
+          "entity_type": "location",
+          "description": "奉天圍場是位於奉天的一處圍場，其地界與吉林圍場毗連。"
+        },
+        {
+          "entity_name": "吉林圍場",
+          "entity_type": "location",
+          "description": "吉林圍場是位於吉林的一處圍場，其地界與奉天圍場毗連。"
+        }
+      ],
+      "relations": [
+        {
+          "src_id": "奉天圍場",
+          "tgt_id": "吉林圍場",
+          "keywords": "地界毗連",
+          "description": "奉天圍場與吉林圍場的地界相互毗連。",
+          "weight": 1.0
+        }
+      ]
+    }
+  }
+}

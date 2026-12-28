@@ -1,0 +1,74 @@
+{
+  "task": "ALG-15.1-15.3",
+  "source_kind": "synthetic_smoke_test",
+  "baseline": {
+    "entity_count": 2,
+    "relation_count": 1,
+    "entities": [
+      [
+        "吉林圍場",
+        "location"
+      ],
+      [
+        "奉天圍場",
+        "location"
+      ]
+    ],
+    "relations": [
+      [
+        "奉天圍場",
+        "吉林圍場",
+        "地界毗連"
+      ]
+    ],
+    "missing_endpoints": [],
+    "entity_evidence": [
+      {
+        "name": "吉林圍場",
+        "exact_match": true
+      },
+      {
+        "name": "奉天圍場",
+        "exact_match": true
+      }
+    ]
+  },
+  "guided": {
+    "entity_count": 2,
+    "relation_count": 1,
+    "entities": [
+      [
+        "吉林圍場",
+        "location"
+      ],
+      [
+        "奉天圍場",
+        "location"
+      ]
+    ],
+    "relations": [
+      [
+        "奉天圍場",
+        "吉林圍場",
+        "地界毗連"
+      ]
+    ],
+    "missing_endpoints": [],
+    "entity_evidence": [
+      {
+        "name": "吉林圍場",
+        "exact_match": true
+      },
+      {
+        "name": "奉天圍場",
+        "exact_match": true
+      }
+    ]
+  },
+  "same_entities": true,
+  "same_relations": true,
+  "formal_schema_validation": "PENDING",
+  "manual_semantic_review": "PENDING",
+  "performance_gain_proven": false,
+  "formal_graph_modified": false
+}

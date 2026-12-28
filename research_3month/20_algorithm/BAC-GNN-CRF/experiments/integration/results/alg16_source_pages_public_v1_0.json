@@ -1,0 +1,148 @@
+{
+  "publication_kind": "public_projection",
+  "original_filename": "alg16_source_pages_v1_0.json",
+  "original_sha256": "9dc2603ced626873168f1ca72c9ed0762ef667175515dc714f4e513cab57d1e0",
+  "raw_pages_included": false,
+  "raw_llm_prompts_or_responses_included": false,
+  "data": {
+    "located_source_count": 11,
+    "sources": [
+      {
+        "source_id": "jilin_tongzhi_0018_p0040-chunk-000",
+        "file_path": "0018_p0040.txt",
+        "source_sha256": "872e9152870eec89ac4d209d2b67d7d60ba764308f8c006b3fe44bcc1e1b4f20",
+        "sample_ids": [
+          "PILOT-003"
+        ],
+        "text_length": 457,
+        "page_file_located": true,
+        "exact_original_chunk_verified": false,
+        "gold_standard": false
+      },
+      {
+        "source_id": "jilin_tongzhi_0018_p0061-chunk-000",
+        "file_path": "0018_p0061.txt",
+        "source_sha256": "6ec679b58653c02d59015fdb8c6167804ebe45ada50061720df581c7eeaae1b8",
+        "sample_ids": [
+          "PILOT-004"
+        ],
+        "text_length": 454,
+        "page_file_located": true,
+        "exact_original_chunk_verified": false,
+        "gold_standard": false
+      },
+      {
+        "source_id": "jilin_tongzhi_0018_p0066-chunk-000",
+        "file_path": "0018_p0066.txt",
+        "source_sha256": "5900691c6a02f67a7d32e0343f828df29b16069899170d88c71839b350265945",
+        "sample_ids": [
+          "PILOT-005"
+        ],
+        "text_length": 460,
+        "page_file_located": true,
+        "exact_original_chunk_verified": false,
+        "gold_standard": false
+      },
+      {
+        "source_id": "jilin_tongzhi_0018_p0069-chunk-000",
+        "file_path": "0018_p0069.txt",
+        "source_sha256": "24b2b08e4915574fb2dd279841cc7a725dcfa342fbd686f4b0ac96be8bb4f617",
+        "sample_ids": [
+          "PILOT-005"
+        ],
+        "text_length": 506,
+        "page_file_located": true,
+        "exact_original_chunk_verified": false,
+        "gold_standard": false
+      },
+      {
+        "source_id": "jilin_tongzhi_0018_p0286-chunk-000",
+        "file_path": "0018_p0286.txt",
+        "source_sha256": "7e071b8282dc8b0ecb297ac372c23087d4369837a1eb07fc17cb400ccaf9f0b1",
+        "sample_ids": [
+          "PILOT-004",
+          "PILOT-009"
+        ],
+        "text_length": 424,
+        "page_file_located": true,
+        "exact_original_chunk_verified": false,
+        "gold_standard": false
+      },
+      {
+        "source_id": "jilin_tongzhi_0018_p0287-chunk-000",
+        "file_path": "0018_p0287.txt",
+        "source_sha256": "d182660caf9daca88ddb19ff13488192155b78d6c1915239dbf3bf9230d16f80",
+        "sample_ids": [
+          "PILOT-006",
+          "PILOT-007"
+        ],
+        "text_length": 407,
+        "page_file_located": true,
+        "exact_original_chunk_verified": false,
+        "gold_standard": false
+      },
+      {
+        "source_id": "jilin_tongzhi_0018_p0288-chunk-000",
+        "file_path": "0018_p0288.txt",
+        "source_sha256": "3c99e7310852557058fde2b256a2e2caa3068c4b292ad1b117739ba310cf9071",
+        "sample_ids": [
+          "PILOT-005",
+          "PILOT-010"
+        ],
+        "text_length": 474,
+        "page_file_located": true,
+        "exact_original_chunk_verified": false,
+        "gold_standard": false
+      },
+      {
+        "source_id": "jilin_tongzhi_0018_p0289-chunk-000",
+        "file_path": "0018_p0289.txt",
+        "source_sha256": "d122788748a668590fb74d13f5d211a70c0d4549aa1298247d951562f08f7fb5",
+        "sample_ids": [
+          "PILOT-008"
+        ],
+        "text_length": 449,
+        "page_file_located": true,
+        "exact_original_chunk_verified": false,
+        "gold_standard": false
+      },
+      {
+        "source_id": "jilin_tongzhi_0018_p0290-chunk-000",
+        "file_path": "0018_p0290.txt",
+        "source_sha256": "ce36c5013f4d3fa3e73c269a66b8c74f3ee9a9f6d00d26f2605b81c2a8ecf9d6",
+        "sample_ids": [
+          "PILOT-007"
+        ],
+        "text_length": 468,
+        "page_file_located": true,
+        "exact_original_chunk_verified": false,
+        "gold_standard": false
+      },
+      {
+        "source_id": "jilin_tongzhi_0018_p0293-chunk-000",
+        "file_path": "0018_p0293.txt",
+        "source_sha256": "5eab71ba595f0e90fb48a675467b6060a6cf9a7858d5281c6fc99e58d478e9b7",
+        "sample_ids": [
+          "PILOT-001"
+        ],
+        "text_length": 467,
+        "page_file_located": true,
+        "exact_original_chunk_verified": false,
+        "gold_standard": false
+      },
+      {
+        "source_id": "jilin_tongzhi_0018_p0294-chunk-000",
+        "file_path": "0018_p0294.txt",
+        "source_sha256": "b04488958304b7bf27960ac9746d77a814c6a46e37900c8570314667863448ce",
+        "sample_ids": [
+          "PILOT-002",
+          "PILOT-003"
+        ],
+        "text_length": 429,
+        "page_file_located": true,
+        "exact_original_chunk_verified": false,
+        "gold_standard": false
+      }
+    ]
+  }
+}

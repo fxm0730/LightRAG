@@ -1,0 +1,841 @@
+{
+  "publication_kind": "public_projection",
+  "original_filename": "comparison.json",
+  "original_sha256": "46f42e71dce48c34d95b220be84972d4e6bc45f1a142779de462ec4b0c9e0da0",
+  "raw_pages_included": false,
+  "raw_llm_prompts_or_responses_included": false,
+  "data": {
+    "source_id": "jilin_tongzhi_0018_p0290-chunk-000",
+    "file_path": "0018_p0290.txt",
+    "source_sha256": "ce36c5013f4d3fa3e73c269a66b8c74f3ee9a9f6d00d26f2605b81c2a8ecf9d6",
+    "status": "BOTH_NATIVE_ARMS_PASS",
+    "A": {
+      "entities": [
+        {
+          "entity_name": "甯古塔",
+          "entity_type": "location",
+          "description": "清代东北边防重镇，甯古塔守将武巴海率兵自此出发追缉逃人。"
+        },
+        {
+          "entity_name": "武巴海",
+          "entity_type": "person",
+          "description": "甯古塔守将，率甯古塔兵四十五人追缉逃人，与锡特库等会合后围攻逃人，攻杀九十四人、生擒八十七人。"
+        },
+        {
+          "entity_name": "噶爾糾",
+          "entity_type": "person",
+          "description": "正黄旗牛衆章京，执信牌率卦勒察兵沿乌拉地方追缉逃人。"
+        },
+        {
+          "entity_name": "博羅",
+          "entity_type": "person",
+          "description": "蒙古衙门拨什库，执信牌前往科尔沁部，令土谢图亲王巴达哩、卓哩克图亲王武克善发兵追缉逃人并防失牲畜。"
+        },
+        {
+          "entity_name": "科爾沁部",
+          "entity_type": "organization",
+          "description": "蒙古部落，受蒙古衙门拨什库博罗传令发兵追缉逃人。"
+        },
+        {
+          "entity_name": "土謝圖親王巴達哩",
+          "entity_type": "person",
+          "description": "科尔沁部亲王，奉令发兵追缉逃人。"
+        },
+        {
+          "entity_name": "卓哩克圖親王武克善",
+          "entity_type": "person",
+          "description": "科尔沁部亲王，奉令发兵追缉逃人。"
+        },
+        {
+          "entity_name": "錫特庫",
+          "entity_type": "person",
+          "description": "率二十二人追踪逃人踪迹，自多尔博库地方行至乌拉驻防边城，与武巴海会合。"
+        },
+        {
+          "entity_name": "多爾博庫",
+          "entity_type": "location",
+          "description": "锡特库等追踪逃人踪迹的出发地点。"
+        },
+        {
+          "entity_name": "烏拉",
+          "entity_type": "location",
+          "description": "设有驻防边城的地方，锡特库等行至此处与武巴海会合，噶尔纠亦率兵沿乌拉地方追缉。"
+        },
+        {
+          "entity_name": "溫多",
+          "entity_type": "location",
+          "description": "武巴海等围困逃人的地点，谕降不从后攻杀九十四人、生擒八十七人。"
+        },
+        {
+          "entity_name": "葉雷",
+          "entity_type": "person",
+          "description": "逃人首领，闻知追兵后杀其妻子遁入山中，被追兵射杀。"
+        },
+        {
+          "entity_name": "吉林通志",
+          "entity_type": "content",
+          "description": "记载相关史事的志书，卷七载有此事。"
+        },
+        {
+          "entity_name": "瓦爾喀",
+          "entity_type": "location",
+          "description": "征讨目标地区，诸将征瓦尔喀后奏捷。"
+        },
+        {
+          "entity_name": "太宗",
+          "entity_type": "person",
+          "description": "于朝鲜军营遣外藩科尔沁、扎噜特、敖汉、奈曼诸部兵出朝鲜咸镜道往征瓦尔喀。"
+        },
+        {
+          "entity_name": "朝鮮",
+          "entity_type": "location",
+          "description": "太宗驻军营之地，外藩诸部兵由此出咸镜道往征瓦尔喀。"
+        },
+        {
+          "entity_name": "咸鏡道",
+          "entity_type": "location",
+          "description": "朝鲜道名，外藩诸部兵经此往征瓦尔喀。"
+        },
+        {
+          "entity_name": "科爾沁",
+          "entity_type": "organization",
+          "description": "外藩部落之一，奉太宗之命出兵征瓦尔喀。"
+        },
+        {
+          "entity_name": "扎嚕特",
+          "entity_type": "organization",
+          "description": "外藩部落之一，奉太宗之命出兵征瓦尔喀。"
+        },
+        {
+          "entity_name": "敖漢",
+          "entity_type": "organization",
+          "description": "外藩部落之一，奉太宗之命出兵征瓦尔喀。"
+        },
+        {
+          "entity_name": "奈曼",
+          "entity_type": "organization",
+          "description": "外藩部落之一，奉太宗之命出兵征瓦尔喀。"
+        },
+        {
+          "entity_name": "蒙古衙門",
+          "entity_type": "organization",
+          "description": "清代机构，承政尼堪等由此受遣，拨什库博罗亦由此执信牌往科尔沁部。"
+        },
+        {
+          "entity_name": "尼堪",
+          "entity_type": "person",
+          "description": "蒙古衙门承政，与吉思哈、叶克舒率每旗甲士十人引导征瓦尔喀之兵。"
+        },
+        {
+          "entity_name": "吉思哈",
+          "entity_type": "person",
+          "description": "甲喇章京，与尼堪、叶克舒率每旗甲士十人引导征瓦尔喀之兵。"
+        },
+        {
+          "entity_name": "葉克舒",
+          "entity_type": "person",
+          "description": "牛录章京，与尼堪、吉思哈率每旗甲士十人引导征瓦尔喀之兵。"
+        },
+        {
+          "entity_name": "會甯",
+          "entity_type": "location",
+          "description": "征瓦尔喀之兵道出此地，击败朝鲜平壤巡抚兵二千人。"
+        },
+        {
+          "entity_name": "平壤巡撫",
+          "entity_type": "person",
+          "description": "朝鲜平壤巡抚，其兵二千人在会宁被击败，余兵悉降。"
+        },
+        {
+          "entity_name": "喀凱",
+          "entity_type": "person",
+          "description": "七月己巳受遣征瓦尔喀的将领之一。"
+        },
+        {
+          "entity_name": "塔克珠",
+          "entity_type": "person",
+          "description": "七月己巳受遣征瓦尔喀的将领之一。"
+        },
+        {
+          "entity_name": "來虎",
+          "entity_type": "person",
+          "description": "七月己巳受遣征瓦尔喀的将领之一。"
+        },
+        {
+          "entity_name": "舒書",
+          "entity_type": "person",
+          "description": "七月己巳受遣征瓦尔喀的将领之一。"
+        },
+        {
+          "entity_name": "翁愛",
+          "entity_type": "person",
+          "description": "七月己巳受遣征瓦尔喀的将领之一。"
+        },
+        {
+          "entity_name": "尼噶禮",
+          "entity_type": "person",
+          "description": "七月己巳受遣征瓦尔喀的将领之一。"
+        },
+        {
+          "entity_name": "克布圖",
+          "entity_type": "person",
+          "description": "七月己巳受遣征瓦尔喀的将领之一。"
+        },
+        {
+          "entity_name": "輝山",
+          "entity_type": "person",
+          "description": "七月己巳受遣征瓦尔喀的将领之一。"
+        },
+        {
+          "entity_name": "恩古里",
+          "entity_type": "person",
+          "description": "七月己巳受遣征瓦尔喀的将领之一。"
+        },
+        {
+          "entity_name": "雅薩",
+          "entity_type": "person",
+          "description": "七月己巳受遣征瓦尔喀的将领之一。"
+        },
+        {
+          "entity_name": "諳巴",
+          "entity_type": "person",
+          "description": "七月己巳受遣征瓦尔喀的将领之一。"
+        },
+        {
+          "entity_name": "巴爾噶遜",
+          "entity_type": "person",
+          "description": "七月己巳受遣征瓦尔喀的将领之一。"
+        },
+        {
+          "entity_name": "綏",
+          "entity_type": "person",
+          "description": "七月己巳受遣征瓦尔喀的将领之一。"
+        }
+      ],
+      "relations": [
+        {
+          "src_id": "武巴海",
+          "tgt_id": "甯古塔",
+          "keywords": "驻守,统兵",
+          "description": "武巴海为甯古塔守将，率甯古塔兵追缉逃人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "錫特庫",
+          "keywords": "会合,协同追缉",
+          "description": "武巴海率四十五人至乌拉驻防边城与锡特库等会合，共同追缉逃人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "錫特庫",
+          "tgt_id": "多爾博庫",
+          "keywords": "出发地",
+          "description": "锡特库等率二十二人自多尔博库地方追踪逃人踪迹。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "錫特庫",
+          "tgt_id": "烏拉",
+          "keywords": "行经,会合",
+          "description": "锡特库等行至乌拉驻防边城，与武巴海会合。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "溫多",
+          "keywords": "围攻",
+          "description": "武巴海等在温多地方围困逃人，谕降不从后攻杀九十四人、生擒八十七人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "葉雷",
+          "tgt_id": "溫多",
+          "keywords": "遁逃",
+          "description": "叶雷闻知追兵后杀其妻子遁入山中，我兵追至射杀叶雷。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "噶爾糾",
+          "tgt_id": "烏拉",
+          "keywords": "率兵追缉",
+          "description": "噶尔纠执信牌率卦勒察兵沿乌拉地方追缉逃人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "博羅",
+          "tgt_id": "科爾沁部",
+          "keywords": "传令,征调",
+          "description": "博罗执信牌往科尔沁部，令其发兵追缉逃人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "博羅",
+          "tgt_id": "土謝圖親王巴達哩",
+          "keywords": "传令",
+          "description": "博罗令土谢图亲王巴达哩发兵追缉逃人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "博羅",
+          "tgt_id": "卓哩克圖親王武克善",
+          "keywords": "传令",
+          "description": "博罗令卓哩克图亲王武克善发兵追缉逃人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "博羅",
+          "tgt_id": "蒙古衙門",
+          "keywords": "隶属",
+          "description": "博罗为蒙古衙门拨什库。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "太宗",
+          "tgt_id": "朝鮮",
+          "keywords": "驻营",
+          "description": "太宗于朝鲜军营遣外藩诸部兵往征瓦尔喀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "太宗",
+          "tgt_id": "科爾沁",
+          "keywords": "遣兵",
+          "description": "太宗遣科尔沁部兵出朝鲜咸镜道往征瓦尔喀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "太宗",
+          "tgt_id": "扎嚕特",
+          "keywords": "遣兵",
+          "description": "太宗遣扎噜特部兵出朝鲜咸镜道往征瓦尔喀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "太宗",
+          "tgt_id": "敖漢",
+          "keywords": "遣兵",
+          "description": "太宗遣敖汉部兵出朝鲜咸镜道往征瓦尔喀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "太宗",
+          "tgt_id": "奈曼",
+          "keywords": "遣兵",
+          "description": "太宗遣奈曼部兵出朝鲜咸镜道往征瓦尔喀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "太宗",
+          "tgt_id": "瓦爾喀",
+          "keywords": "征讨",
+          "description": "太宗遣外藩诸部兵往征瓦尔喀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "朝鮮",
+          "tgt_id": "咸鏡道",
+          "keywords": "出兵通道",
+          "description": "外藩诸部兵出朝鲜咸镜道往征瓦尔喀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "尼堪",
+          "tgt_id": "蒙古衙門",
+          "keywords": "任职",
+          "description": "尼堪为蒙古衙门承政。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "尼堪",
+          "tgt_id": "瓦爾喀",
+          "keywords": "率兵征讨",
+          "description": "尼堪与吉思哈、叶克舒率每旗甲士十人引导征瓦尔喀之兵。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉思哈",
+          "tgt_id": "瓦爾喀",
+          "keywords": "率兵征讨",
+          "description": "吉思哈与尼堪、叶克舒率每旗甲士十人引导征瓦尔喀之兵。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "葉克舒",
+          "tgt_id": "瓦爾喀",
+          "keywords": "率兵征讨",
+          "description": "叶克舒与尼堪、吉思哈率每旗甲士十人引导征瓦尔喀之兵。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "尼堪",
+          "tgt_id": "會甯",
+          "keywords": "道出,击败",
+          "description": "尼堪等率兵道出会宁，击败朝鲜平壤巡抚兵二千人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "會甯",
+          "tgt_id": "平壤巡撫",
+          "keywords": "交战",
+          "description": "征瓦尔喀之兵在会宁击败朝鲜平壤巡抚兵二千人，余兵悉降。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "喀凱",
+          "tgt_id": "瓦爾喀",
+          "keywords": "受遣征讨",
+          "description": "喀凯于七月己巳受遣征瓦尔喀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "塔克珠",
+          "tgt_id": "瓦爾喀",
+          "keywords": "受遣征讨",
+          "description": "塔克珠于七月己巳受遣征瓦尔喀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "來虎",
+          "tgt_id": "瓦爾喀",
+          "keywords": "受遣征讨",
+          "description": "来虎于七月己巳受遣征瓦尔喀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "舒書",
+          "tgt_id": "瓦爾喀",
+          "keywords": "受遣征讨",
+          "description": "舒书于七月己巳受遣征瓦尔喀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "翁愛",
+          "tgt_id": "瓦爾喀",
+          "keywords": "受遣征讨",
+          "description": "翁爱于七月己巳受遣征瓦尔喀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "尼噶禮",
+          "tgt_id": "瓦爾喀",
+          "keywords": "受遣征讨",
+          "description": "尼噶礼于七月己巳受遣征瓦尔喀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "克布圖",
+          "tgt_id": "瓦爾喀",
+          "keywords": "受遣征讨",
+          "description": "克布图于七月己巳受遣征瓦尔喀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "輝山",
+          "tgt_id": "瓦爾喀",
+          "keywords": "受遣征讨",
+          "description": "辉山于七月己巳受遣征瓦尔喀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "恩古里",
+          "tgt_id": "瓦爾喀",
+          "keywords": "受遣征讨",
+          "description": "恩古里于七月己巳受遣征瓦尔喀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "雅薩",
+          "tgt_id": "瓦爾喀",
+          "keywords": "受遣征讨",
+          "description": "雅萨于七月己巳受遣征瓦尔喀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "諳巴",
+          "tgt_id": "瓦爾喀",
+          "keywords": "受遣征讨",
+          "description": "谙巴于七月己巳受遣征瓦尔喀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "巴爾噶遜",
+          "tgt_id": "瓦爾喀",
+          "keywords": "受遣征讨",
+          "description": "巴尔噶逊于七月己巳受遣征瓦尔喀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "綏",
+          "tgt_id": "瓦爾喀",
+          "keywords": "受遣征讨",
+          "description": "绥于七月己巳受遣征瓦尔喀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林通志",
+          "tgt_id": "武巴海",
+          "keywords": "记载",
+          "description": "吉林通志卷七记载武巴海等追缉逃人之事。",
+          "weight": 1.0
+        }
+      ]
+    },
+    "B": {
+      "entities": [
+        {
+          "entity_name": "甯古塔",
+          "entity_type": "location",
+          "description": "清代东北边地城邑，设有守将并驻有甯古塔兵，是武巴海率兵追缉逃人的出发地。"
+        },
+        {
+          "entity_name": "武巴海",
+          "entity_type": "person",
+          "description": "甯古塔守将，率甯古塔兵追缉逃人，并率四十五人赴温多地方会合围捕。"
+        },
+        {
+          "entity_name": "正黄旗",
+          "entity_type": "organization",
+          "description": "八旗之一，噶尔纠以正黄旗牛众章京身份执信牌率兵追缉。"
+        },
+        {
+          "entity_name": "噶尔纠",
+          "entity_type": "person",
+          "description": "正黄旗牛众章京，执信牌率卦勒察兵沿乌拉地方追缉逃人。"
+        },
+        {
+          "entity_name": "卦勒察",
+          "entity_type": "organization",
+          "description": "部族，其兵由噶尔纠率领沿乌拉地方追缉逃人。"
+        },
+        {
+          "entity_name": "乌拉",
+          "entity_type": "location",
+          "description": "地方名，噶尔纠率兵沿乌拉地方追缉，后又有驻防边城及遣还蒙古十六旗兵之事。"
+        },
+        {
+          "entity_name": "蒙古衙门",
+          "entity_type": "organization",
+          "description": "清代机构，遣拨什库博罗执信牌往科尔沁部，后设承政尼堪等。"
+        },
+        {
+          "entity_name": "拨什库",
+          "entity_type": "other",
+          "description": "蒙古衙门属官，博罗以拨什库身份执信牌往科尔沁部。"
+        },
+        {
+          "entity_name": "博罗",
+          "entity_type": "person",
+          "description": "蒙古衙门拨什库，执信牌往科尔沁部令发兵躡追。"
+        },
+        {
+          "entity_name": "科尔沁部",
+          "entity_type": "organization",
+          "description": "蒙古部族，受蒙古衙门拨什库博罗传令发兵躡追逃人。"
+        },
+        {
+          "entity_name": "土谢图亲王",
+          "entity_type": "other",
+          "description": "科尔沁部爵位，巴达哩为土谢图亲王，奉命发兵躡追。"
+        },
+        {
+          "entity_name": "巴达哩",
+          "entity_type": "person",
+          "description": "土谢图亲王，奉命发兵躡追逃人。"
+        },
+        {
+          "entity_name": "卓哩克图亲王",
+          "entity_type": "other",
+          "description": "科尔沁部爵位，武克善为卓哩克图亲王，奉命发兵躡追。"
+        },
+        {
+          "entity_name": "武克善",
+          "entity_type": "person",
+          "description": "卓哩克图亲王，奉命发兵躡追逃人。"
+        },
+        {
+          "entity_name": "锡特库",
+          "entity_type": "person",
+          "description": "率二十二人躡逃人踪迹，自多尔博库地方行至乌拉驻防边城。"
+        },
+        {
+          "entity_name": "多尔博库",
+          "entity_type": "location",
+          "description": "地方名，锡特库等躡逃人踪迹自此地方出发。"
+        },
+        {
+          "entity_name": "温多",
+          "entity_type": "location",
+          "description": "地方名，武巴海率四十五人来会，在此围困逃人。"
+        },
+        {
+          "entity_name": "叶雷",
+          "entity_type": "person",
+          "description": "逃人，闻知追兵后杀其妻子遁入山中，被追兵射杀。"
+        },
+        {
+          "entity_name": "吉林通志",
+          "entity_type": "content",
+          "description": "志书，卷七记载上述追缉逃人及征瓦尔喀诸事。"
+        },
+        {
+          "entity_name": "管旗大臣",
+          "entity_type": "other",
+          "description": "官职，奉命迎宴。"
+        },
+        {
+          "entity_name": "瓦尔喀",
+          "entity_type": "organization",
+          "description": "部族，征瓦尔喀诸将奏捷，太宗遣兵往征。"
+        },
+        {
+          "entity_name": "太宗",
+          "entity_type": "person",
+          "description": "清太宗，于朝鲜军营遣外藩诸部兵出朝鲜咸镜道往征瓦尔喀。"
+        },
+        {
+          "entity_name": "朝鲜",
+          "entity_type": "organization",
+          "description": "国名，太宗于朝鲜军营遣兵，并出朝鲜咸镜道往征瓦尔喀。"
+        },
+        {
+          "entity_name": "咸镜道",
+          "entity_type": "location",
+          "description": "朝鲜地名，外藩诸部兵出朝鲜咸镜道往征瓦尔喀。"
+        },
+        {
+          "entity_name": "奈曼",
+          "entity_type": "organization",
+          "description": "蒙古部族，与科尔沁、扎噜特、敖汉诸部兵同出朝鲜咸镜道往征瓦尔喀。"
+        },
+        {
+          "entity_name": "蒙古衙门承政",
+          "entity_type": "other",
+          "description": "官职，尼堪任蒙古衙门承政，率甲士导行。"
+        },
+        {
+          "entity_name": "尼堪",
+          "entity_type": "person",
+          "description": "蒙古衙门承政，率每旗甲士十人导行，道出会宁击败朝鲜兵。"
+        },
+        {
+          "entity_name": "甲喇章京",
+          "entity_type": "other",
+          "description": "官职，吉思哈任甲喇章京。"
+        },
+        {
+          "entity_name": "吉思哈",
+          "entity_type": "person",
+          "description": "甲喇章京，与尼堪、叶克舒率甲士导行。"
+        },
+        {
+          "entity_name": "牛录章京",
+          "entity_type": "other",
+          "description": "官职，叶克舒任牛录章京。"
+        },
+        {
+          "entity_name": "叶克舒",
+          "entity_type": "person",
+          "description": "牛录章京，与尼堪、吉思哈率甲士导行。"
+        },
+        {
+          "entity_name": "会宁",
+          "entity_type": "location",
+          "description": "地名，尼堪等率兵道出会宁，击败朝鲜平壤巡抚兵。"
+        },
+        {
+          "entity_name": "平壤巡抚",
+          "entity_type": "other",
+          "description": "朝鲜官职，其兵二千人在会宁被击败。"
+        },
+        {
+          "entity_name": "蒙古",
+          "entity_type": "organization",
+          "description": "部族，五月十九日至乌拉地方遣还蒙古十六旗兵。"
+        },
+        {
+          "entity_name": "恩古里",
+          "entity_type": "person",
+          "description": "七月复遣往征瓦尔喀的将领之一。"
+        }
+      ],
+      "relations": [
+        {
+          "src_id": "武巴海",
+          "tgt_id": "甯古塔",
+          "keywords": "驻守,统兵",
+          "description": "武巴海为甯古塔守将，率甯古塔兵追缉逃人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "噶尔纠",
+          "tgt_id": "正黄旗",
+          "keywords": "任职",
+          "description": "噶尔纠任正黄旗牛众章京。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "噶尔纠",
+          "tgt_id": "卦勒察",
+          "keywords": "率领",
+          "description": "噶尔纠执信牌率卦勒察兵沿乌拉地方追缉。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "噶尔纠",
+          "tgt_id": "乌拉",
+          "keywords": "追缉于",
+          "description": "噶尔纠率兵沿乌拉地方追缉逃人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "博罗",
+          "tgt_id": "蒙古衙门",
+          "keywords": "任职",
+          "description": "博罗为蒙古衙门拨什库。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "博罗",
+          "tgt_id": "科尔沁部",
+          "keywords": "传令",
+          "description": "博罗执信牌往科尔沁部令发兵躡追。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "巴达哩",
+          "tgt_id": "土谢图亲王",
+          "keywords": "受封",
+          "description": "巴达哩为土谢图亲王。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武克善",
+          "tgt_id": "卓哩克图亲王",
+          "keywords": "受封",
+          "description": "武克善为卓哩克图亲王。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "巴达哩",
+          "tgt_id": "科尔沁部",
+          "keywords": "隶属",
+          "description": "巴达哩为科尔沁部土谢图亲王，奉命发兵躡追。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武克善",
+          "tgt_id": "科尔沁部",
+          "keywords": "隶属",
+          "description": "武克善为科尔沁部卓哩克图亲王，奉命发兵躡追。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "锡特库",
+          "tgt_id": "多尔博库",
+          "keywords": "出发于",
+          "description": "锡特库等自多尔博库地方躡逃人踪迹。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "锡特库",
+          "tgt_id": "乌拉",
+          "keywords": "行至",
+          "description": "锡特库等行至乌拉驻防边城。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "武巴海",
+          "tgt_id": "温多",
+          "keywords": "会合围捕",
+          "description": "武巴海率四十五人来会，至温多地方围困逃人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "叶雷",
+          "tgt_id": "温多",
+          "keywords": "被围",
+          "description": "叶雷在温多地方被围，谕降不从后被杀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉林通志",
+          "tgt_id": "叶雷",
+          "keywords": "记载",
+          "description": "吉林通志卷七记载叶雷被杀等事。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "太宗",
+          "tgt_id": "朝鲜",
+          "keywords": "驻营",
+          "description": "太宗于朝鲜军营遣外藩诸部兵。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "太宗",
+          "tgt_id": "瓦尔喀",
+          "keywords": "遣兵征讨",
+          "description": "太宗遣外藩诸部兵出朝鲜咸镜道往征瓦尔喀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "太宗",
+          "tgt_id": "奈曼",
+          "keywords": "调遣",
+          "description": "太宗遣外藩科尔沁、扎噜特、敖汉、奈曼诸部兵往征瓦尔喀。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "尼堪",
+          "tgt_id": "蒙古衙门承政",
+          "keywords": "任职",
+          "description": "尼堪任蒙古衙门承政。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "吉思哈",
+          "tgt_id": "甲喇章京",
+          "keywords": "任职",
+          "description": "吉思哈任甲喇章京。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "叶克舒",
+          "tgt_id": "牛录章京",
+          "keywords": "任职",
+          "description": "叶克舒任牛录章京。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "尼堪",
+          "tgt_id": "会宁",
+          "keywords": "道出",
+          "description": "尼堪等率甲士道出会宁。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "尼堪",
+          "tgt_id": "平壤巡抚",
+          "keywords": "击败",
+          "description": "尼堪等在会宁击败朝鲜平壤巡抚兵二千人。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "蒙古",
+          "tgt_id": "乌拉",
+          "keywords": "遣还",
+          "description": "五月十九日至乌拉地方遣还蒙古十六旗兵。",
+          "weight": 1.0
+        },
+        {
+          "src_id": "恩古里",
+          "tgt_id": "瓦尔喀",
+          "keywords": "往征",
+          "description": "七月复遣恩古里等往征瓦尔喀。",
+          "weight": 1.0
+        }
+      ]
+    }
+  }
+}
