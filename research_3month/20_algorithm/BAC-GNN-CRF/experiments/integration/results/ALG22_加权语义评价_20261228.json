@@ -1,0 +1,953 @@
+{
+  "task": "ALG-22.2",
+  "batch": "9dec8e600e2375c23472",
+  "status": "COMPLETE_WITH_ONE_RATING_NOTE_CONFLICT",
+  "review_method": "AI-assisted human review",
+  "human_confirmed_count": 87,
+  "unique_sample_count": 87,
+  "sampling_slots": 90,
+  "page_count": 11,
+  "independent_human_gold_standard": false,
+  "duplicate_ignored": true,
+  "source_sha256": {
+    "confirmed": "99884871813da9771739bfa80203627515680025c5b2c38550039c6d8b710209",
+    "duplicate": "99884871813da9771739bfa80203627515680025c5b2c38550039c6d8b710209",
+    "strata": "88f7d5087de62f49d8ef6344a4387b9adb99222212f257a9cdc1ea0e19a63fab",
+    "blind": "77f2a08f4cd3419bc02ea71afb7cb3ec3418d750b8c896ca03f240b0005aad26",
+    "diagnostics": "828c8da6583a26b1694751f6221d40e61680f51d8446af1ec4bed975c992599f",
+    "conflicts": "98fc6d9271e8711bbc2d254e20562e0ada56806758bf7c4b6f6fe7492e18e011",
+    "ai": "96f8fb5eb7a75b8e38e1c12ad9145d9b991bf6479ff1e957912c8ca8f3c757f3"
+  },
+  "sampling": {
+    "unit": "同一页、实体名称及类型相同，或同一页、主体和客体及原始关键词均相同，复用一次判断。",
+    "assumptions": "按各层 N/n 加权。仅估计本批预测条目得到原文支持的比例，存疑单列。",
+    "strata": [
+      {
+        "name": "ENTITY/A",
+        "kind": "ENTITY",
+        "arms": "A",
+        "N": 158,
+        "n": 10,
+        "counts": {
+          "支持": 9,
+          "不支持": 0,
+          "存疑": 1
+        }
+      },
+      {
+        "name": "ENTITY/AB",
+        "kind": "ENTITY",
+        "arms": "AB",
+        "N": 109,
+        "n": 10,
+        "counts": {
+          "支持": 10,
+          "不支持": 0,
+          "存疑": 0
+        }
+      },
+      {
+        "name": "ENTITY/B",
+        "kind": "ENTITY",
+        "arms": "B",
+        "N": 127,
+        "n": 10,
+        "counts": {
+          "支持": 6,
+          "不支持": 3,
+          "存疑": 1
+        }
+      },
+      {
+        "name": "RELATION/A",
+        "kind": "RELATION",
+        "arms": "A",
+        "N": 236,
+        "n": 10,
+        "counts": {
+          "支持": 8,
+          "不支持": 1,
+          "存疑": 1
+        }
+      },
+      {
+        "name": "RELATION/AB",
+        "kind": "RELATION",
+        "arms": "AB",
+        "N": 11,
+        "n": 10,
+        "counts": {
+          "支持": 8,
+          "不支持": 1,
+          "存疑": 1
+        }
+      },
+      {
+        "name": "RELATION/B",
+        "kind": "RELATION",
+        "arms": "B",
+        "N": 181,
+        "n": 10,
+        "counts": {
+          "支持": 7,
+          "不支持": 2,
+          "存疑": 1
+        }
+      },
+      {
+        "name": "C/entity",
+        "kind": "ENTITY",
+        "arms": "C",
+        "N": 293,
+        "n": 15,
+        "counts": {
+          "支持": 12,
+          "不支持": 0,
+          "存疑": 3
+        }
+      },
+      {
+        "name": "C/code",
+        "kind": "RELATION",
+        "arms": "C",
+        "N": 207,
+        "n": 10,
+        "counts": {
+          "支持": 1,
+          "不支持": 6,
+          "存疑": 3
+        }
+      },
+      {
+        "name": "C/noncode_p0288",
+        "kind": "RELATION",
+        "arms": "C",
+        "N": 37,
+        "n": 3,
+        "counts": {
+          "支持": 0,
+          "不支持": 0,
+          "存疑": 3
+        }
+      },
+      {
+        "name": "C/noncode_other",
+        "kind": "RELATION",
+        "arms": "C",
+        "N": 6,
+        "n": 2,
+        "counts": {
+          "支持": 0,
+          "不支持": 0,
+          "存疑": 2
+        }
+      }
+    ]
+  },
+  "unique_item_counts": {
+    "ENTITY": {
+      "支持": 34,
+      "不支持": 3,
+      "存疑": 5
+    },
+    "RELATION": {
+      "支持": 24,
+      "不支持": 10,
+      "存疑": 11
+    }
+  },
+  "unique_item_total_counts": {
+    "支持": 58,
+    "不支持": 13,
+    "存疑": 16
+  },
+  "weighted": {
+    "A": {
+      "ENTITY": {
+        "N": 267,
+        "n": 20,
+        "estimated_entries": {
+          "支持": 251.2,
+          "不支持": 0.0,
+          "存疑": 15.8
+        },
+        "estimated_rate": {
+          "支持": 0.9408239700374532,
+          "不支持": 0.0,
+          "存疑": 0.05917602996254682
+        },
+        "all_uncertain_supported_sensitivity": 1.0
+      },
+      "RELATION": {
+        "N": 247,
+        "n": 20,
+        "estimated_entries": {
+          "支持": 197.6,
+          "不支持": 24.7,
+          "存疑": 24.7
+        },
+        "estimated_rate": {
+          "支持": 0.8,
+          "不支持": 0.1,
+          "存疑": 0.1
+        },
+        "all_uncertain_supported_sensitivity": 0.9
+      }
+    },
+    "B": {
+      "ENTITY": {
+        "N": 236,
+        "n": 20,
+        "estimated_entries": {
+          "支持": 185.2,
+          "不支持": 38.1,
+          "存疑": 12.7
+        },
+        "estimated_rate": {
+          "支持": 0.7847457627118644,
+          "不支持": 0.1614406779661017,
+          "存疑": 0.053813559322033896
+        },
+        "all_uncertain_supported_sensitivity": 0.8385593220338983
+      },
+      "RELATION": {
+        "N": 192,
+        "n": 20,
+        "estimated_entries": {
+          "支持": 135.5,
+          "不支持": 37.3,
+          "存疑": 19.2
+        },
+        "estimated_rate": {
+          "支持": 0.7057291666666666,
+          "不支持": 0.19427083333333334,
+          "存疑": 0.1
+        },
+        "all_uncertain_supported_sensitivity": 0.8057291666666667
+      }
+    },
+    "C": {
+      "ENTITY": {
+        "N": 293,
+        "n": 15,
+        "estimated_entries": {
+          "支持": 234.4,
+          "不支持": 0.0,
+          "存疑": 58.6
+        },
+        "estimated_rate": {
+          "支持": 0.8,
+          "不支持": 0.0,
+          "存疑": 0.2
+        },
+        "all_uncertain_supported_sensitivity": 1.0
+      },
+      "RELATION": {
+        "N": 250,
+        "n": 15,
+        "estimated_entries": {
+          "支持": 20.7,
+          "不支持": 124.2,
+          "存疑": 105.1
+        },
+        "estimated_rate": {
+          "支持": 0.0828,
+          "不支持": 0.4968,
+          "存疑": 0.4204
+        },
+        "all_uncertain_supported_sensitivity": 0.5032
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "from_arm": "A",
+      "to_arm": "B",
+      "kind": "ENTITY",
+      "delta_support_pp": -15.607820732558885
+    },
+    {
+      "from_arm": "A",
+      "to_arm": "B",
+      "kind": "RELATION",
+      "delta_support_pp": -9.427083333333341
+    },
+    {
+      "from_arm": "B",
+      "to_arm": "C",
+      "kind": "ENTITY",
+      "delta_support_pp": 1.5254237288135686
+    },
+    {
+      "from_arm": "B",
+      "to_arm": "C",
+      "kind": "RELATION",
+      "delta_support_pp": -62.29291666666666
+    },
+    {
+      "from_arm": "A",
+      "to_arm": "C",
+      "kind": "ENTITY",
+      "delta_support_pp": -14.082397003745317
+    },
+    {
+      "from_arm": "A",
+      "to_arm": "C",
+      "kind": "RELATION",
+      "delta_support_pp": -71.72
+    }
+  ],
+  "review_issue_types": [
+    {
+      "kind": "关系",
+      "rating": "不支持",
+      "category": "关系主体指代错误",
+      "count": 1
+    },
+    {
+      "kind": "关系",
+      "rating": "不支持",
+      "category": "关系客体边界错误",
+      "count": 1
+    },
+    {
+      "kind": "关系",
+      "rating": "不支持",
+      "category": "关系类型或指代错误",
+      "count": 1
+    },
+    {
+      "kind": "关系",
+      "rating": "不支持",
+      "category": "关系类型错误",
+      "count": 1
+    },
+    {
+      "kind": "关系",
+      "rating": "不支持",
+      "category": "关系语义过度泛化",
+      "count": 2
+    },
+    {
+      "kind": "关系",
+      "rating": "不支持",
+      "category": "方向或语义角色错误",
+      "count": 1
+    },
+    {
+      "kind": "关系",
+      "rating": "不支持",
+      "category": "族群身份无证据且方向可疑",
+      "count": 1
+    },
+    {
+      "kind": "关系",
+      "rating": "不支持",
+      "category": "无原文支持的地理关系",
+      "count": 2
+    },
+    {
+      "kind": "关系",
+      "rating": "存疑",
+      "category": "关系角色待定",
+      "count": 1
+    },
+    {
+      "kind": "关系",
+      "rating": "存疑",
+      "category": "关系语义粒度不符",
+      "count": 1
+    },
+    {
+      "kind": "关系",
+      "rating": "存疑",
+      "category": "复合关系部分支持",
+      "count": 1
+    },
+    {
+      "kind": "关系",
+      "rating": "存疑",
+      "category": "未归类关系",
+      "count": 5
+    },
+    {
+      "kind": "关系",
+      "rating": "存疑",
+      "category": "来源引注待核",
+      "count": 1
+    },
+    {
+      "kind": "关系",
+      "rating": "存疑",
+      "category": "行政隶属与地理范围待分",
+      "count": 1
+    },
+    {
+      "kind": "关系",
+      "rating": "存疑",
+      "category": "语义与指代待定",
+      "count": 1
+    },
+    {
+      "kind": "实体",
+      "rating": "不支持",
+      "category": "实体类型错误",
+      "count": 2
+    },
+    {
+      "kind": "实体",
+      "rating": "不支持",
+      "category": "实体边界截断",
+      "count": 1
+    },
+    {
+      "kind": "实体",
+      "rating": "存疑",
+      "category": "姓名边界待定",
+      "count": 1
+    },
+    {
+      "kind": "实体",
+      "rating": "存疑",
+      "category": "实体类型待定",
+      "count": 3
+    },
+    {
+      "kind": "实体",
+      "rating": "存疑",
+      "category": "指代或类型不确定",
+      "count": 1
+    }
+  ],
+  "review_issues": [
+    {
+      "id": "J3D6BB8773",
+      "page": "0018_p0288.txt",
+      "kind": "关系",
+      "rating": "存疑",
+      "category": "复合关系部分支持",
+      "item": [
+        "RELATION",
+        "武巴海",
+        "统帅,隶属",
+        "兩黃旗"
+      ],
+      "sample_strata": [
+        "RELATION/B"
+      ]
+    },
+    {
+      "id": "J1333E1795",
+      "page": "0018_p0294.txt",
+      "kind": "关系",
+      "rating": "不支持",
+      "category": "方向或语义角色错误",
+      "item": [
+        "RELATION",
+        "松阿里江",
+        "旋师",
+        "沙爾琥達"
+      ],
+      "sample_strata": [
+        "RELATION/AB"
+      ]
+    },
+    {
+      "id": "JAC339F774",
+      "page": "0018_p0287.txt",
+      "kind": "实体",
+      "rating": "存疑",
+      "category": "指代或类型不确定",
+      "item": [
+        "ENTITY",
+        "索瑣科",
+        "person",
+        ""
+      ],
+      "sample_strata": [
+        "C/entity"
+      ]
+    },
+    {
+      "id": "J30B4C7BB2",
+      "page": "0018_p0040.txt",
+      "kind": "关系",
+      "rating": "存疑",
+      "category": "未归类关系",
+      "item": [
+        "RELATION",
+        "長春府",
+        "UNMAPPED_RELATION",
+        "吉林府"
+      ],
+      "sample_strata": [
+        "C/noncode_other"
+      ]
+    },
+    {
+      "id": "J5AFE00585",
+      "page": "0018_p0290.txt",
+      "kind": "实体",
+      "rating": "存疑",
+      "category": "姓名边界待定",
+      "item": [
+        "ENTITY",
+        "巴尔噶逊",
+        "person",
+        ""
+      ],
+      "sample_strata": [
+        "C/entity"
+      ]
+    },
+    {
+      "id": "J5B9A564D3",
+      "page": "0018_p0290.txt",
+      "kind": "关系",
+      "rating": "不支持",
+      "category": "关系语义过度泛化",
+      "item": [
+        "RELATION",
+        "噶尔纠",
+        "LOCATED_IN",
+        "乌拉"
+      ],
+      "sample_strata": [
+        "C/code"
+      ]
+    },
+    {
+      "id": "J16F5FBF77",
+      "page": "0018_p0286.txt",
+      "kind": "实体",
+      "rating": "不支持",
+      "category": "实体边界截断",
+      "item": [
+        "ENTITY",
+        "星格",
+        "person",
+        ""
+      ],
+      "sample_strata": [
+        "ENTITY/B"
+      ]
+    },
+    {
+      "id": "JDE8B1CDDB",
+      "page": "0018_p0294.txt",
+      "kind": "关系",
+      "rating": "不支持",
+      "category": "关系类型错误",
+      "item": [
+        "RELATION",
+        "海色",
+        "PARTICIPATES_IN",
+        "羅刹"
+      ],
+      "sample_strata": [
+        "C/code"
+      ]
+    },
+    {
+      "id": "J090F04B87",
+      "page": "0018_p0288.txt",
+      "kind": "关系",
+      "rating": "存疑",
+      "category": "未归类关系",
+      "item": [
+        "RELATION",
+        "武什塔",
+        "UNMAPPED_RELATION",
+        "滿岱"
+      ],
+      "sample_strata": [
+        "C/noncode_p0288"
+      ]
+    },
+    {
+      "id": "J8526BA9A9",
+      "page": "0018_p0061.txt",
+      "kind": "关系",
+      "rating": "不支持",
+      "category": "无原文支持的地理关系",
+      "item": [
+        "RELATION",
+        "甯古塔",
+        "LOCATED_IN",
+        "烏扎拉部落"
+      ],
+      "sample_strata": [
+        "C/code"
+      ]
+    },
+    {
+      "id": "J64030AA1C",
+      "page": "0018_p0288.txt",
+      "kind": "关系",
+      "rating": "存疑",
+      "category": "未归类关系",
+      "item": [
+        "RELATION",
+        "扎福尼",
+        "UNMAPPED_RELATION",
+        "多蘭"
+      ],
+      "sample_strata": [
+        "C/noncode_p0288"
+      ]
+    },
+    {
+      "id": "J66678D446",
+      "page": "0018_p0040.txt",
+      "kind": "实体",
+      "rating": "不支持",
+      "category": "实体类型错误",
+      "item": [
+        "ENTITY",
+        "副都統",
+        "other",
+        ""
+      ],
+      "sample_strata": [
+        "ENTITY/B"
+      ]
+    },
+    {
+      "id": "J81505F3EB",
+      "page": "0018_p0290.txt",
+      "kind": "关系",
+      "rating": "存疑",
+      "category": "语义与指代待定",
+      "item": [
+        "RELATION",
+        "叶雷",
+        "LOCATED_IN",
+        "温多"
+      ],
+      "sample_strata": [
+        "C/code"
+      ]
+    },
+    {
+      "id": "J351684284",
+      "page": "0018_p0294.txt",
+      "kind": "关系",
+      "rating": "存疑",
+      "category": "关系语义粒度不符",
+      "item": [
+        "RELATION",
+        "海色",
+        "LOCATED_IN",
+        "甯古塔"
+      ],
+      "sample_strata": [
+        "C/code"
+      ]
+    },
+    {
+      "id": "JE5DE58246",
+      "page": "0018_p0288.txt",
+      "kind": "关系",
+      "rating": "存疑",
+      "category": "未归类关系",
+      "item": [
+        "RELATION",
+        "武巴海",
+        "UNMAPPED_RELATION",
+        "叟塞"
+      ],
+      "sample_strata": [
+        "C/noncode_p0288"
+      ]
+    },
+    {
+      "id": "J0C11A0D03",
+      "page": "0018_p0286.txt",
+      "kind": "关系",
+      "rating": "不支持",
+      "category": "关系语义过度泛化",
+      "item": [
+        "RELATION",
+        "伊扎纳",
+        "隶属",
+        "黑龙江"
+      ],
+      "sample_strata": [
+        "RELATION/A"
+      ]
+    },
+    {
+      "id": "J1532A5796",
+      "page": "0018_p0290.txt",
+      "kind": "实体",
+      "rating": "存疑",
+      "category": "实体类型待定",
+      "item": [
+        "ENTITY",
+        "瓦尔喀",
+        "ethnicgroup",
+        ""
+      ],
+      "sample_strata": [
+        "C/entity"
+      ]
+    },
+    {
+      "id": "J04FF03C7F",
+      "page": "0018_p0286.txt",
+      "kind": "实体",
+      "rating": "存疑",
+      "category": "实体类型待定",
+      "item": [
+        "ENTITY",
+        "瓦尔喀部",
+        "organization",
+        ""
+      ],
+      "sample_strata": [
+        "ENTITY/A"
+      ]
+    },
+    {
+      "id": "J07CEE856C",
+      "page": "0018_p0040.txt",
+      "kind": "关系",
+      "rating": "存疑",
+      "category": "未归类关系",
+      "item": [
+        "RELATION",
+        "副都統",
+        "UNMAPPED_RELATION",
+        "琿春"
+      ],
+      "sample_strata": [
+        "C/noncode_other"
+      ]
+    },
+    {
+      "id": "JB595E43AC",
+      "page": "0018_p0287.txt",
+      "kind": "实体",
+      "rating": "存疑",
+      "category": "实体类型待定",
+      "item": [
+        "ENTITY",
+        "呼爾哈",
+        "organization",
+        ""
+      ],
+      "sample_strata": [
+        "ENTITY/B"
+      ]
+    },
+    {
+      "id": "J60EFE56A6",
+      "page": "0018_p0290.txt",
+      "kind": "关系",
+      "rating": "不支持",
+      "category": "关系客体边界错误",
+      "item": [
+        "RELATION",
+        "尼堪",
+        "击败",
+        "平壤巡抚"
+      ],
+      "sample_strata": [
+        "RELATION/B"
+      ]
+    },
+    {
+      "id": "J640D35A98",
+      "page": "0018_p0040.txt",
+      "kind": "关系",
+      "rating": "存疑",
+      "category": "行政隶属与地理范围待分",
+      "item": [
+        "RELATION",
+        "甯古塔",
+        "ADMINISTRATIVELY_WITHIN",
+        "吉林"
+      ],
+      "sample_strata": [
+        "C/code"
+      ]
+    },
+    {
+      "id": "JCF0A184D0",
+      "page": "0018_p0294.txt",
+      "kind": "关系",
+      "rating": "不支持",
+      "category": "无原文支持的地理关系",
+      "item": [
+        "RELATION",
+        "薩哈連松噶里兩江合處",
+        "LOCATED_IN",
+        "甯古塔"
+      ],
+      "sample_strata": [
+        "C/code"
+      ]
+    },
+    {
+      "id": "JB58BC975F",
+      "page": "0018_p0061.txt",
+      "kind": "关系",
+      "rating": "不支持",
+      "category": "关系主体指代错误",
+      "item": [
+        "RELATION",
+        "甯古塔",
+        "隨征",
+        "烏扎拉部落"
+      ],
+      "sample_strata": [
+        "RELATION/B"
+      ]
+    },
+    {
+      "id": "J5117EF605",
+      "page": "0018_p0289.txt",
+      "kind": "关系",
+      "rating": "不支持",
+      "category": "关系类型或指代错误",
+      "item": [
+        "RELATION",
+        "固穆",
+        "PARTICIPATES_IN",
+        "哈坦巴圖魯"
+      ],
+      "sample_strata": [
+        "C/code"
+      ]
+    },
+    {
+      "id": "J4CACFCDF5",
+      "page": "0018_p0290.txt",
+      "kind": "实体",
+      "rating": "不支持",
+      "category": "实体类型错误",
+      "item": [
+        "ENTITY",
+        "管旗大臣",
+        "other",
+        ""
+      ],
+      "sample_strata": [
+        "ENTITY/B"
+      ]
+    },
+    {
+      "id": "J3FCFCF42E",
+      "page": "0018_p0294.txt",
+      "kind": "关系",
+      "rating": "存疑",
+      "category": "来源引注待核",
+      "item": [
+        "RELATION",
+        "東華錄",
+        "记载",
+        "沙爾琥達"
+      ],
+      "sample_strata": [
+        "RELATION/AB"
+      ]
+    },
+    {
+      "id": "JE471C7AE0",
+      "page": "0018_p0290.txt",
+      "kind": "关系",
+      "rating": "存疑",
+      "category": "关系角色待定",
+      "item": [
+        "RELATION",
+        "太宗",
+        "遣兵",
+        "扎嚕特"
+      ],
+      "sample_strata": [
+        "RELATION/A"
+      ]
+    },
+    {
+      "id": "JF61DCE5A7",
+      "page": "0018_p0289.txt",
+      "kind": "关系",
+      "rating": "不支持",
+      "category": "族群身份无证据且方向可疑",
+      "item": [
+        "RELATION",
+        "瓦爾喀",
+        "HAS_ETHNIC_AFFILIATION",
+        "俄屯昂金"
+      ],
+      "sample_strata": [
+        "C/code"
+      ]
+    }
+  ],
+  "rating_note_conflict": {
+    "id": "JE9B6FFE69",
+    "item": [
+      "RELATION",
+      "武巴海",
+      "AFFILIATED_WITH",
+      "甯古塔"
+    ],
+    "exported_rating": "支持",
+    "ai_preliminary_rating": "不支持",
+    "note": "【AI辅助人工确认】关系类型错误。 原文明确的是甯古塔守将这一任职、驻守关系。甯古塔在这里表示地点，不能直接当作隶属的组织机构。",
+    "action": "原始评级保留，待研究者核对。备选计算仅用于敏感性分析。",
+    "if_changed_to_unsupported_C_relation": {
+      "N": 250,
+      "n": 15,
+      "estimated_entries": {
+        "支持": 0.0,
+        "不支持": 144.9,
+        "存疑": 105.1
+      },
+      "estimated_rate": {
+        "支持": 0.0,
+        "不支持": 0.5796,
+        "存疑": 0.4204
+      },
+      "all_uncertain_supported_sensitivity": 0.4204
+    }
+  },
+  "C_constraint_audit": {
+    "all_relations": 250,
+    "strict_code": 207,
+    "forward_type_compatible": 76,
+    "quarantined_candidate_count": 174,
+    "quarantined_candidate_status_counts": {
+      "未映射": 43,
+      "两向不符": 116,
+      "类型待定": 2,
+      "仅反向": 13
+    },
+    "code_sample_joint_status": {
+      "不满足正向约束或类型待定": {
+        "不支持": 5,
+        "支持": 1,
+        "存疑": 2
+      },
+      "正向类型相容": {
+        "存疑": 1,
+        "不支持": 1
+      }
+    },
+    "high_frequency_mismatch": {
+      "PARTICIPATES_IN": 46,
+      "LOCATED_IN": 36,
+      "AFFILIATED_WITH": 30
+    }
+  },
+  "limitations": [
+    "样本来自11个定向选取的页文本，不代表全书总体。",
+    "按预测项分层加权，存疑单列，未完整标注未检出的真实项，不能计算召回率、F1或统计显著性。",
+    "人工确认采用AI辅助页面，不是独立人工金标准。",
+    "仅核对本次OCR输入和关系标签，未独立核对影印页。",
+    "一条评级与理由不一致，主要结果保留已提交评级。"
+  ],
+  "formal_graph_modified": false,
+  "approved_for_graph_insert": false
+}
