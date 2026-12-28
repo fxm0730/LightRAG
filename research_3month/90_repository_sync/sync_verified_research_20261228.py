@@ -24,6 +24,9 @@ ARCHIVE = Path("research_3month/00_project_management/研究进度存档.md")
 MANIFEST = Path("research_3month/90_repository_sync/local_artifacts_sha256.txt")
 URL = "https://github.com/fxm0730/LightRAG.git"
 CLOUD = {
+    INT / "alg19_batch.py": (
+        Path("/mnt/d/xiangmu/alg19_batch.py"),
+        "38fb0fce0ee49cf45c3e58ab30cbec471f1e2712deb89d04863c0f85879102f1"),
     INT / "results/ALG22_语义评价报告_20261228.md": (
         RES / "ALG22_语义评价报告_20261228.md",
         "909bb62bc693503285c9010003d13f7115696d143242936c0d83ba893ee07fd5"),
@@ -195,10 +198,8 @@ def build_plan():
         root = ALG / rel
         for p in walk_code(root):
             source(p, DEST / rel / p.relative_to(root))
-    for name in ("alg19_batch.py", "alg20_review.py"):
-        p = PROJECT.parent / name
-        require(p.is_file(), f"缺少已完成的程序：{p}")
-        source(p, INT / name)
+    # The exact archived ALG19 and ALG20 programs are in CLOUD. Missing local
+    # copies are restored from their SHA256-verified committed copies, not rerun.
 
     # Verified run metadata only (never open checkpoints).
     runs = ["NER_04_bac_gnn_crf_external_v1_1", "NER_05_bac_gnn_crf_gated_v1_1",
