@@ -2,6 +2,8 @@
 
 本目录用于统一管理“东北民族地方志知识图谱与语义增强图检索智能问答”研究成果。研究先以《吉林通志》为对象，再扩展其他东北地方志；算法方向为 **BAC-GNN-CRF 与 LightRAG 协同**。
 
+**成果索引更新日期：2026年12月28日。** 已核验公开研究成果完成同步；研究计划暂停，恢复断点为 ALG-23。详细状态以唯一进度存档为准。
+
 ## 唯一权威进度文件
 
 - [研究进度存档.md](./00_project_management/研究进度存档.md)
@@ -13,10 +15,10 @@
 
 | 目录 | 内容 | 当前状态 |
 |---|---|---|
-| `00_project_management/` | 唯一进度存档、研究计划与管理规则 | 持续更新 |
-| `20_algorithm/BAC-GNN-CRF/` | BAC-GNN-CRF源码、实验协议、指标台账、验证报告 | 三种子匹配实验完成；消融与独立测试待开展 |
+| `00_project_management/` | 唯一进度存档与允许公开的管理资料 | 2026-12-28已同步 |
+| `20_algorithm/BAC-GNN-CRF/` | BAC-GNN-CRF源码、实验协议、指标台账、验证报告及协同抽取 | NER训练、三种子比较及ALG-13至ALG-22公开成果已归档；正式消融与独立测试待开展 |
 | `30_knowledge_graph/Jilin-Tongzhi/` | 吉林通志V7.3基准、V7.4治理与发布清单 | 基准已形成，质量治理继续 |
-| `90_repository_sync/` | 本地工作区到GitHub的同步规范与脚本 | 本次建立 |
+| `90_repository_sync/` | 本地工作区到GitHub的同步规范、脚本与SHA256清单 | 2026-12-28通过远程回读验收 |
 
 吉林通志详细成果目录：[《吉林通志》知识图谱成果归档](./30_knowledge_graph/Jilin-Tongzhi/README.md)。
 
@@ -24,7 +26,7 @@
 
 1. **研究基础与数据准备**：Schema、吉林通志V7.3基准图谱和V7.4质量治理成果已形成；仍有关系语义审核和数据治理工作。
 2. **BAC-GNN-CRF算法研发**：NER-01至NER-05模型及门控模块已研发；NER-04/NER-05三种子匹配实验六组训练全部完成，已形成均值、样本标准差和配对差值；消融与独立测试待开展。
-3. **BAC-GNN-CRF与LightRAG协同**：正式联合抽取接口、字段映射和证据约束流程尚未完成。
+3. **BAC-GNN-CRF与LightRAG协同**：已完成安全推理、原生协同抽取接口、11页真实语料A/B/C对照实验、Schema冲突诊断及87条样本AI辅助人工确认评价（ALG-13至ALG-22）；未证明语义性能提升，待完善关系约束与证据验证（ALG-23）。
 4. **吉林通志图谱深化**：现有V7.3为基准；模型增强抽取、融合和人工复核尚待完成。
 5. **语义增强图检索与智能问答**：完整协同检索与正式问答评价尚待完成。
 6. **跨地方志扩展、论文和成果交付**：尚待后续开展。
@@ -38,6 +40,10 @@
 - 详见[ALG-12.5三种子最终比较报告](./20_algorithm/BAC-GNN-CRF/reports/ALG-12.5_three_seed_final_comparison.md)。
 - 章节语义节点保持禁用；当前外部词向量为200维轻量资源，不能表述为完整复现原论文全部资源。
 
+- 12月28日三组对照实验、结构指标和加权语义评价已归档：[ALG-19汇总](./20_algorithm/BAC-GNN-CRF/experiments/integration/results/alg19_abc_summary_v1_0.json)、[ALG-22语义评价报告](./20_algorithm/BAC-GNN-CRF/experiments/integration/results/ALG22_语义评价报告_20261228.md)。原始LightRAG的加权关系支持率为80.00%，NER辅助为70.57%，NER+Schema为8.28%；仅为定向11页预测条目的分层估计，不是独立测试集F1。保留一项评级备注冲突，不以代码命中代替语义正确。
+- 最新正式图谱仍保持V7.3基准（6957实体、7649关系）；12月28日未修改正式图谱，协同检索问答正式评价尚未完成。
+- [SHA256同步清单](./90_repository_sync/local_artifacts_sha256.txt)；本次已验收公开成果提交 [02ac212](https://github.com/fxm0730/LightRAG/commit/02ac212000ef92658d46160e7312df87ce62acd4)。旧 `research/` 为历史资料入口，不再单独维护当前进度。
+
 ## 工作区与存储位置
 
 | 类型 | 路径 |
@@ -45,7 +51,7 @@
 | 主项目本地目录 | `D:\xiangmu\LightRAG-main` |
 | WSL主项目路径 | `/mnt/d/xiangmu/LightRAG-main` |
 | BAC-GNN-CRF源码与训练器 | `/home/fangx/bac_gnn_crf_research` |
-| BAC-GNN-CRF正式实验输出 | `/mnt/f/bac_gnn_crf_research/experiments` |
+| BAC-GNN-CRF正式实验输出 | `/mnt/f/BAC+LightRAG/bac_gnn_crf_research/experiments` |
 | 本地吉林通志发布包 | `/mnt/d/xiangmu/LightRAG-main/github_release_jilin` |
 | 远程GitHub仓库 | [fxm0730/LightRAG](https://github.com/fxm0730/LightRAG) |
 
@@ -56,6 +62,8 @@
 应同步：研究文档、源代码、训练/评测脚本、JSON验证报告、运行清单、结果摘要、最终CSV/GraphML/Gephi成果及文件校验清单。
 
 默认不上传：`.env`、API密钥、虚拟环境、缓存、原始受版权/许可约束的数据集、完整训练检查点（`.pt`）、预训练权重、外部词向量二进制文件。大型文件继续保存在受控本地存储中，在仓库中记录路径、大小、SHA256和验收状态。
+
+本项目两份保护文件（执行原则及研究规划方案）始终仅保存在本地。真实原文页、完整提示词、原始模型响应与盲审原始材料不公开。
 
 ## 更新原则
 
