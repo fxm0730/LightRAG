@@ -1,0 +1,6044 @@
+{
+  "draft_fields": [
+    "unique_relation_mapping",
+    "draft_forward_only",
+    "draft_both",
+    "draft_reverse_only",
+    "draft_type_review",
+    "endpoint_type_pending"
+  ],
+  "draft_totals": {
+    "A": [
+      15,
+      1,
+      9,
+      0,
+      4,
+      1
+    ],
+    "B": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "C": [
+      207,
+      53,
+      23,
+      13,
+      116,
+      2
+    ]
+  },
+  "formal_graph_modified": false,
+  "input_sha256": "606f5a6d134a255514e3b67c8856f9d52364907da543fee1e0aaf885bb57962e",
+  "label_classes": {
+    "明确未映射": 43
+  },
+  "manual_approval": false,
+  "missing_endpoint_relations": [
+    {
+      "arm": "C",
+      "description": [
+        "《皇朝文獻通考》附载锦州府的驻防之例。"
+      ],
+      "file": "0018_p0040.txt",
+      "in_page": [
+        true
+      ],
+      "label": "RECORDED_IN",
+      "missing_names": [
+        "錦州"
+      ],
+      "source": "皇朝文獻通考",
+      "target": "錦州"
+    },
+    {
+      "arm": "B",
+      "description": [
+        "辛亥年皇帝出猎于叶赫地。"
+      ],
+      "file": "0018_p0287.txt",
+      "in_page": [
+        true
+      ],
+      "label": "出猎",
+      "missing_names": [
+        "辛亥"
+      ],
+      "source": "葉赫",
+      "target": "辛亥"
+    },
+    {
+      "arm": "A",
+      "description": [
+        "崇德二年闰四月乙卯，太宗在叶赫狩猎。"
+      ],
+      "file": "0018_p0289.txt",
+      "in_page": [
+        false
+      ],
+      "label": "时间,狩猎",
+      "missing_names": [
+        "崇德二年"
+      ],
+      "source": "崇德二年",
+      "target": "叶赫"
+    }
+  ],
+  "non_strict": [
+    {
+      "category": "明确未映射",
+      "description": [
+        "四厅不隶于府，事皆专达分巡道。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 44,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0040.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "分巡道",
+      "target": "吉林",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "副都统全制三姓之地。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 46,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0040.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "副都統",
+      "target": "三姓",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "副都统全制珲春之地。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 47,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0040.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "副都統",
+      "target": "琿春",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "副都统全制甯古塔之地。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 45,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0040.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "副都統",
+      "target": "甯古塔",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "吉林府将军治所类比于盛京之奉天，故为分图之首。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 27,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0040.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "吉林府",
+      "target": "盛京",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "长春府虽建府号而不置倚郭之县，图例与州縣相同。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 32,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0040.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "長春府",
+      "target": "吉林府",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "塞亨布克沙现居宁古塔。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 78,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "塞亨布克沙",
+      "target": "甯古塔",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "多济里为两红旗一路主帅，布尔萨海为其副将。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 50,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "多濟里",
+      "target": "布爾薩海",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "多济里为两红旗一路主帅，方金为其副将。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 49,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "多濟里",
+      "target": "方金",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "多济里为两红旗一路主帅，瑚什为其副将。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 53,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "多濟里",
+      "target": "瑚什",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "多济里率兵由瑚叶进兵。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 69,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "多濟里",
+      "target": "瑚葉",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "多济里为两红旗一路主帅，聶努克为其副将。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 52,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "多濟里",
+      "target": "聶努克",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "多济里率兵由锡琳进兵。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 68,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "多濟里",
+      "target": "錫琳",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "多济里为两红旗一路主帅，雅尔堪为其副将。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 51,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "多濟里",
+      "target": "雅爾堪",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "多济里率兵由雅兰进兵。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 67,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "多濟里",
+      "target": "雅蘭",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "巴海征服塞亨布克沙等人。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 76,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "巴海",
+      "target": "塞亨布克沙",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "巴海征服招伊兄弟等人。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 77,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "巴海",
+      "target": "招伊兄弟",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "扎福尼为两蓝旗一路主帅，塞格为其副将。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 58,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "扎福尼",
+      "target": "塞格",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "扎福尼为两蓝旗一路主帅，多蘭为其副将。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 56,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "扎福尼",
+      "target": "多蘭",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "扎福尼率兵由尼满进兵。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 71,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "扎福尼",
+      "target": "尼滿",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "扎福尼为两蓝旗一路主帅，托密善为其副将。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 57,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "扎福尼",
+      "target": "托密善",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "扎福尼为两蓝旗一路主帅，特穆祿为其副将。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 54,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "扎福尼",
+      "target": "特穆祿",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "扎福尼为两蓝旗一路主帅，諾穆齊为其副将。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 55,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "扎福尼",
+      "target": "諾穆齊",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "扎福尼率兵由阿库里进兵。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 70,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "扎福尼",
+      "target": "阿庫里",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "招伊兄弟现居宁古塔。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 79,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "招伊兄弟",
+      "target": "甯古塔",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "武什塔为两白旗一路主帅，和勒多为其副将。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 60,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "武什塔",
+      "target": "和勒多",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "武什塔为两白旗一路主帅，宜尔海为其副将。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 64,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "武什塔",
+      "target": "宜爾海",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "武什塔为两白旗一路主帅，拜斯哈尔为其副将。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 61,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "武什塔",
+      "target": "拜斯哈爾",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "武什塔为两白旗一路主帅，滿岱为其副将。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 63,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "武什塔",
+      "target": "滿岱",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "武什塔军律内增一款涉及乌扎拉部。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 75,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "武什塔",
+      "target": "烏扎拉部",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "武什塔为两白旗一路主帅，瑚新泰为其副将。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 62,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "武什塔",
+      "target": "瑚新泰",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "武什塔为两白旗一路主帅，瑭糾为其副将。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 59,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "武什塔",
+      "target": "瑭糾",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "武什塔率兵由诺啰进兵。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 72,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "武什塔",
+      "target": "諾囉",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "武什塔率兵由阿万进兵。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 73,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "武什塔",
+      "target": "阿萬",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "武巴海为两黄旗一路主帅，伊里布为其副将。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 47,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "武巴海",
+      "target": "伊里布",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "武巴海为两黄旗一路主帅，叟塞为其副将。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 45,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "武巴海",
+      "target": "叟塞",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "武巴海为两黄旗一路主帅，昂金为其副将。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 43,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "武巴海",
+      "target": "昂金",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "武巴海军律内增一款涉及乌扎拉部。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 74,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "武巴海",
+      "target": "烏扎拉部",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "武巴海为两黄旗一路主帅，蒙格为其副将。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 48,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "武巴海",
+      "target": "蒙格",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "武巴海为两黄旗一路主帅，謨默里为其副将。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 44,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "武巴海",
+      "target": "謨默里",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "武巴海为两黄旗一路主帅，鄂屯为其副将。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 46,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "武巴海",
+      "target": "鄂屯",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "武巴海率兵由额勒约索进兵。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 66,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "武巴海",
+      "target": "額勒約索",
+      "trace": "原始字段一致"
+    },
+    {
+      "category": "明确未映射",
+      "description": [
+        "武巴海率兵由额赫库揄进兵。"
+      ],
+      "detected_lines": [
+        {
+          "keyword": "UNMAPPED_RELATION",
+          "line": 65,
+          "response": 1
+        }
+      ],
+      "file": "0018_p0288.txt",
+      "keyword": "UNMAPPED_RELATION",
+      "raw_keyword": "UNMAPPED_RELATION",
+      "source": "武巴海",
+      "target": "額赫庫揄",
+      "trace": "原始字段一致"
+    }
+  ],
+  "notes": [
+    "整字段去首尾空白后与正式英文标识严格比较。未映射标志单独记录。",
+    "原始响应仅按已知格式与同向端点定位，字段差异需核对。未定位或多行不能确定原因。",
+    "有向端点对按页去重，忽略关键词，仅用于判断端点组合变化。",
+    "原文为本批输入的页文本，仍需按研究要求核对影印页。"
+  ],
+  "pair_diffs": [
+    {
+      "comparison": "B→C",
+      "file": "0018_p0040.txt",
+      "left_only": [
+        [
+          "吉林",
+          "五常"
+        ],
+        [
+          "吉林",
+          "伯都訥"
+        ],
+        [
+          "吉林",
+          "賓州"
+        ],
+        [
+          "吉林",
+          "阿勒楚喀"
+        ],
+        [
+          "吉林",
+          "雙城"
+        ],
+        [
+          "吉林府",
+          "伊通州"
+        ],
+        [
+          "吉林府",
+          "奉天"
+        ],
+        [
+          "吉林府",
+          "敦化縣"
+        ],
+        [
+          "長春府",
+          "農安縣"
+        ]
+      ],
+      "reversal_candidates": [
+        [
+          "五常",
+          "吉林"
+        ],
+        [
+          "伊通州",
+          "吉林府"
+        ],
+        [
+          "伯都訥",
+          "吉林"
+        ],
+        [
+          "敦化縣",
+          "吉林府"
+        ],
+        [
+          "賓州",
+          "吉林"
+        ],
+        [
+          "農安縣",
+          "長春府"
+        ],
+        [
+          "阿勒楚喀",
+          "吉林"
+        ],
+        [
+          "雙城",
+          "吉林"
+        ]
+      ],
+      "right_only": [
+        [
+          "三姓",
+          "吉林"
+        ],
+        [
+          "五常",
+          "吉林"
+        ],
+        [
+          "伊通州",
+          "吉林府"
+        ],
+        [
+          "伯都訥",
+          "吉林"
+        ],
+        [
+          "分巡道",
+          "吉林"
+        ],
+        [
+          "吉林",
+          "吉林府"
+        ],
+        [
+          "吉林府",
+          "將軍治所"
+        ],
+        [
+          "吉林通志圖例",
+          "裴氏分率之義"
+        ],
+        [
+          "吉林通志圖例",
+          "駐防"
+        ],
+        [
+          "敦化縣",
+          "吉林府"
+        ],
+        [
+          "琿春",
+          "吉林"
+        ],
+        [
+          "甯古塔",
+          "吉林"
+        ],
+        [
+          "盛京",
+          "奉天"
+        ],
+        [
+          "賓州",
+          "吉林"
+        ],
+        [
+          "農安縣",
+          "長春府"
+        ],
+        [
+          "長春府",
+          "吉林府"
+        ],
+        [
+          "阿勒楚喀",
+          "吉林"
+        ],
+        [
+          "雙城",
+          "吉林"
+        ]
+      ],
+      "shared": 8
+    },
+    {
+      "comparison": "A→B",
+      "file": "0018_p0040.txt",
+      "left_only": [
+        [
+          "五常",
+          "分巡道"
+        ],
+        [
+          "伯都讷",
+          "分巡道"
+        ],
+        [
+          "副都统",
+          "三姓"
+        ],
+        [
+          "副都统",
+          "珲春"
+        ],
+        [
+          "副都统",
+          "甯古塔"
+        ],
+        [
+          "双城",
+          "分巡道"
+        ],
+        [
+          "吉林",
+          "三姓"
+        ],
+        [
+          "吉林",
+          "伯都讷"
+        ],
+        [
+          "吉林",
+          "双城"
+        ],
+        [
+          "吉林",
+          "吉林府"
+        ],
+        [
+          "吉林",
+          "宾州"
+        ],
+        [
+          "吉林",
+          "珲春"
+        ],
+        [
+          "吉林",
+          "甯古塔"
+        ],
+        [
+          "吉林",
+          "长春府"
+        ],
+        [
+          "吉林府",
+          "敦化县"
+        ],
+        [
+          "吉林府",
+          "直隶州"
+        ],
+        [
+          "吉林通志圖例",
+          "裴氏分率之义"
+        ],
+        [
+          "宾州",
+          "分巡道"
+        ],
+        [
+          "盛京",
+          "奉天"
+        ],
+        [
+          "长春府",
+          "农安县"
+        ],
+        [
+          "阿勒楚喀",
+          "吉林府"
+        ]
+      ],
+      "reversal_candidates": [],
+      "right_only": [
+        [
+          "副都統",
+          "三姓"
+        ],
+        [
+          "副都統",
+          "琿春"
+        ],
+        [
+          "副都統",
+          "甯古塔"
+        ],
+        [
+          "吉林",
+          "伯都訥"
+        ],
+        [
+          "吉林",
+          "賓州"
+        ],
+        [
+          "吉林",
+          "阿勒楚喀"
+        ],
+        [
+          "吉林",
+          "雙城"
+        ],
+        [
+          "吉林府",
+          "奉天"
+        ],
+        [
+          "吉林府",
+          "敦化縣"
+        ],
+        [
+          "皇朝文獻通考",
+          "奉天"
+        ],
+        [
+          "皇朝文獻通考",
+          "錦州"
+        ],
+        [
+          "長春府",
+          "農安縣"
+        ]
+      ],
+      "shared": 5
+    },
+    {
+      "comparison": "A→C",
+      "file": "0018_p0040.txt",
+      "left_only": [
+        [
+          "五常",
+          "分巡道"
+        ],
+        [
+          "伯都讷",
+          "分巡道"
+        ],
+        [
+          "副都统",
+          "三姓"
+        ],
+        [
+          "副都统",
+          "珲春"
+        ],
+        [
+          "副都统",
+          "甯古塔"
+        ],
+        [
+          "双城",
+          "分巡道"
+        ],
+        [
+          "吉林",
+          "三姓"
+        ],
+        [
+          "吉林",
+          "五常"
+        ],
+        [
+          "吉林",
+          "伯都讷"
+        ],
+        [
+          "吉林",
+          "双城"
+        ],
+        [
+          "吉林",
+          "宾州"
+        ],
+        [
+          "吉林",
+          "珲春"
+        ],
+        [
+          "吉林",
+          "甯古塔"
+        ],
+        [
+          "吉林",
+          "长春府"
+        ],
+        [
+          "吉林府",
+          "伊通州"
+        ],
+        [
+          "吉林府",
+          "敦化县"
+        ],
+        [
+          "吉林府",
+          "直隶州"
+        ],
+        [
+          "吉林通志圖例",
+          "裴氏分率之义"
+        ],
+        [
+          "宾州",
+          "分巡道"
+        ],
+        [
+          "长春府",
+          "农安县"
+        ],
+        [
+          "阿勒楚喀",
+          "吉林府"
+        ]
+      ],
+      "reversal_candidates": [
+        [
+          "三姓",
+          "吉林"
+        ],
+        [
+          "五常",
+          "吉林"
+        ],
+        [
+          "伊通州",
+          "吉林府"
+        ],
+        [
+          "甯古塔",
+          "吉林"
+        ]
+      ],
+      "right_only": [
+        [
+          "三姓",
+          "吉林"
+        ],
+        [
+          "五常",
+          "吉林"
+        ],
+        [
+          "伊通州",
+          "吉林府"
+        ],
+        [
+          "伯都訥",
+          "吉林"
+        ],
+        [
+          "分巡道",
+          "吉林"
+        ],
+        [
+          "副都統",
+          "三姓"
+        ],
+        [
+          "副都統",
+          "琿春"
+        ],
+        [
+          "副都統",
+          "甯古塔"
+        ],
+        [
+          "吉林府",
+          "將軍治所"
+        ],
+        [
+          "吉林通志圖例",
+          "裴氏分率之義"
+        ],
+        [
+          "吉林通志圖例",
+          "駐防"
+        ],
+        [
+          "敦化縣",
+          "吉林府"
+        ],
+        [
+          "琿春",
+          "吉林"
+        ],
+        [
+          "甯古塔",
+          "吉林"
+        ],
+        [
+          "皇朝文獻通考",
+          "奉天"
+        ],
+        [
+          "皇朝文獻通考",
+          "錦州"
+        ],
+        [
+          "賓州",
+          "吉林"
+        ],
+        [
+          "農安縣",
+          "長春府"
+        ],
+        [
+          "長春府",
+          "吉林府"
+        ],
+        [
+          "阿勒楚喀",
+          "吉林"
+        ],
+        [
+          "雙城",
+          "吉林"
+        ]
+      ],
+      "shared": 5
+    },
+    {
+      "comparison": "B→C",
+      "file": "0018_p0061.txt",
+      "left_only": [
+        [
+          "吉林通志",
+          "葉赫"
+        ],
+        [
+          "甯古塔",
+          "拉發"
+        ]
+      ],
+      "reversal_candidates": [],
+      "right_only": [
+        [
+          "拉發",
+          "烏扎拉部落"
+        ],
+        [
+          "貝勒",
+          "葉赫"
+        ]
+      ],
+      "shared": 7
+    },
+    {
+      "comparison": "A→B",
+      "file": "0018_p0061.txt",
+      "left_only": [
+        [
+          "烏扎拉部落",
+          "甯古塔"
+        ]
+      ],
+      "reversal_candidates": [
+        [
+          "甯古塔",
+          "烏扎拉部落"
+        ]
+      ],
+      "right_only": [
+        [
+          "吉林通志",
+          "吉思哈"
+        ],
+        [
+          "吉林通志",
+          "蒙阿圖"
+        ],
+        [
+          "甯古塔",
+          "烏扎拉部落"
+        ]
+      ],
+      "shared": 6
+    },
+    {
+      "comparison": "A→C",
+      "file": "0018_p0061.txt",
+      "left_only": [
+        [
+          "吉林通志",
+          "葉赫"
+        ],
+        [
+          "烏扎拉部落",
+          "甯古塔"
+        ],
+        [
+          "甯古塔",
+          "拉發"
+        ]
+      ],
+      "reversal_candidates": [
+        [
+          "甯古塔",
+          "烏扎拉部落"
+        ]
+      ],
+      "right_only": [
+        [
+          "吉林通志",
+          "吉思哈"
+        ],
+        [
+          "吉林通志",
+          "蒙阿圖"
+        ],
+        [
+          "拉發",
+          "烏扎拉部落"
+        ],
+        [
+          "甯古塔",
+          "烏扎拉部落"
+        ],
+        [
+          "貝勒",
+          "葉赫"
+        ]
+      ],
+      "shared": 4
+    },
+    {
+      "comparison": "B→C",
+      "file": "0018_p0066.txt",
+      "left_only": [
+        [
+          "吉林",
+          "差徭"
+        ],
+        [
+          "大學士",
+          "烏喇"
+        ],
+        [
+          "大學士",
+          "甯古塔"
+        ],
+        [
+          "巴海",
+          "瓦禮祜"
+        ],
+        [
+          "巴海",
+          "薩布素"
+        ],
+        [
+          "甯古塔將軍",
+          "巴海"
+        ],
+        [
+          "甯古塔將軍",
+          "瓦禮祜"
+        ],
+        [
+          "甯古塔將軍",
+          "薩布素"
+        ],
+        [
+          "盜探人",
+          "差徭"
+        ],
+        [
+          "薩布素",
+          "瓦禮祜"
+        ],
+        [
+          "遼陽",
+          "烏喇"
+        ]
+      ],
+      "reversal_candidates": [
+        [
+          "巴海",
+          "甯古塔將軍"
+        ]
+      ],
+      "right_only": [
+        [
+          "兵丁",
+          "吉林"
+        ],
+        [
+          "兵丁",
+          "差徭"
+        ],
+        [
+          "吉林通志",
+          "流徙甯古塔烏喇人犯"
+        ],
+        [
+          "巴海",
+          "甯古塔將軍"
+        ],
+        [
+          "流徙甯古塔烏喇人犯",
+          "差徭"
+        ],
+        [
+          "流徙甯古塔烏喇人犯",
+          "烏喇"
+        ],
+        [
+          "流徙甯古塔烏喇人犯",
+          "甯古塔"
+        ],
+        [
+          "流徙甯古塔烏喇人犯",
+          "遼陽"
+        ],
+        [
+          "瓦禮祜",
+          "副都統"
+        ],
+        [
+          "緝獲盜探人官兵",
+          "議敘"
+        ],
+        [
+          "薩布素",
+          "副都統"
+        ]
+      ],
+      "shared": 0
+    },
+    {
+      "comparison": "A→B",
+      "file": "0018_p0066.txt",
+      "left_only": [
+        [
+          "兵丁",
+          "吉林"
+        ],
+        [
+          "副都統薩布素",
+          "吉林"
+        ],
+        [
+          "吉林通志",
+          "吉林"
+        ],
+        [
+          "官兵",
+          "盜探人"
+        ],
+        [
+          "海題",
+          "盜探人"
+        ],
+        [
+          "瓦禮祜",
+          "吉林"
+        ],
+        [
+          "甯古塔",
+          "烏喇"
+        ],
+        [
+          "甯古塔將軍巴海",
+          "吉林"
+        ],
+        [
+          "遼陽",
+          "甯古塔"
+        ],
+        [
+          "鷹鸇",
+          "兵丁"
+        ]
+      ],
+      "reversal_candidates": [],
+      "right_only": [
+        [
+          "吉林",
+          "差徭"
+        ],
+        [
+          "巴海",
+          "瓦禮祜"
+        ],
+        [
+          "巴海",
+          "薩布素"
+        ],
+        [
+          "甯古塔將軍",
+          "巴海"
+        ],
+        [
+          "甯古塔將軍",
+          "瓦禮祜"
+        ],
+        [
+          "甯古塔將軍",
+          "薩布素"
+        ],
+        [
+          "盜探人",
+          "差徭"
+        ],
+        [
+          "薩布素",
+          "瓦禮祜"
+        ],
+        [
+          "遼陽",
+          "烏喇"
+        ]
+      ],
+      "shared": 2
+    },
+    {
+      "comparison": "A→C",
+      "file": "0018_p0066.txt",
+      "left_only": [
+        [
+          "副都統薩布素",
+          "吉林"
+        ],
+        [
+          "吉林通志",
+          "吉林"
+        ],
+        [
+          "大學士",
+          "烏喇"
+        ],
+        [
+          "大學士",
+          "甯古塔"
+        ],
+        [
+          "官兵",
+          "盜探人"
+        ],
+        [
+          "海題",
+          "盜探人"
+        ],
+        [
+          "瓦禮祜",
+          "吉林"
+        ],
+        [
+          "甯古塔",
+          "烏喇"
+        ],
+        [
+          "甯古塔將軍巴海",
+          "吉林"
+        ],
+        [
+          "遼陽",
+          "甯古塔"
+        ],
+        [
+          "鷹鸇",
+          "兵丁"
+        ]
+      ],
+      "reversal_candidates": [],
+      "right_only": [
+        [
+          "兵丁",
+          "差徭"
+        ],
+        [
+          "吉林通志",
+          "流徙甯古塔烏喇人犯"
+        ],
+        [
+          "巴海",
+          "甯古塔將軍"
+        ],
+        [
+          "流徙甯古塔烏喇人犯",
+          "差徭"
+        ],
+        [
+          "流徙甯古塔烏喇人犯",
+          "烏喇"
+        ],
+        [
+          "流徙甯古塔烏喇人犯",
+          "甯古塔"
+        ],
+        [
+          "流徙甯古塔烏喇人犯",
+          "遼陽"
+        ],
+        [
+          "瓦禮祜",
+          "副都統"
+        ],
+        [
+          "緝獲盜探人官兵",
+          "議敘"
+        ],
+        [
+          "薩布素",
+          "副都統"
+        ]
+      ],
+      "shared": 1
+    },
+    {
+      "comparison": "B→C",
+      "file": "0018_p0069.txt",
+      "left_only": [
+        [
+          "佟寶",
+          "烏喇"
+        ],
+        [
+          "吉林",
+          "黑龍江"
+        ],
+        [
+          "巴海",
+          "新滿洲"
+        ],
+        [
+          "烏拉",
+          "松花江"
+        ],
+        [
+          "薩布素",
+          "松花江"
+        ],
+        [
+          "薩布素",
+          "黑龍江"
+        ]
+      ],
+      "reversal_candidates": [],
+      "right_only": [
+        [
+          "佟寶",
+          "副都統"
+        ],
+        [
+          "吉林通志",
+          "吉林"
+        ],
+        [
+          "新滿洲",
+          "殷圖"
+        ],
+        [
+          "松花江",
+          "黑龍江"
+        ],
+        [
+          "殷圖",
+          "甯古塔將軍"
+        ],
+        [
+          "烏拉錫特庫",
+          "烏拉"
+        ],
+        [
+          "羅刹",
+          "甯古塔"
+        ],
+        [
+          "蒙古",
+          "薩布素"
+        ],
+        [
+          "薩布素",
+          "烏拉"
+        ],
+        [
+          "錫伯",
+          "薩布素"
+        ]
+      ],
+      "shared": 4
+    },
+    {
+      "comparison": "A→B",
+      "file": "0018_p0069.txt",
+      "left_only": [
+        [
+          "佟寶",
+          "烏拉"
+        ],
+        [
+          "吉林通志",
+          "吉林"
+        ],
+        [
+          "巴海",
+          "甯古塔"
+        ],
+        [
+          "新滿洲",
+          "殷圖"
+        ],
+        [
+          "殷圖",
+          "羅刹"
+        ],
+        [
+          "烏拉副都統",
+          "烏拉"
+        ],
+        [
+          "甯古塔",
+          "烏拉"
+        ]
+      ],
+      "reversal_candidates": [],
+      "right_only": [
+        [
+          "佟寶",
+          "烏喇"
+        ],
+        [
+          "吉林",
+          "松花江"
+        ],
+        [
+          "吉林",
+          "黑龍江"
+        ],
+        [
+          "巴海",
+          "新滿洲"
+        ]
+      ],
+      "shared": 6
+    },
+    {
+      "comparison": "A→C",
+      "file": "0018_p0069.txt",
+      "left_only": [
+        [
+          "佟寶",
+          "烏拉"
+        ],
+        [
+          "巴海",
+          "甯古塔"
+        ],
+        [
+          "殷圖",
+          "羅刹"
+        ],
+        [
+          "烏拉",
+          "松花江"
+        ],
+        [
+          "烏拉副都統",
+          "烏拉"
+        ],
+        [
+          "甯古塔",
+          "烏拉"
+        ],
+        [
+          "薩布素",
+          "松花江"
+        ],
+        [
+          "薩布素",
+          "黑龍江"
+        ]
+      ],
+      "reversal_candidates": [],
+      "right_only": [
+        [
+          "佟寶",
+          "副都統"
+        ],
+        [
+          "吉林",
+          "松花江"
+        ],
+        [
+          "松花江",
+          "黑龍江"
+        ],
+        [
+          "殷圖",
+          "甯古塔將軍"
+        ],
+        [
+          "烏拉錫特庫",
+          "烏拉"
+        ],
+        [
+          "羅刹",
+          "甯古塔"
+        ],
+        [
+          "蒙古",
+          "薩布素"
+        ],
+        [
+          "薩布素",
+          "烏拉"
+        ],
+        [
+          "錫伯",
+          "薩布素"
+        ]
+      ],
+      "shared": 5
+    },
+    {
+      "comparison": "B→C",
+      "file": "0018_p0286.txt",
+      "left_only": [
+        [
+          "大月部",
+          "康柱"
+        ],
+        [
+          "額克",
+          "星格"
+        ]
+      ],
+      "reversal_candidates": [],
+      "right_only": [
+        [
+          "伊扎納",
+          "黑龍江"
+        ],
+        [
+          "伊扣扎",
+          "瓦爾喀"
+        ],
+        [
+          "伽期納",
+          "黑龍江"
+        ],
+        [
+          "吉林通志",
+          "蒙阿圖"
+        ],
+        [
+          "察球",
+          "大月部"
+        ],
+        [
+          "恰克謨",
+          "大月部"
+        ],
+        [
+          "托思科",
+          "大月部"
+        ],
+        [
+          "濟喇",
+          "瓦爾喀"
+        ],
+        [
+          "瓦爾禪",
+          "瓦爾喀"
+        ],
+        [
+          "羌圖禮",
+          "大月部"
+        ],
+        [
+          "薩克提",
+          "黑龍江"
+        ],
+        [
+          "鄂哩喀",
+          "黑龍江"
+        ]
+      ],
+      "shared": 10
+    },
+    {
+      "comparison": "A→B",
+      "file": "0018_p0286.txt",
+      "left_only": [
+        [
+          "伊扎纳",
+          "黑龙江"
+        ],
+        [
+          "伊扣",
+          "诺啰路呼尔哈部"
+        ],
+        [
+          "伽期纳",
+          "黑龙江"
+        ],
+        [
+          "吉思哈",
+          "瓦尔喀部"
+        ],
+        [
+          "吉林通志",
+          "蒙阿圖"
+        ],
+        [
+          "康柱",
+          "黑龙江"
+        ],
+        [
+          "扎济喇",
+          "诺啰路呼尔哈部"
+        ],
+        [
+          "武巴海",
+          "乌扎拉部"
+        ],
+        [
+          "武巴海",
+          "瓦尔喀部"
+        ],
+        [
+          "瓦尔喀部",
+          "朝鲜"
+        ],
+        [
+          "瓦尔禅",
+          "诺啰路呼尔哈部"
+        ],
+        [
+          "萨克提",
+          "黑龙江"
+        ],
+        [
+          "萨达兰",
+          "诺啰路呼尔哈部"
+        ],
+        [
+          "蒙阿圖",
+          "宁古塔"
+        ],
+        [
+          "蒙阿圖",
+          "瓦尔喀部"
+        ],
+        [
+          "鄂哩喀",
+          "黑龙江"
+        ]
+      ],
+      "reversal_candidates": [],
+      "right_only": [
+        [
+          "吉思哈",
+          "瓦爾喀"
+        ],
+        [
+          "大月部",
+          "康柱"
+        ],
+        [
+          "康柱",
+          "黑龍江"
+        ],
+        [
+          "東華錄",
+          "瓦爾喀"
+        ],
+        [
+          "武巴海",
+          "烏扎拉部"
+        ],
+        [
+          "武巴海",
+          "瓦爾喀"
+        ],
+        [
+          "瓦爾喀",
+          "朝鮮"
+        ],
+        [
+          "蒙阿圖",
+          "瓦爾喀"
+        ],
+        [
+          "蒙阿圖",
+          "甯古塔"
+        ],
+        [
+          "薩達蘭",
+          "瓦爾喀"
+        ],
+        [
+          "額克",
+          "星格"
+        ]
+      ],
+      "shared": 1
+    },
+    {
+      "comparison": "A→C",
+      "file": "0018_p0286.txt",
+      "left_only": [
+        [
+          "伊扎纳",
+          "黑龙江"
+        ],
+        [
+          "伊扣",
+          "诺啰路呼尔哈部"
+        ],
+        [
+          "伽期纳",
+          "黑龙江"
+        ],
+        [
+          "吉思哈",
+          "瓦尔喀部"
+        ],
+        [
+          "康柱",
+          "黑龙江"
+        ],
+        [
+          "扎济喇",
+          "诺啰路呼尔哈部"
+        ],
+        [
+          "武巴海",
+          "乌扎拉部"
+        ],
+        [
+          "武巴海",
+          "瓦尔喀部"
+        ],
+        [
+          "瓦尔喀部",
+          "朝鲜"
+        ],
+        [
+          "瓦尔禅",
+          "诺啰路呼尔哈部"
+        ],
+        [
+          "萨克提",
+          "黑龙江"
+        ],
+        [
+          "萨达兰",
+          "诺啰路呼尔哈部"
+        ],
+        [
+          "蒙阿圖",
+          "宁古塔"
+        ],
+        [
+          "蒙阿圖",
+          "瓦尔喀部"
+        ],
+        [
+          "鄂哩喀",
+          "黑龙江"
+        ]
+      ],
+      "reversal_candidates": [],
+      "right_only": [
+        [
+          "伊扎納",
+          "黑龍江"
+        ],
+        [
+          "伊扣扎",
+          "瓦爾喀"
+        ],
+        [
+          "伽期納",
+          "黑龍江"
+        ],
+        [
+          "吉思哈",
+          "瓦爾喀"
+        ],
+        [
+          "察球",
+          "大月部"
+        ],
+        [
+          "康柱",
+          "黑龍江"
+        ],
+        [
+          "恰克謨",
+          "大月部"
+        ],
+        [
+          "托思科",
+          "大月部"
+        ],
+        [
+          "東華錄",
+          "瓦爾喀"
+        ],
+        [
+          "武巴海",
+          "烏扎拉部"
+        ],
+        [
+          "武巴海",
+          "瓦爾喀"
+        ],
+        [
+          "濟喇",
+          "瓦爾喀"
+        ],
+        [
+          "瓦爾喀",
+          "朝鮮"
+        ],
+        [
+          "瓦爾禪",
+          "瓦爾喀"
+        ],
+        [
+          "羌圖禮",
+          "大月部"
+        ],
+        [
+          "蒙阿圖",
+          "瓦爾喀"
+        ],
+        [
+          "蒙阿圖",
+          "甯古塔"
+        ],
+        [
+          "薩克提",
+          "黑龍江"
+        ],
+        [
+          "薩達蘭",
+          "瓦爾喀"
+        ],
+        [
+          "鄂哩喀",
+          "黑龍江"
+        ]
+      ],
+      "shared": 2
+    },
+    {
+      "comparison": "B→C",
+      "file": "0018_p0287.txt",
+      "left_only": [
+        [
+          "吉思哈",
+          "武巴海"
+        ],
+        [
+          "噶爾珠",
+          "瓦爾喀"
+        ],
+        [
+          "塞紐克",
+          "瓦爾喀"
+        ],
+        [
+          "武巴海",
+          "噶爾珠"
+        ],
+        [
+          "葉赫",
+          "辛亥"
+        ]
+      ],
+      "reversal_candidates": [],
+      "right_only": [
+        [
+          "佟阿圖",
+          "章京"
+        ],
+        [
+          "克徹尼",
+          "章京"
+        ],
+        [
+          "噶爾珠",
+          "甯古塔"
+        ],
+        [
+          "塞紐克",
+          "章京"
+        ],
+        [
+          "昂金",
+          "章京"
+        ],
+        [
+          "沙努喀",
+          "章京"
+        ],
+        [
+          "蓋靑屯",
+          "使犬部"
+        ],
+        [
+          "郎格穆爾泰",
+          "章京"
+        ]
+      ],
+      "shared": 9
+    },
+    {
+      "comparison": "A→B",
+      "file": "0018_p0287.txt",
+      "left_only": [
+        [
+          "佟阿图",
+          "瓦尔喀"
+        ],
+        [
+          "僧格",
+          "盖青屯"
+        ],
+        [
+          "克彻尼",
+          "瓦尔喀"
+        ],
+        [
+          "吉思哈",
+          "宁古塔"
+        ],
+        [
+          "噶尔珠",
+          "宁古塔"
+        ],
+        [
+          "塞纽克",
+          "瓦尔喀"
+        ],
+        [
+          "昂金",
+          "瓦尔喀"
+        ],
+        [
+          "武巴海",
+          "噶尔珠"
+        ],
+        [
+          "武巴海",
+          "宁古塔"
+        ],
+        [
+          "武巴海",
+          "瓦尔喀"
+        ],
+        [
+          "武巴海",
+          "荆古尔岱"
+        ],
+        [
+          "沙努喀",
+          "瓦尔喀"
+        ],
+        [
+          "礼部",
+          "瓦尔喀"
+        ],
+        [
+          "穆尔泰",
+          "瓦尔喀"
+        ],
+        [
+          "索琐科",
+          "使犬部"
+        ],
+        [
+          "羌图礼玛尔罕",
+          "呼尔哈"
+        ],
+        [
+          "荆古尔岱",
+          "噶尔珠"
+        ],
+        [
+          "荆古尔岱",
+          "瓦尔喀"
+        ],
+        [
+          "辛亥",
+          "叶赫地"
+        ],
+        [
+          "郎格",
+          "瓦尔喀"
+        ]
+      ],
+      "reversal_candidates": [],
+      "right_only": [
+        [
+          "僧格",
+          "蓋靑屯"
+        ],
+        [
+          "吉思哈",
+          "甯古塔"
+        ],
+        [
+          "噶爾珠",
+          "瓦爾喀"
+        ],
+        [
+          "塞紐克",
+          "瓦爾喀"
+        ],
+        [
+          "武巴海",
+          "噶爾珠"
+        ],
+        [
+          "武巴海",
+          "瓦爾喀"
+        ],
+        [
+          "武巴海",
+          "甯古塔"
+        ],
+        [
+          "禮部",
+          "瓦爾喀"
+        ],
+        [
+          "索瑣科",
+          "使犬部"
+        ],
+        [
+          "羌圖禮瑪爾罕",
+          "呼爾哈"
+        ],
+        [
+          "荆古爾岱",
+          "瓦爾喀"
+        ],
+        [
+          "葉赫",
+          "辛亥"
+        ]
+      ],
+      "shared": 2
+    },
+    {
+      "comparison": "A→C",
+      "file": "0018_p0287.txt",
+      "left_only": [
+        [
+          "佟阿图",
+          "瓦尔喀"
+        ],
+        [
+          "僧格",
+          "盖青屯"
+        ],
+        [
+          "克彻尼",
+          "瓦尔喀"
+        ],
+        [
+          "吉思哈",
+          "宁古塔"
+        ],
+        [
+          "吉思哈",
+          "武巴海"
+        ],
+        [
+          "噶尔珠",
+          "宁古塔"
+        ],
+        [
+          "塞纽克",
+          "瓦尔喀"
+        ],
+        [
+          "昂金",
+          "瓦尔喀"
+        ],
+        [
+          "武巴海",
+          "噶尔珠"
+        ],
+        [
+          "武巴海",
+          "宁古塔"
+        ],
+        [
+          "武巴海",
+          "瓦尔喀"
+        ],
+        [
+          "武巴海",
+          "荆古尔岱"
+        ],
+        [
+          "沙努喀",
+          "瓦尔喀"
+        ],
+        [
+          "礼部",
+          "瓦尔喀"
+        ],
+        [
+          "穆尔泰",
+          "瓦尔喀"
+        ],
+        [
+          "索琐科",
+          "使犬部"
+        ],
+        [
+          "羌图礼玛尔罕",
+          "呼尔哈"
+        ],
+        [
+          "荆古尔岱",
+          "噶尔珠"
+        ],
+        [
+          "荆古尔岱",
+          "瓦尔喀"
+        ],
+        [
+          "辛亥",
+          "叶赫地"
+        ],
+        [
+          "郎格",
+          "瓦尔喀"
+        ]
+      ],
+      "reversal_candidates": [],
+      "right_only": [
+        [
+          "佟阿圖",
+          "章京"
+        ],
+        [
+          "僧格",
+          "蓋靑屯"
+        ],
+        [
+          "克徹尼",
+          "章京"
+        ],
+        [
+          "吉思哈",
+          "甯古塔"
+        ],
+        [
+          "噶爾珠",
+          "甯古塔"
+        ],
+        [
+          "塞紐克",
+          "章京"
+        ],
+        [
+          "昂金",
+          "章京"
+        ],
+        [
+          "武巴海",
+          "瓦爾喀"
+        ],
+        [
+          "武巴海",
+          "甯古塔"
+        ],
+        [
+          "沙努喀",
+          "章京"
+        ],
+        [
+          "禮部",
+          "瓦爾喀"
+        ],
+        [
+          "索瑣科",
+          "使犬部"
+        ],
+        [
+          "羌圖禮瑪爾罕",
+          "呼爾哈"
+        ],
+        [
+          "荆古爾岱",
+          "瓦爾喀"
+        ],
+        [
+          "蓋靑屯",
+          "使犬部"
+        ],
+        [
+          "郎格穆爾泰",
+          "章京"
+        ]
+      ],
+      "shared": 1
+    },
+    {
+      "comparison": "B→C",
+      "file": "0018_p0288.txt",
+      "left_only": [
+        [
+          "伊里布",
+          "武巴海"
+        ],
+        [
+          "叟塞",
+          "武巴海"
+        ],
+        [
+          "吉林通志",
+          "武巴海"
+        ],
+        [
+          "和勒多",
+          "武什塔"
+        ],
+        [
+          "塞格",
+          "扎福尼"
+        ],
+        [
+          "多濟里",
+          "兩紅旗"
+        ],
+        [
+          "多蘭",
+          "扎福尼"
+        ],
+        [
+          "宜爾海",
+          "武什塔"
+        ],
+        [
+          "巴海",
+          "烏扎拉部"
+        ],
+        [
+          "布爾薩海",
+          "多濟里"
+        ],
+        [
+          "扎福尼",
+          "兩藍旗"
+        ],
+        [
+          "托密善",
+          "扎福尼"
+        ],
+        [
+          "拜斯哈爾",
+          "武什塔"
+        ],
+        [
+          "方金",
+          "多濟里"
+        ],
+        [
+          "昂金",
+          "武巴海"
+        ],
+        [
+          "武什塔",
+          "兩白旗"
+        ],
+        [
+          "武巴海",
+          "兩黃旗"
+        ],
+        [
+          "滿岱",
+          "武什塔"
+        ],
+        [
+          "特穆祿",
+          "扎福尼"
+        ],
+        [
+          "瑚什",
+          "多濟里"
+        ],
+        [
+          "瑚新泰",
+          "武什塔"
+        ],
+        [
+          "瑭糾",
+          "武什塔"
+        ],
+        [
+          "聶努克",
+          "多濟里"
+        ],
+        [
+          "蒙格",
+          "武巴海"
+        ],
+        [
+          "諾穆齊",
+          "扎福尼"
+        ],
+        [
+          "謨默里",
+          "武巴海"
+        ],
+        [
+          "鄂屯",
+          "武巴海"
+        ],
+        [
+          "雅爾堪",
+          "多濟里"
+        ]
+      ],
+      "reversal_candidates": [
+        [
+          "多濟里",
+          "布爾薩海"
+        ],
+        [
+          "多濟里",
+          "方金"
+        ],
+        [
+          "多濟里",
+          "瑚什"
+        ],
+        [
+          "多濟里",
+          "聶努克"
+        ],
+        [
+          "多濟里",
+          "雅爾堪"
+        ],
+        [
+          "扎福尼",
+          "塞格"
+        ],
+        [
+          "扎福尼",
+          "多蘭"
+        ],
+        [
+          "扎福尼",
+          "托密善"
+        ],
+        [
+          "扎福尼",
+          "特穆祿"
+        ],
+        [
+          "扎福尼",
+          "諾穆齊"
+        ],
+        [
+          "武什塔",
+          "和勒多"
+        ],
+        [
+          "武什塔",
+          "宜爾海"
+        ],
+        [
+          "武什塔",
+          "拜斯哈爾"
+        ],
+        [
+          "武什塔",
+          "滿岱"
+        ],
+        [
+          "武什塔",
+          "瑚新泰"
+        ],
+        [
+          "武什塔",
+          "瑭糾"
+        ],
+        [
+          "武巴海",
+          "伊里布"
+        ],
+        [
+          "武巴海",
+          "叟塞"
+        ],
+        [
+          "武巴海",
+          "吉林通志"
+        ],
+        [
+          "武巴海",
+          "昂金"
+        ],
+        [
+          "武巴海",
+          "蒙格"
+        ],
+        [
+          "武巴海",
+          "謨默里"
+        ],
+        [
+          "武巴海",
+          "鄂屯"
+        ]
+      ],
+      "right_only": [
+        [
+          "多濟里",
+          "布爾薩海"
+        ],
+        [
+          "多濟里",
+          "方金"
+        ],
+        [
+          "多濟里",
+          "瑚什"
+        ],
+        [
+          "多濟里",
+          "瑚葉"
+        ],
+        [
+          "多濟里",
+          "聶努克"
+        ],
+        [
+          "多濟里",
+          "錫琳"
+        ],
+        [
+          "多濟里",
+          "雅爾堪"
+        ],
+        [
+          "多濟里",
+          "雅蘭"
+        ],
+        [
+          "巴海",
+          "塞亨布克沙"
+        ],
+        [
+          "巴海",
+          "招伊兄弟"
+        ],
+        [
+          "扎福尼",
+          "塞格"
+        ],
+        [
+          "扎福尼",
+          "多蘭"
+        ],
+        [
+          "扎福尼",
+          "尼滿"
+        ],
+        [
+          "扎福尼",
+          "托密善"
+        ],
+        [
+          "扎福尼",
+          "特穆祿"
+        ],
+        [
+          "扎福尼",
+          "諾穆齊"
+        ],
+        [
+          "扎福尼",
+          "阿庫里"
+        ],
+        [
+          "招伊兄弟",
+          "甯古塔"
+        ],
+        [
+          "武什塔",
+          "吉林通志"
+        ],
+        [
+          "武什塔",
+          "和勒多"
+        ],
+        [
+          "武什塔",
+          "宜爾海"
+        ],
+        [
+          "武什塔",
+          "拜斯哈爾"
+        ],
+        [
+          "武什塔",
+          "滿岱"
+        ],
+        [
+          "武什塔",
+          "烏扎拉部"
+        ],
+        [
+          "武什塔",
+          "瑚新泰"
+        ],
+        [
+          "武什塔",
+          "瑭糾"
+        ],
+        [
+          "武什塔",
+          "諾囉"
+        ],
+        [
+          "武什塔",
+          "阿萬"
+        ],
+        [
+          "武巴海",
+          "伊里布"
+        ],
+        [
+          "武巴海",
+          "叟塞"
+        ],
+        [
+          "武巴海",
+          "吉林通志"
+        ],
+        [
+          "武巴海",
+          "昂金"
+        ],
+        [
+          "武巴海",
+          "烏扎拉部"
+        ],
+        [
+          "武巴海",
+          "蒙格"
+        ],
+        [
+          "武巴海",
+          "謨默里"
+        ],
+        [
+          "武巴海",
+          "鄂屯"
+        ],
+        [
+          "武巴海",
+          "額勒約索"
+        ],
+        [
+          "武巴海",
+          "額赫庫揄"
+        ]
+      ],
+      "shared": 2
+    },
+    {
+      "comparison": "A→B",
+      "file": "0018_p0288.txt",
+      "left_only": [
+        [
+          "军律",
+          "乌扎拉部"
+        ],
+        [
+          "军律",
+          "乡导人"
+        ],
+        [
+          "吉林通志",
+          "八旗"
+        ],
+        [
+          "多济里",
+          "八旗"
+        ],
+        [
+          "多济里",
+          "布尔萨海"
+        ],
+        [
+          "多济里",
+          "方金"
+        ],
+        [
+          "多济里",
+          "瑚什"
+        ],
+        [
+          "多济里",
+          "瑚叶"
+        ],
+        [
+          "多济里",
+          "聂努克"
+        ],
+        [
+          "多济里",
+          "锡琳"
+        ],
+        [
+          "多济里",
+          "雅兰"
+        ],
+        [
+          "多济里",
+          "雅尔堪"
+        ],
+        [
+          "开国方略",
+          "八旗"
+        ],
+        [
+          "扎福尼",
+          "八旗"
+        ],
+        [
+          "扎福尼",
+          "善塞格"
+        ],
+        [
+          "扎福尼",
+          "多兰"
+        ],
+        [
+          "扎福尼",
+          "尼满"
+        ],
+        [
+          "扎福尼",
+          "托密"
+        ],
+        [
+          "扎福尼",
+          "特穆禄"
+        ],
+        [
+          "扎福尼",
+          "诺穆齐"
+        ],
+        [
+          "扎福尼",
+          "阿库里"
+        ],
+        [
+          "武什塔",
+          "八旗"
+        ],
+        [
+          "武什塔",
+          "军律"
+        ],
+        [
+          "武什塔",
+          "和勒多"
+        ],
+        [
+          "武什塔",
+          "宜尔海"
+        ],
+        [
+          "武什塔",
+          "拜斯哈尔"
+        ],
+        [
+          "武什塔",
+          "满岱"
+        ],
+        [
+          "武什塔",
+          "瑚新泰"
+        ],
+        [
+          "武什塔",
+          "瑭纠"
+        ],
+        [
+          "武什塔",
+          "甯古塔"
+        ],
+        [
+          "武什塔",
+          "诺啰"
+        ],
+        [
+          "武什塔",
+          "阿万"
+        ],
+        [
+          "武巴海",
+          "伊里布"
+        ],
+        [
+          "武巴海",
+          "八旗"
+        ],
+        [
+          "武巴海",
+          "军律"
+        ],
+        [
+          "武巴海",
+          "叟塞"
+        ],
+        [
+          "武巴海",
+          "昂金"
+        ],
+        [
+          "武巴海",
+          "蒙格"
+        ],
+        [
+          "武巴海",
+          "谟默里"
+        ],
+        [
+          "武巴海",
+          "鄂屯"
+        ],
+        [
+          "武巴海",
+          "额勒约索"
+        ],
+        [
+          "武巴海",
+          "额赫库揄"
+        ]
+      ],
+      "reversal_candidates": [
+        [
+          "伊里布",
+          "武巴海"
+        ],
+        [
+          "叟塞",
+          "武巴海"
+        ],
+        [
+          "和勒多",
+          "武什塔"
+        ],
+        [
+          "昂金",
+          "武巴海"
+        ],
+        [
+          "瑚新泰",
+          "武什塔"
+        ],
+        [
+          "蒙格",
+          "武巴海"
+        ],
+        [
+          "鄂屯",
+          "武巴海"
+        ]
+      ],
+      "right_only": [
+        [
+          "伊里布",
+          "武巴海"
+        ],
+        [
+          "叟塞",
+          "武巴海"
+        ],
+        [
+          "吉林通志",
+          "武巴海"
+        ],
+        [
+          "和勒多",
+          "武什塔"
+        ],
+        [
+          "塞亨布克沙",
+          "甯古塔"
+        ],
+        [
+          "塞格",
+          "扎福尼"
+        ],
+        [
+          "多濟里",
+          "兩紅旗"
+        ],
+        [
+          "多蘭",
+          "扎福尼"
+        ],
+        [
+          "宜爾海",
+          "武什塔"
+        ],
+        [
+          "巴海",
+          "烏扎拉部"
+        ],
+        [
+          "布爾薩海",
+          "多濟里"
+        ],
+        [
+          "扎福尼",
+          "兩藍旗"
+        ],
+        [
+          "托密善",
+          "扎福尼"
+        ],
+        [
+          "拜斯哈爾",
+          "武什塔"
+        ],
+        [
+          "方金",
+          "多濟里"
+        ],
+        [
+          "昂金",
+          "武巴海"
+        ],
+        [
+          "武什塔",
+          "兩白旗"
+        ],
+        [
+          "武什塔",
+          "開國方略"
+        ],
+        [
+          "武巴海",
+          "兩黃旗"
+        ],
+        [
+          "滿岱",
+          "武什塔"
+        ],
+        [
+          "特穆祿",
+          "扎福尼"
+        ],
+        [
+          "瑚什",
+          "多濟里"
+        ],
+        [
+          "瑚新泰",
+          "武什塔"
+        ],
+        [
+          "瑭糾",
+          "武什塔"
+        ],
+        [
+          "聶努克",
+          "多濟里"
+        ],
+        [
+          "蒙格",
+          "武巴海"
+        ],
+        [
+          "諾穆齊",
+          "扎福尼"
+        ],
+        [
+          "謨默里",
+          "武巴海"
+        ],
+        [
+          "鄂屯",
+          "武巴海"
+        ],
+        [
+          "雅爾堪",
+          "多濟里"
+        ]
+      ],
+      "shared": 0
+    },
+    {
+      "comparison": "A→C",
+      "file": "0018_p0288.txt",
+      "left_only": [
+        [
+          "军律",
+          "乌扎拉部"
+        ],
+        [
+          "军律",
+          "乡导人"
+        ],
+        [
+          "吉林通志",
+          "八旗"
+        ],
+        [
+          "多济里",
+          "八旗"
+        ],
+        [
+          "多济里",
+          "布尔萨海"
+        ],
+        [
+          "多济里",
+          "方金"
+        ],
+        [
+          "多济里",
+          "瑚什"
+        ],
+        [
+          "多济里",
+          "瑚叶"
+        ],
+        [
+          "多济里",
+          "聂努克"
+        ],
+        [
+          "多济里",
+          "锡琳"
+        ],
+        [
+          "多济里",
+          "雅兰"
+        ],
+        [
+          "多济里",
+          "雅尔堪"
+        ],
+        [
+          "开国方略",
+          "八旗"
+        ],
+        [
+          "扎福尼",
+          "八旗"
+        ],
+        [
+          "扎福尼",
+          "善塞格"
+        ],
+        [
+          "扎福尼",
+          "多兰"
+        ],
+        [
+          "扎福尼",
+          "尼满"
+        ],
+        [
+          "扎福尼",
+          "托密"
+        ],
+        [
+          "扎福尼",
+          "特穆禄"
+        ],
+        [
+          "扎福尼",
+          "诺穆齐"
+        ],
+        [
+          "扎福尼",
+          "阿库里"
+        ],
+        [
+          "武什塔",
+          "八旗"
+        ],
+        [
+          "武什塔",
+          "军律"
+        ],
+        [
+          "武什塔",
+          "宜尔海"
+        ],
+        [
+          "武什塔",
+          "拜斯哈尔"
+        ],
+        [
+          "武什塔",
+          "满岱"
+        ],
+        [
+          "武什塔",
+          "瑭纠"
+        ],
+        [
+          "武什塔",
+          "甯古塔"
+        ],
+        [
+          "武什塔",
+          "诺啰"
+        ],
+        [
+          "武什塔",
+          "阿万"
+        ],
+        [
+          "武巴海",
+          "八旗"
+        ],
+        [
+          "武巴海",
+          "军律"
+        ],
+        [
+          "武巴海",
+          "谟默里"
+        ],
+        [
+          "武巴海",
+          "额勒约索"
+        ],
+        [
+          "武巴海",
+          "额赫库揄"
+        ]
+      ],
+      "reversal_candidates": [],
+      "right_only": [
+        [
+          "塞亨布克沙",
+          "甯古塔"
+        ],
+        [
+          "多濟里",
+          "布爾薩海"
+        ],
+        [
+          "多濟里",
+          "方金"
+        ],
+        [
+          "多濟里",
+          "瑚什"
+        ],
+        [
+          "多濟里",
+          "瑚葉"
+        ],
+        [
+          "多濟里",
+          "聶努克"
+        ],
+        [
+          "多濟里",
+          "錫琳"
+        ],
+        [
+          "多濟里",
+          "雅爾堪"
+        ],
+        [
+          "多濟里",
+          "雅蘭"
+        ],
+        [
+          "巴海",
+          "塞亨布克沙"
+        ],
+        [
+          "巴海",
+          "招伊兄弟"
+        ],
+        [
+          "扎福尼",
+          "塞格"
+        ],
+        [
+          "扎福尼",
+          "多蘭"
+        ],
+        [
+          "扎福尼",
+          "尼滿"
+        ],
+        [
+          "扎福尼",
+          "托密善"
+        ],
+        [
+          "扎福尼",
+          "特穆祿"
+        ],
+        [
+          "扎福尼",
+          "諾穆齊"
+        ],
+        [
+          "扎福尼",
+          "阿庫里"
+        ],
+        [
+          "招伊兄弟",
+          "甯古塔"
+        ],
+        [
+          "武什塔",
+          "吉林通志"
+        ],
+        [
+          "武什塔",
+          "宜爾海"
+        ],
+        [
+          "武什塔",
+          "拜斯哈爾"
+        ],
+        [
+          "武什塔",
+          "滿岱"
+        ],
+        [
+          "武什塔",
+          "烏扎拉部"
+        ],
+        [
+          "武什塔",
+          "瑭糾"
+        ],
+        [
+          "武什塔",
+          "諾囉"
+        ],
+        [
+          "武什塔",
+          "開國方略"
+        ],
+        [
+          "武什塔",
+          "阿萬"
+        ],
+        [
+          "武巴海",
+          "吉林通志"
+        ],
+        [
+          "武巴海",
+          "烏扎拉部"
+        ],
+        [
+          "武巴海",
+          "謨默里"
+        ],
+        [
+          "武巴海",
+          "額勒約索"
+        ],
+        [
+          "武巴海",
+          "額赫庫揄"
+        ]
+      ],
+      "shared": 7
+    },
+    {
+      "comparison": "B→C",
+      "file": "0018_p0289.txt",
+      "left_only": [
+        [
+          "固穆",
+          "木巴"
+        ],
+        [
+          "土古奈",
+          "葉雷"
+        ],
+        [
+          "葉雷",
+          "喀木尼堪"
+        ],
+        [
+          "阿賴達爾漢",
+          "茂明安"
+        ]
+      ],
+      "reversal_candidates": [],
+      "right_only": [
+        [
+          "勒都齊",
+          "木巴"
+        ],
+        [
+          "占巴拉",
+          "塞爾固楞"
+        ],
+        [
+          "吉林通志",
+          "葉赫"
+        ],
+        [
+          "吉林通志",
+          "錫特庫"
+        ],
+        [
+          "瓦爾喀",
+          "俄屯昂金"
+        ],
+        [
+          "瓦爾喀",
+          "多濟里"
+        ],
+        [
+          "瓦爾喀",
+          "扈習"
+        ],
+        [
+          "葉雷",
+          "喀木尼堪部"
+        ],
+        [
+          "阿賴達爾漢",
+          "喀木尼堪部"
+        ],
+        [
+          "阿賴達爾漢",
+          "茂明安部"
+        ],
+        [
+          "阿賴達爾漢",
+          "葉雷"
+        ]
+      ],
+      "shared": 9
+    },
+    {
+      "comparison": "A→B",
+      "file": "0018_p0289.txt",
+      "left_only": [
+        [
+          "伊图王",
+          "叶雷"
+        ],
+        [
+          "占巴拉",
+          "塞尔固楞"
+        ],
+        [
+          "叶雷",
+          "使鹿部"
+        ],
+        [
+          "叶雷",
+          "喀木尼堪部"
+        ],
+        [
+          "叶雷",
+          "土古奈"
+        ],
+        [
+          "叶雷",
+          "巴古奈"
+        ],
+        [
+          "叶雷",
+          "科尔沁部"
+        ],
+        [
+          "叶雷",
+          "舍尔特库"
+        ],
+        [
+          "吉林通志",
+          "锡特库"
+        ],
+        [
+          "哈坦巴图鲁",
+          "勒都齐贝勒"
+        ],
+        [
+          "天聪八年",
+          "占巴拉"
+        ],
+        [
+          "太宗",
+          "叶赫"
+        ],
+        [
+          "太宗",
+          "阿赖达尔汉"
+        ],
+        [
+          "崇德二年",
+          "叶赫"
+        ],
+        [
+          "崇德元年",
+          "瓦尔喀"
+        ],
+        [
+          "扈什塔",
+          "兴京"
+        ],
+        [
+          "扈什塔",
+          "锡特库"
+        ],
+        [
+          "瓦尔喀",
+          "俄屯昂金"
+        ],
+        [
+          "秉图王",
+          "叶雷"
+        ],
+        [
+          "郭尔罗斯部",
+          "叶雷"
+        ],
+        [
+          "锡特库",
+          "叶雷"
+        ],
+        [
+          "锡特库",
+          "喀木尼堪部"
+        ],
+        [
+          "阿赖达尔汉",
+          "茂明安部"
+        ]
+      ],
+      "reversal_candidates": [],
+      "right_only": [
+        [
+          "固穆",
+          "哈坦巴圖魯"
+        ],
+        [
+          "固穆",
+          "木巴"
+        ],
+        [
+          "土古奈",
+          "葉雷"
+        ],
+        [
+          "塞爾固楞",
+          "秉圖王"
+        ],
+        [
+          "太宗",
+          "葉赫"
+        ],
+        [
+          "太宗",
+          "阿賴達爾漢"
+        ],
+        [
+          "扈什塔",
+          "興京"
+        ],
+        [
+          "扈什塔",
+          "錫特庫"
+        ],
+        [
+          "秉圖王",
+          "葉雷"
+        ],
+        [
+          "葉雷",
+          "喀木尼堪"
+        ],
+        [
+          "錫特庫",
+          "甲喇章京"
+        ],
+        [
+          "錫特庫",
+          "葉雷"
+        ],
+        [
+          "阿賴達爾漢",
+          "茂明安"
+        ]
+      ],
+      "shared": 0
+    },
+    {
+      "comparison": "A→C",
+      "file": "0018_p0289.txt",
+      "left_only": [
+        [
+          "伊图王",
+          "叶雷"
+        ],
+        [
+          "占巴拉",
+          "塞尔固楞"
+        ],
+        [
+          "叶雷",
+          "使鹿部"
+        ],
+        [
+          "叶雷",
+          "喀木尼堪部"
+        ],
+        [
+          "叶雷",
+          "土古奈"
+        ],
+        [
+          "叶雷",
+          "巴古奈"
+        ],
+        [
+          "叶雷",
+          "科尔沁部"
+        ],
+        [
+          "叶雷",
+          "舍尔特库"
+        ],
+        [
+          "吉林通志",
+          "锡特库"
+        ],
+        [
+          "哈坦巴图鲁",
+          "勒都齐贝勒"
+        ],
+        [
+          "天聪八年",
+          "占巴拉"
+        ],
+        [
+          "太宗",
+          "叶赫"
+        ],
+        [
+          "太宗",
+          "阿赖达尔汉"
+        ],
+        [
+          "崇德二年",
+          "叶赫"
+        ],
+        [
+          "崇德元年",
+          "瓦尔喀"
+        ],
+        [
+          "扈什塔",
+          "兴京"
+        ],
+        [
+          "扈什塔",
+          "锡特库"
+        ],
+        [
+          "瓦尔喀",
+          "俄屯昂金"
+        ],
+        [
+          "秉图王",
+          "叶雷"
+        ],
+        [
+          "郭尔罗斯部",
+          "叶雷"
+        ],
+        [
+          "锡特库",
+          "叶雷"
+        ],
+        [
+          "锡特库",
+          "喀木尼堪部"
+        ],
+        [
+          "阿赖达尔汉",
+          "茂明安部"
+        ]
+      ],
+      "reversal_candidates": [],
+      "right_only": [
+        [
+          "勒都齊",
+          "木巴"
+        ],
+        [
+          "占巴拉",
+          "塞爾固楞"
+        ],
+        [
+          "吉林通志",
+          "葉赫"
+        ],
+        [
+          "吉林通志",
+          "錫特庫"
+        ],
+        [
+          "固穆",
+          "哈坦巴圖魯"
+        ],
+        [
+          "塞爾固楞",
+          "秉圖王"
+        ],
+        [
+          "太宗",
+          "葉赫"
+        ],
+        [
+          "太宗",
+          "阿賴達爾漢"
+        ],
+        [
+          "扈什塔",
+          "興京"
+        ],
+        [
+          "扈什塔",
+          "錫特庫"
+        ],
+        [
+          "瓦爾喀",
+          "俄屯昂金"
+        ],
+        [
+          "瓦爾喀",
+          "多濟里"
+        ],
+        [
+          "瓦爾喀",
+          "扈習"
+        ],
+        [
+          "秉圖王",
+          "葉雷"
+        ],
+        [
+          "葉雷",
+          "喀木尼堪部"
+        ],
+        [
+          "錫特庫",
+          "甲喇章京"
+        ],
+        [
+          "錫特庫",
+          "葉雷"
+        ],
+        [
+          "阿賴達爾漢",
+          "喀木尼堪部"
+        ],
+        [
+          "阿賴達爾漢",
+          "茂明安部"
+        ],
+        [
+          "阿賴達爾漢",
+          "葉雷"
+        ]
+      ],
+      "shared": 0
+    },
+    {
+      "comparison": "B→C",
+      "file": "0018_p0290.txt",
+      "left_only": [
+        [
+          "吉林通志",
+          "叶雷"
+        ],
+        [
+          "太宗",
+          "奈曼"
+        ],
+        [
+          "尼堪",
+          "会宁"
+        ],
+        [
+          "尼堪",
+          "平壤巡抚"
+        ],
+        [
+          "蒙古",
+          "乌拉"
+        ]
+      ],
+      "reversal_candidates": [],
+      "right_only": [
+        [
+          "会宁",
+          "朝鲜"
+        ],
+        [
+          "克布图",
+          "瓦尔喀"
+        ],
+        [
+          "博罗",
+          "拨什库"
+        ],
+        [
+          "叶克舒",
+          "瓦尔喀"
+        ],
+        [
+          "吉思哈",
+          "瓦尔喀"
+        ],
+        [
+          "吉林通志",
+          "甯古塔"
+        ],
+        [
+          "喀凯",
+          "瓦尔喀"
+        ],
+        [
+          "噶尔纠",
+          "牛众章京"
+        ],
+        [
+          "塔克珠",
+          "瓦尔喀"
+        ],
+        [
+          "太宗",
+          "咸镜道"
+        ],
+        [
+          "尼噶礼",
+          "瓦尔喀"
+        ],
+        [
+          "尼堪",
+          "瓦尔喀"
+        ],
+        [
+          "尼堪",
+          "蒙古衙门"
+        ],
+        [
+          "巴尔噶逊",
+          "瓦尔喀"
+        ],
+        [
+          "平壤巡抚",
+          "朝鲜"
+        ],
+        [
+          "来虎",
+          "瓦尔喀"
+        ],
+        [
+          "管旗大臣",
+          "太宗"
+        ],
+        [
+          "绥",
+          "瓦尔喀"
+        ],
+        [
+          "翁爱",
+          "瓦尔喀"
+        ],
+        [
+          "舒书",
+          "瓦尔喀"
+        ],
+        [
+          "谙巴",
+          "瓦尔喀"
+        ],
+        [
+          "辉山",
+          "瓦尔喀"
+        ],
+        [
+          "雅萨",
+          "瓦尔喀"
+        ]
+      ],
+      "shared": 20
+    },
+    {
+      "comparison": "A→B",
+      "file": "0018_p0290.txt",
+      "left_only": [
+        [
+          "來虎",
+          "瓦爾喀"
+        ],
+        [
+          "克布圖",
+          "瓦爾喀"
+        ],
+        [
+          "博羅",
+          "卓哩克圖親王武克善"
+        ],
+        [
+          "博羅",
+          "土謝圖親王巴達哩"
+        ],
+        [
+          "博羅",
+          "科爾沁部"
+        ],
+        [
+          "博羅",
+          "蒙古衙門"
+        ],
+        [
+          "吉思哈",
+          "瓦爾喀"
+        ],
+        [
+          "吉林通志",
+          "武巴海"
+        ],
+        [
+          "喀凱",
+          "瓦爾喀"
+        ],
+        [
+          "噶爾糾",
+          "烏拉"
+        ],
+        [
+          "塔克珠",
+          "瓦爾喀"
+        ],
+        [
+          "太宗",
+          "扎嚕特"
+        ],
+        [
+          "太宗",
+          "敖漢"
+        ],
+        [
+          "太宗",
+          "朝鮮"
+        ],
+        [
+          "太宗",
+          "瓦爾喀"
+        ],
+        [
+          "太宗",
+          "科爾沁"
+        ],
+        [
+          "尼噶禮",
+          "瓦爾喀"
+        ],
+        [
+          "尼堪",
+          "會甯"
+        ],
+        [
+          "尼堪",
+          "瓦爾喀"
+        ],
+        [
+          "尼堪",
+          "蒙古衙門"
+        ],
+        [
+          "巴爾噶遜",
+          "瓦爾喀"
+        ],
+        [
+          "恩古里",
+          "瓦爾喀"
+        ],
+        [
+          "會甯",
+          "平壤巡撫"
+        ],
+        [
+          "朝鮮",
+          "咸鏡道"
+        ],
+        [
+          "武巴海",
+          "溫多"
+        ],
+        [
+          "武巴海",
+          "錫特庫"
+        ],
+        [
+          "綏",
+          "瓦爾喀"
+        ],
+        [
+          "翁愛",
+          "瓦爾喀"
+        ],
+        [
+          "舒書",
+          "瓦爾喀"
+        ],
+        [
+          "葉克舒",
+          "瓦爾喀"
+        ],
+        [
+          "葉雷",
+          "溫多"
+        ],
+        [
+          "諳巴",
+          "瓦爾喀"
+        ],
+        [
+          "輝山",
+          "瓦爾喀"
+        ],
+        [
+          "錫特庫",
+          "多爾博庫"
+        ],
+        [
+          "錫特庫",
+          "烏拉"
+        ],
+        [
+          "雅薩",
+          "瓦爾喀"
+        ]
+      ],
+      "reversal_candidates": [],
+      "right_only": [
+        [
+          "博罗",
+          "科尔沁部"
+        ],
+        [
+          "博罗",
+          "蒙古衙门"
+        ],
+        [
+          "叶克舒",
+          "牛录章京"
+        ],
+        [
+          "叶雷",
+          "温多"
+        ],
+        [
+          "吉思哈",
+          "甲喇章京"
+        ],
+        [
+          "吉林通志",
+          "叶雷"
+        ],
+        [
+          "噶尔纠",
+          "乌拉"
+        ],
+        [
+          "噶尔纠",
+          "卦勒察"
+        ],
+        [
+          "噶尔纠",
+          "正黄旗"
+        ],
+        [
+          "太宗",
+          "朝鲜"
+        ],
+        [
+          "太宗",
+          "瓦尔喀"
+        ],
+        [
+          "尼堪",
+          "会宁"
+        ],
+        [
+          "尼堪",
+          "平壤巡抚"
+        ],
+        [
+          "尼堪",
+          "蒙古衙门承政"
+        ],
+        [
+          "巴达哩",
+          "土谢图亲王"
+        ],
+        [
+          "巴达哩",
+          "科尔沁部"
+        ],
+        [
+          "恩古里",
+          "瓦尔喀"
+        ],
+        [
+          "武克善",
+          "卓哩克图亲王"
+        ],
+        [
+          "武克善",
+          "科尔沁部"
+        ],
+        [
+          "武巴海",
+          "温多"
+        ],
+        [
+          "蒙古",
+          "乌拉"
+        ],
+        [
+          "锡特库",
+          "乌拉"
+        ],
+        [
+          "锡特库",
+          "多尔博库"
+        ]
+      ],
+      "shared": 2
+    },
+    {
+      "comparison": "A→C",
+      "file": "0018_p0290.txt",
+      "left_only": [
+        [
+          "來虎",
+          "瓦爾喀"
+        ],
+        [
+          "克布圖",
+          "瓦爾喀"
+        ],
+        [
+          "博羅",
+          "卓哩克圖親王武克善"
+        ],
+        [
+          "博羅",
+          "土謝圖親王巴達哩"
+        ],
+        [
+          "博羅",
+          "科爾沁部"
+        ],
+        [
+          "博羅",
+          "蒙古衙門"
+        ],
+        [
+          "吉思哈",
+          "瓦爾喀"
+        ],
+        [
+          "吉林通志",
+          "武巴海"
+        ],
+        [
+          "喀凱",
+          "瓦爾喀"
+        ],
+        [
+          "噶爾糾",
+          "烏拉"
+        ],
+        [
+          "塔克珠",
+          "瓦爾喀"
+        ],
+        [
+          "太宗",
+          "奈曼"
+        ],
+        [
+          "太宗",
+          "扎嚕特"
+        ],
+        [
+          "太宗",
+          "敖漢"
+        ],
+        [
+          "太宗",
+          "朝鮮"
+        ],
+        [
+          "太宗",
+          "瓦爾喀"
+        ],
+        [
+          "太宗",
+          "科爾沁"
+        ],
+        [
+          "尼噶禮",
+          "瓦爾喀"
+        ],
+        [
+          "尼堪",
+          "會甯"
+        ],
+        [
+          "尼堪",
+          "瓦爾喀"
+        ],
+        [
+          "尼堪",
+          "蒙古衙門"
+        ],
+        [
+          "巴爾噶遜",
+          "瓦爾喀"
+        ],
+        [
+          "恩古里",
+          "瓦爾喀"
+        ],
+        [
+          "會甯",
+          "平壤巡撫"
+        ],
+        [
+          "朝鮮",
+          "咸鏡道"
+        ],
+        [
+          "武巴海",
+          "溫多"
+        ],
+        [
+          "武巴海",
+          "錫特庫"
+        ],
+        [
+          "綏",
+          "瓦爾喀"
+        ],
+        [
+          "翁愛",
+          "瓦爾喀"
+        ],
+        [
+          "舒書",
+          "瓦爾喀"
+        ],
+        [
+          "葉克舒",
+          "瓦爾喀"
+        ],
+        [
+          "葉雷",
+          "溫多"
+        ],
+        [
+          "諳巴",
+          "瓦爾喀"
+        ],
+        [
+          "輝山",
+          "瓦爾喀"
+        ],
+        [
+          "錫特庫",
+          "多爾博庫"
+        ],
+        [
+          "錫特庫",
+          "烏拉"
+        ],
+        [
+          "雅薩",
+          "瓦爾喀"
+        ]
+      ],
+      "reversal_candidates": [],
+      "right_only": [
+        [
+          "会宁",
+          "朝鲜"
+        ],
+        [
+          "克布图",
+          "瓦尔喀"
+        ],
+        [
+          "博罗",
+          "拨什库"
+        ],
+        [
+          "博罗",
+          "科尔沁部"
+        ],
+        [
+          "博罗",
+          "蒙古衙门"
+        ],
+        [
+          "叶克舒",
+          "牛录章京"
+        ],
+        [
+          "叶克舒",
+          "瓦尔喀"
+        ],
+        [
+          "叶雷",
+          "温多"
+        ],
+        [
+          "吉思哈",
+          "瓦尔喀"
+        ],
+        [
+          "吉思哈",
+          "甲喇章京"
+        ],
+        [
+          "吉林通志",
+          "甯古塔"
+        ],
+        [
+          "喀凯",
+          "瓦尔喀"
+        ],
+        [
+          "噶尔纠",
+          "乌拉"
+        ],
+        [
+          "噶尔纠",
+          "卦勒察"
+        ],
+        [
+          "噶尔纠",
+          "正黄旗"
+        ],
+        [
+          "噶尔纠",
+          "牛众章京"
+        ],
+        [
+          "塔克珠",
+          "瓦尔喀"
+        ],
+        [
+          "太宗",
+          "咸镜道"
+        ],
+        [
+          "太宗",
+          "朝鲜"
+        ],
+        [
+          "太宗",
+          "瓦尔喀"
+        ],
+        [
+          "尼噶礼",
+          "瓦尔喀"
+        ],
+        [
+          "尼堪",
+          "瓦尔喀"
+        ],
+        [
+          "尼堪",
+          "蒙古衙门"
+        ],
+        [
+          "尼堪",
+          "蒙古衙门承政"
+        ],
+        [
+          "巴尔噶逊",
+          "瓦尔喀"
+        ],
+        [
+          "巴达哩",
+          "土谢图亲王"
+        ],
+        [
+          "巴达哩",
+          "科尔沁部"
+        ],
+        [
+          "平壤巡抚",
+          "朝鲜"
+        ],
+        [
+          "恩古里",
+          "瓦尔喀"
+        ],
+        [
+          "来虎",
+          "瓦尔喀"
+        ],
+        [
+          "武克善",
+          "卓哩克图亲王"
+        ],
+        [
+          "武克善",
+          "科尔沁部"
+        ],
+        [
+          "武巴海",
+          "温多"
+        ],
+        [
+          "管旗大臣",
+          "太宗"
+        ],
+        [
+          "绥",
+          "瓦尔喀"
+        ],
+        [
+          "翁爱",
+          "瓦尔喀"
+        ],
+        [
+          "舒书",
+          "瓦尔喀"
+        ],
+        [
+          "谙巴",
+          "瓦尔喀"
+        ],
+        [
+          "辉山",
+          "瓦尔喀"
+        ],
+        [
+          "锡特库",
+          "乌拉"
+        ],
+        [
+          "锡特库",
+          "多尔博库"
+        ],
+        [
+          "雅萨",
+          "瓦尔喀"
+        ]
+      ],
+      "shared": 1
+    },
+    {
+      "comparison": "B→C",
+      "file": "0018_p0293.txt",
+      "left_only": [
+        [
+          "嘉哈禪",
+          "薩爾糾"
+        ],
+        [
+          "奇喇納",
+          "嘉哈禪"
+        ],
+        [
+          "朱吉喇",
+          "輝克"
+        ],
+        [
+          "沙爾琥達",
+          "喀爾喀木"
+        ],
+        [
+          "沙爾琥達",
+          "塔圖庫"
+        ],
+        [
+          "沙爾琥達",
+          "巴察拉"
+        ],
+        [
+          "沙爾琥達",
+          "斡齊奇庫"
+        ],
+        [
+          "沙爾琥達",
+          "福提希"
+        ],
+        [
+          "沙爾琥達",
+          "葉爾伯"
+        ],
+        [
+          "沙爾琥達",
+          "薩里尼"
+        ],
+        [
+          "沙爾琥達",
+          "遮克特庫"
+        ],
+        [
+          "沙爾琥達",
+          "鄂爾琿"
+        ],
+        [
+          "沙爾琥達",
+          "額提奇"
+        ],
+        [
+          "耶布丹",
+          "薩爾糾"
+        ],
+        [
+          "艾都",
+          "達松"
+        ],
+        [
+          "賴達庫",
+          "嘉哈禪"
+        ],
+        [
+          "阿託和訥",
+          "達松"
+        ]
+      ],
+      "reversal_candidates": [],
+      "right_only": [
+        [
+          "喀爾喀木",
+          "呼爾哈部"
+        ],
+        [
+          "嘉哈禪",
+          "瓦爾喀部"
+        ],
+        [
+          "塔圖庫",
+          "呼爾哈部"
+        ],
+        [
+          "奇喇",
+          "嘉哈禪"
+        ],
+        [
+          "庫巴察拉",
+          "呼爾哈部"
+        ],
+        [
+          "斡齊奇",
+          "呼爾哈部"
+        ],
+        [
+          "朱吉喇",
+          "輝克地方"
+        ],
+        [
+          "福提希",
+          "呼爾哈部"
+        ],
+        [
+          "葉爾伯",
+          "呼爾哈部"
+        ],
+        [
+          "薩里尼",
+          "呼爾哈部"
+        ],
+        [
+          "遮克特庫",
+          "呼爾哈部"
+        ],
+        [
+          "鄂爾琿",
+          "呼爾哈部"
+        ],
+        [
+          "額提奇",
+          "呼爾哈部"
+        ]
+      ],
+      "shared": 14
+    },
+    {
+      "comparison": "A→B",
+      "file": "0018_p0293.txt",
+      "left_only": [
+        [
+          "嘉哈禪",
+          "薩爾糾英古納爾泰錫圖"
+        ],
+        [
+          "太宗",
+          "沙爾琥達珠瑪喇"
+        ],
+        [
+          "奇喇納艾都達松阿託和訥",
+          "嘉哈禪"
+        ],
+        [
+          "戶部啟心耶布丹",
+          "盛京"
+        ],
+        [
+          "戶部啟心耶布丹",
+          "薩爾糾英古納爾泰錫圖"
+        ],
+        [
+          "戶部啟心耶布丹",
+          "錦州"
+        ],
+        [
+          "朱吉喇",
+          "輝克地方"
+        ],
+        [
+          "沙爾琥達珠瑪喇",
+          "呼爾哈部"
+        ],
+        [
+          "沙爾琥達珠瑪喇",
+          "喀爾喀木"
+        ],
+        [
+          "沙爾琥達珠瑪喇",
+          "塔圖庫"
+        ],
+        [
+          "沙爾琥達珠瑪喇",
+          "巴察拉"
+        ],
+        [
+          "沙爾琥達珠瑪喇",
+          "斡齊奇庫"
+        ],
+        [
+          "沙爾琥達珠瑪喇",
+          "福提希"
+        ],
+        [
+          "沙爾琥達珠瑪喇",
+          "葉爾伯"
+        ],
+        [
+          "沙爾琥達珠瑪喇",
+          "薩里尼"
+        ],
+        [
+          "沙爾琥達珠瑪喇",
+          "遮克特庫"
+        ],
+        [
+          "沙爾琥達珠瑪喇",
+          "鄂爾琿"
+        ],
+        [
+          "沙爾琥達珠瑪喇",
+          "額提奇"
+        ],
+        [
+          "羌都蘇拉庫塞木得",
+          "瓦爾喀部"
+        ],
+        [
+          "薩爾糾英古納爾泰錫圖",
+          "瓦爾喀部"
+        ],
+        [
+          "賴達庫",
+          "瓦爾喀部"
+        ]
+      ],
+      "reversal_candidates": [],
+      "right_only": [
+        [
+          "嘉哈禪",
+          "薩爾糾"
+        ],
+        [
+          "太宗",
+          "沙爾琥達"
+        ],
+        [
+          "太宗",
+          "珠瑪喇"
+        ],
+        [
+          "奇喇納",
+          "嘉哈禪"
+        ],
+        [
+          "朱吉喇",
+          "輝克"
+        ],
+        [
+          "沙爾琥達",
+          "呼爾哈部"
+        ],
+        [
+          "沙爾琥達",
+          "喀爾喀木"
+        ],
+        [
+          "沙爾琥達",
+          "塔圖庫"
+        ],
+        [
+          "沙爾琥達",
+          "巴察拉"
+        ],
+        [
+          "沙爾琥達",
+          "斡齊奇庫"
+        ],
+        [
+          "沙爾琥達",
+          "福提希"
+        ],
+        [
+          "沙爾琥達",
+          "葉爾伯"
+        ],
+        [
+          "沙爾琥達",
+          "薩里尼"
+        ],
+        [
+          "沙爾琥達",
+          "遮克特庫"
+        ],
+        [
+          "沙爾琥達",
+          "鄂爾琿"
+        ],
+        [
+          "沙爾琥達",
+          "額提奇"
+        ],
+        [
+          "珠瑪喇",
+          "呼爾哈部"
+        ],
+        [
+          "納爾泰",
+          "瓦爾喀部"
+        ],
+        [
+          "耶布丹",
+          "戶部"
+        ],
+        [
+          "耶布丹",
+          "盛京"
+        ],
+        [
+          "耶布丹",
+          "薩爾糾"
+        ],
+        [
+          "耶布丹",
+          "錦州"
+        ],
+        [
+          "艾都",
+          "達松"
+        ],
+        [
+          "英古",
+          "瓦爾喀部"
+        ],
+        [
+          "薩爾糾",
+          "瓦爾喀部"
+        ],
+        [
+          "賴達庫",
+          "嘉哈禪"
+        ],
+        [
+          "錫圖",
+          "瓦爾喀部"
+        ],
+        [
+          "阿託和訥",
+          "達松"
+        ]
+      ],
+      "shared": 3
+    },
+    {
+      "comparison": "A→C",
+      "file": "0018_p0293.txt",
+      "left_only": [
+        [
+          "嘉哈禪",
+          "薩爾糾英古納爾泰錫圖"
+        ],
+        [
+          "太宗",
+          "沙爾琥達珠瑪喇"
+        ],
+        [
+          "奇喇納艾都達松阿託和訥",
+          "嘉哈禪"
+        ],
+        [
+          "戶部啟心耶布丹",
+          "盛京"
+        ],
+        [
+          "戶部啟心耶布丹",
+          "薩爾糾英古納爾泰錫圖"
+        ],
+        [
+          "戶部啟心耶布丹",
+          "錦州"
+        ],
+        [
+          "沙爾琥達珠瑪喇",
+          "呼爾哈部"
+        ],
+        [
+          "沙爾琥達珠瑪喇",
+          "喀爾喀木"
+        ],
+        [
+          "沙爾琥達珠瑪喇",
+          "塔圖庫"
+        ],
+        [
+          "沙爾琥達珠瑪喇",
+          "巴察拉"
+        ],
+        [
+          "沙爾琥達珠瑪喇",
+          "斡齊奇庫"
+        ],
+        [
+          "沙爾琥達珠瑪喇",
+          "福提希"
+        ],
+        [
+          "沙爾琥達珠瑪喇",
+          "葉爾伯"
+        ],
+        [
+          "沙爾琥達珠瑪喇",
+          "薩里尼"
+        ],
+        [
+          "沙爾琥達珠瑪喇",
+          "遮克特庫"
+        ],
+        [
+          "沙爾琥達珠瑪喇",
+          "鄂爾琿"
+        ],
+        [
+          "沙爾琥達珠瑪喇",
+          "額提奇"
+        ],
+        [
+          "羌都蘇拉庫塞木得",
+          "瓦爾喀部"
+        ],
+        [
+          "薩爾糾英古納爾泰錫圖",
+          "瓦爾喀部"
+        ],
+        [
+          "賴達庫",
+          "瓦爾喀部"
+        ]
+      ],
+      "reversal_candidates": [],
+      "right_only": [
+        [
+          "喀爾喀木",
+          "呼爾哈部"
+        ],
+        [
+          "嘉哈禪",
+          "瓦爾喀部"
+        ],
+        [
+          "塔圖庫",
+          "呼爾哈部"
+        ],
+        [
+          "太宗",
+          "沙爾琥達"
+        ],
+        [
+          "太宗",
+          "珠瑪喇"
+        ],
+        [
+          "奇喇",
+          "嘉哈禪"
+        ],
+        [
+          "庫巴察拉",
+          "呼爾哈部"
+        ],
+        [
+          "斡齊奇",
+          "呼爾哈部"
+        ],
+        [
+          "沙爾琥達",
+          "呼爾哈部"
+        ],
+        [
+          "珠瑪喇",
+          "呼爾哈部"
+        ],
+        [
+          "福提希",
+          "呼爾哈部"
+        ],
+        [
+          "納爾泰",
+          "瓦爾喀部"
+        ],
+        [
+          "耶布丹",
+          "戶部"
+        ],
+        [
+          "耶布丹",
+          "盛京"
+        ],
+        [
+          "耶布丹",
+          "錦州"
+        ],
+        [
+          "英古",
+          "瓦爾喀部"
+        ],
+        [
+          "葉爾伯",
+          "呼爾哈部"
+        ],
+        [
+          "薩爾糾",
+          "瓦爾喀部"
+        ],
+        [
+          "薩里尼",
+          "呼爾哈部"
+        ],
+        [
+          "遮克特庫",
+          "呼爾哈部"
+        ],
+        [
+          "鄂爾琿",
+          "呼爾哈部"
+        ],
+        [
+          "錫圖",
+          "瓦爾喀部"
+        ],
+        [
+          "額提奇",
+          "呼爾哈部"
+        ]
+      ],
+      "shared": 4
+    },
+    {
+      "comparison": "B→C",
+      "file": "0018_p0294.txt",
+      "left_only": [
+        [
+          "巴海",
+          "薩哈連松噶里兩江合處"
+        ],
+        [
+          "東華錄",
+          "世祖章皇帝"
+        ],
+        [
+          "東華錄",
+          "沙爾琥達"
+        ],
+        [
+          "松阿里江",
+          "沙爾琥達"
+        ],
+        [
+          "沙爾琥達",
+          "庫爾喀部"
+        ],
+        [
+          "海色",
+          "烏扎拉村"
+        ],
+        [
+          "甯古塔",
+          "副都統"
+        ],
+        [
+          "甯古塔",
+          "昂邦章京"
+        ],
+        [
+          "甯古塔",
+          "甯古塔將軍"
+        ],
+        [
+          "甯古塔",
+          "總管"
+        ]
+      ],
+      "reversal_candidates": [
+        [
+          "世祖章皇帝",
+          "東華錄"
+        ],
+        [
+          "沙爾琥達",
+          "東華錄"
+        ]
+      ],
+      "right_only": [
+        [
+          "世祖章皇帝",
+          "東華錄"
+        ],
+        [
+          "尙堅鳥黑",
+          "甯古塔"
+        ],
+        [
+          "巴海",
+          "朔方備乘"
+        ],
+        [
+          "巴海",
+          "甯古塔"
+        ],
+        [
+          "庫爾喀部",
+          "東華錄"
+        ],
+        [
+          "沙爾琥達",
+          "東華錄"
+        ],
+        [
+          "沙爾琥達",
+          "甯古塔"
+        ],
+        [
+          "海色",
+          "朔方備乘"
+        ],
+        [
+          "烏扎拉村",
+          "甯古塔"
+        ],
+        [
+          "甯古塔",
+          "吉林通志"
+        ],
+        [
+          "薩哈連松噶里兩江合處",
+          "甯古塔"
+        ]
+      ],
+      "shared": 10
+    },
+    {
+      "comparison": "A→B",
+      "file": "0018_p0294.txt",
+      "left_only": [
+        [
+          "兵部",
+          "沙爾琥達"
+        ],
+        [
+          "吉林通志",
+          "甯古塔"
+        ],
+        [
+          "巴海",
+          "松噶里"
+        ],
+        [
+          "巴海",
+          "薩哈連"
+        ],
+        [
+          "巴海",
+          "辯利"
+        ],
+        [
+          "庫爾喀部",
+          "炎楮庫雅喇氏"
+        ],
+        [
+          "庫爾喀部",
+          "賴達庫"
+        ],
+        [
+          "朔方備乘",
+          "巴海"
+        ],
+        [
+          "沙爾琥達",
+          "尙堅鳥黑"
+        ],
+        [
+          "沙爾琥達",
+          "庫爾喀"
+        ]
+      ],
+      "reversal_candidates": [
+        [
+          "賴達庫",
+          "庫爾喀部"
+        ]
+      ],
+      "right_only": [
+        [
+          "巴海",
+          "總管"
+        ],
+        [
+          "巴海",
+          "薩哈連松噶里兩江合處"
+        ],
+        [
+          "東華錄",
+          "世祖章皇帝"
+        ],
+        [
+          "沙爾琥達",
+          "庫爾喀部"
+        ],
+        [
+          "沙爾琥達",
+          "昂邦章京"
+        ],
+        [
+          "沙爾琥達",
+          "甲喇章京"
+        ],
+        [
+          "甯古塔",
+          "甯古塔將軍"
+        ],
+        [
+          "甯古塔",
+          "總管"
+        ],
+        [
+          "賴達庫",
+          "庫爾喀部"
+        ]
+      ],
+      "shared": 11
+    },
+    {
+      "comparison": "A→C",
+      "file": "0018_p0294.txt",
+      "left_only": [
+        [
+          "兵部",
+          "沙爾琥達"
+        ],
+        [
+          "吉林通志",
+          "甯古塔"
+        ],
+        [
+          "巴海",
+          "松噶里"
+        ],
+        [
+          "巴海",
+          "薩哈連"
+        ],
+        [
+          "巴海",
+          "辯利"
+        ],
+        [
+          "庫爾喀部",
+          "炎楮庫雅喇氏"
+        ],
+        [
+          "庫爾喀部",
+          "賴達庫"
+        ],
+        [
+          "朔方備乘",
+          "巴海"
+        ],
+        [
+          "東華錄",
+          "沙爾琥達"
+        ],
+        [
+          "松阿里江",
+          "沙爾琥達"
+        ],
+        [
+          "沙爾琥達",
+          "尙堅鳥黑"
+        ],
+        [
+          "沙爾琥達",
+          "庫爾喀"
+        ],
+        [
+          "海色",
+          "烏扎拉村"
+        ],
+        [
+          "甯古塔",
+          "副都統"
+        ],
+        [
+          "甯古塔",
+          "昂邦章京"
+        ]
+      ],
+      "reversal_candidates": [
+        [
+          "巴海",
+          "朔方備乘"
+        ],
+        [
+          "沙爾琥達",
+          "東華錄"
+        ],
+        [
+          "甯古塔",
+          "吉林通志"
+        ],
+        [
+          "賴達庫",
+          "庫爾喀部"
+        ]
+      ],
+      "right_only": [
+        [
+          "世祖章皇帝",
+          "東華錄"
+        ],
+        [
+          "尙堅鳥黑",
+          "甯古塔"
+        ],
+        [
+          "巴海",
+          "朔方備乘"
+        ],
+        [
+          "巴海",
+          "甯古塔"
+        ],
+        [
+          "巴海",
+          "總管"
+        ],
+        [
+          "庫爾喀部",
+          "東華錄"
+        ],
+        [
+          "沙爾琥達",
+          "昂邦章京"
+        ],
+        [
+          "沙爾琥達",
+          "東華錄"
+        ],
+        [
+          "沙爾琥達",
+          "甯古塔"
+        ],
+        [
+          "沙爾琥達",
+          "甲喇章京"
+        ],
+        [
+          "海色",
+          "朔方備乘"
+        ],
+        [
+          "烏扎拉村",
+          "甯古塔"
+        ],
+        [
+          "甯古塔",
+          "吉林通志"
+        ],
+        [
+          "薩哈連松噶里兩江合處",
+          "甯古塔"
+        ],
+        [
+          "賴達庫",
+          "庫爾喀部"
+        ]
+      ],
+      "shared": 6
+    }
+  ],
+  "raw_trace_counts": {
+    "原始字段一致": 43
+  },
+  "strict_by_page": [
+    {
+      "file": "0018_p0040.txt",
+      "miss": 6,
+      "relations": 26,
+      "strict": 20
+    },
+    {
+      "file": "0018_p0061.txt",
+      "miss": 0,
+      "relations": 9,
+      "strict": 9
+    },
+    {
+      "file": "0018_p0066.txt",
+      "miss": 0,
+      "relations": 11,
+      "strict": 11
+    },
+    {
+      "file": "0018_p0069.txt",
+      "miss": 0,
+      "relations": 14,
+      "strict": 14
+    },
+    {
+      "file": "0018_p0286.txt",
+      "miss": 0,
+      "relations": 22,
+      "strict": 22
+    },
+    {
+      "file": "0018_p0287.txt",
+      "miss": 0,
+      "relations": 17,
+      "strict": 17
+    },
+    {
+      "file": "0018_p0288.txt",
+      "miss": 37,
+      "relations": 40,
+      "strict": 3
+    },
+    {
+      "file": "0018_p0289.txt",
+      "miss": 0,
+      "relations": 20,
+      "strict": 20
+    },
+    {
+      "file": "0018_p0290.txt",
+      "miss": 0,
+      "relations": 43,
+      "strict": 43
+    },
+    {
+      "file": "0018_p0293.txt",
+      "miss": 0,
+      "relations": 27,
+      "strict": 27
+    },
+    {
+      "file": "0018_p0294.txt",
+      "miss": 0,
+      "relations": 21,
+      "strict": 21
+    }
+  ],
+  "task": "ALG20",
+  "type_issues": [
+    {
+      "arm": "A",
+      "file": "0018_p0040.txt",
+      "in_page": true,
+      "label": "content",
+      "name": "吉林通志圖例"
+    },
+    {
+      "arm": "A",
+      "file": "0018_p0040.txt",
+      "in_page": true,
+      "label": "content",
+      "name": "皇朝文獻通考"
+    },
+    {
+      "arm": "A",
+      "file": "0018_p0040.txt",
+      "in_page": false,
+      "label": "concept",
+      "name": "直隶州"
+    },
+    {
+      "arm": "A",
+      "file": "0018_p0040.txt",
+      "in_page": false,
+      "label": "concept",
+      "name": "裴氏分率之义"
+    },
+    {
+      "arm": "B",
+      "file": "0018_p0040.txt",
+      "in_page": true,
+      "label": "other",
+      "name": "副都統"
+    },
+    {
+      "arm": "B",
+      "file": "0018_p0040.txt",
+      "in_page": true,
+      "label": "content",
+      "name": "吉林通志圖例"
+    },
+    {
+      "arm": "B",
+      "file": "0018_p0040.txt",
+      "in_page": true,
+      "label": "content",
+      "name": "皇朝文獻通考"
+    },
+    {
+      "arm": "C",
+      "file": "0018_p0040.txt",
+      "in_page": true,
+      "label": "concept",
+      "name": "裴氏分率之義"
+    },
+    {
+      "arm": "A",
+      "file": "0018_p0061.txt",
+      "in_page": true,
+      "label": "content",
+      "name": "吉林通志"
+    },
+    {
+      "arm": "B",
+      "file": "0018_p0061.txt",
+      "in_page": true,
+      "label": "content",
+      "name": "吉林通志"
+    },
+    {
+      "arm": "A",
+      "file": "0018_p0066.txt",
+      "in_page": true,
+      "label": "content",
+      "name": "吉林通志"
+    },
+    {
+      "arm": "A",
+      "file": "0018_p0066.txt",
+      "in_page": true,
+      "label": "other",
+      "name": "海題"
+    },
+    {
+      "arm": "A",
+      "file": "0018_p0066.txt",
+      "in_page": true,
+      "label": "creature",
+      "name": "鷹鸇"
+    },
+    {
+      "arm": "B",
+      "file": "0018_p0066.txt",
+      "in_page": true,
+      "label": "other",
+      "name": "大學士"
+    },
+    {
+      "arm": "B",
+      "file": "0018_p0066.txt",
+      "in_page": true,
+      "label": "concept",
+      "name": "差徭"
+    },
+    {
+      "arm": "B",
+      "file": "0018_p0066.txt",
+      "in_page": true,
+      "label": "other",
+      "name": "甯古塔將軍"
+    },
+    {
+      "arm": "B",
+      "file": "0018_p0066.txt",
+      "in_page": true,
+      "label": "concept",
+      "name": "盜探人"
+    },
+    {
+      "arm": "A",
+      "file": "0018_p0069.txt",
+      "in_page": true,
+      "label": "content",
+      "name": "吉林通志"
+    },
+    {
+      "arm": "A",
+      "file": "0018_p0286.txt",
+      "in_page": true,
+      "label": "content",
+      "name": "吉林通志"
+    },
+    {
+      "arm": "B",
+      "file": "0018_p0286.txt",
+      "in_page": true,
+      "label": "content",
+      "name": "東華錄"
+    },
+    {
+      "arm": "A",
+      "file": "0018_p0288.txt",
+      "in_page": false,
+      "label": "concept",
+      "name": "军律"
+    },
+    {
+      "arm": "A",
+      "file": "0018_p0288.txt",
+      "in_page": true,
+      "label": "content",
+      "name": "吉林通志"
+    },
+    {
+      "arm": "A",
+      "file": "0018_p0288.txt",
+      "in_page": false,
+      "label": "content",
+      "name": "开国方略"
+    },
+    {
+      "arm": "B",
+      "file": "0018_p0288.txt",
+      "in_page": true,
+      "label": "content",
+      "name": "吉林通志"
+    },
+    {
+      "arm": "B",
+      "file": "0018_p0288.txt",
+      "in_page": false,
+      "label": "content",
+      "name": "開國方略"
+    },
+    {
+      "arm": "A",
+      "file": "0018_p0289.txt",
+      "in_page": true,
+      "label": "content",
+      "name": "吉林通志"
+    },
+    {
+      "arm": "B",
+      "file": "0018_p0289.txt",
+      "in_page": true,
+      "label": "other",
+      "name": "甲喇章京"
+    },
+    {
+      "arm": "A",
+      "file": "0018_p0290.txt",
+      "in_page": true,
+      "label": "content",
+      "name": "吉林通志"
+    },
+    {
+      "arm": "B",
+      "file": "0018_p0290.txt",
+      "in_page": false,
+      "label": "other",
+      "name": "卓哩克图亲王"
+    },
+    {
+      "arm": "B",
+      "file": "0018_p0290.txt",
+      "in_page": true,
+      "label": "content",
+      "name": "吉林通志"
+    },
+    {
+      "arm": "B",
+      "file": "0018_p0290.txt",
+      "in_page": false,
+      "label": "other",
+      "name": "土谢图亲王"
+    },
+    {
+      "arm": "B",
+      "file": "0018_p0290.txt",
+      "in_page": false,
+      "label": "other",
+      "name": "平壤巡抚"
+    },
+    {
+      "arm": "B",
+      "file": "0018_p0290.txt",
+      "in_page": false,
+      "label": "other",
+      "name": "拨什库"
+    },
+    {
+      "arm": "B",
+      "file": "0018_p0290.txt",
+      "in_page": true,
+      "label": "other",
+      "name": "牛录章京"
+    },
+    {
+      "arm": "B",
+      "file": "0018_p0290.txt",
+      "in_page": true,
+      "label": "other",
+      "name": "甲喇章京"
+    },
+    {
+      "arm": "B",
+      "file": "0018_p0290.txt",
+      "in_page": true,
+      "label": "other",
+      "name": "管旗大臣"
+    },
+    {
+      "arm": "B",
+      "file": "0018_p0290.txt",
+      "in_page": false,
+      "label": "other",
+      "name": "蒙古衙门承政"
+    },
+    {
+      "arm": "A",
+      "file": "0018_p0294.txt",
+      "in_page": true,
+      "label": "other",
+      "name": "副都統"
+    },
+    {
+      "arm": "A",
+      "file": "0018_p0294.txt",
+      "in_page": true,
+      "label": "content",
+      "name": "吉林通志"
+    },
+    {
+      "arm": "A",
+      "file": "0018_p0294.txt",
+      "in_page": true,
+      "label": "other",
+      "name": "昂邦章京"
+    },
+    {
+      "arm": "A",
+      "file": "0018_p0294.txt",
+      "in_page": true,
+      "label": "content",
+      "name": "朔方備乘"
+    },
+    {
+      "arm": "A",
+      "file": "0018_p0294.txt",
+      "in_page": true,
+      "label": "content",
+      "name": "東華錄"
+    },
+    {
+      "arm": "A",
+      "file": "0018_p0294.txt",
+      "in_page": true,
+      "label": "other",
+      "name": "甯古塔將軍"
+    },
+    {
+      "arm": "B",
+      "file": "0018_p0294.txt",
+      "in_page": true,
+      "label": "other",
+      "name": "副都統"
+    },
+    {
+      "arm": "B",
+      "file": "0018_p0294.txt",
+      "in_page": true,
+      "label": "other",
+      "name": "昂邦章京"
+    },
+    {
+      "arm": "B",
+      "file": "0018_p0294.txt",
+      "in_page": true,
+      "label": "content",
+      "name": "東華錄"
+    },
+    {
+      "arm": "B",
+      "file": "0018_p0294.txt",
+      "in_page": true,
+      "label": "other",
+      "name": "甯古塔將軍"
+    },
+    {
+      "arm": "B",
+      "file": "0018_p0294.txt",
+      "in_page": true,
+      "label": "other",
+      "name": "甲喇章京"
+    },
+    {
+      "arm": "B",
+      "file": "0018_p0294.txt",
+      "in_page": true,
+      "label": "other",
+      "name": "總管"
+    }
+  ]
+}
